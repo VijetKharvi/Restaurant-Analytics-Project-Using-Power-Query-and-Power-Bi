@@ -1,0 +1,1501 @@
+Order_ID,Order_Date,City,Category,Food_Item,Quantity,Ordering_Channel,Order_Value,Discount,Platform_Commission,Food_Cost,Packaging_Cost,Refund_Amount,Delivery_Time_Min,Rating,Order_Status,Customer_Type
+ORD00001,2025-01-07,Chennai,Beverages,Mango Shake,1,Dine-in,171.65,9.2,0.0,50.29,7.31,0.0,,5.0,Delivered,Returning
+ORD00002,2025-01-02,Chennai,South Indian,Mini Meals,1,Zomato,224.01,16.31,55.1,93.17,17.25,0.0,20.0,5.0,Delivered,New
+ORD00003,2025-01-25,Chennai,North Indian,Butter Naan,3,Dine-in,214.88,9.88,0.0,64.99,23.05,0.0,,5.0,Delivered,New
+ORD00004,2025-01-08,Hyderabad,North Indian,Paneer Butter Masala,1,Swiggy,285.9,36.65,65.16,127.95,20.43,0.0,43.0,4.0,Delivered,New
+ORD00005,2025-01-16,Bengaluru,Chinese,Chicken Fried Rice,1,Swiggy,243.28,21.13,57.05,97.98,16.83,0.0,26.0,1.0,Delivered,Returning
+ORD00006,2025-01-11,Chennai,South Indian,Paneer Dosa,2,Dine-in,384.82,27.69,0.0,125.36,15.88,0.0,,5.0,Delivered,Loyal
+ORD00007,2025-01-12,Bengaluru,Fast Food,French Fries,2,Zomato,271.39,23.17,64.98,80.31,38.8,0.0,36.0,4.0,Delivered,Loyal
+ORD00008,2025-01-19,Chennai,North Indian,Paneer Butter Masala,1,Swiggy,280.94,23.52,70.18,115.39,17.5,0.0,39.0,5.0,Delivered,Loyal
+ORD00009,2025-01-12,Bengaluru,Chinese,Veg Fried Rice,3,Swiggy,532.1,37.26,130.72,195.56,52.71,0.0,34.0,4.0,Delivered,New
+ORD00010,2025-01-30,Bengaluru,South Indian,Paneer Dosa,1,Swiggy,184.06,13.6,43.49,64.23,17.31,0.0,25.0,5.0,Delivered,New
+ORD00011,2025-01-27,Bengaluru,Fast Food,Chicken Burger,2,Zomato,477.71,46.27,120.02,181.8,37.73,0.0,35.0,4.0,Delivered,New
+ORD00012,2025-01-17,Hyderabad,Beverages,Iced Tea,1,Zomato,116.44,9.45,28.28,23.9,18.86,0.0,32.0,3.0,Delivered,Returning
+ORD00013,2025-01-07,Chennai,South Indian,Masala Dosa,2,Zomato,292.76,30.0,69.78,101.22,34.46,0.0,29.0,5.0,Delivered,Loyal
+ORD00014,2025-01-20,Pune,Biryani,Mutton Biryani,3,Direct,1227.91,106.85,82.91,662.35,60.16,0.0,38.0,4.0,Delivered,Returning
+ORD00015,2025-01-25,Bengaluru,Fast Food,Loaded Fries,1,Swiggy,237.44,16.88,54.03,87.05,17.0,0.0,46.0,5.0,Delivered,Returning
+ORD00016,2025-01-03,Chennai,Fast Food,Veg Burger,1,Zomato,184.8,18.33,49.74,67.33,18.15,0.0,42.0,5.0,Delivered,Returning
+ORD00017,2025-01-28,Hyderabad,Beverages,Mango Shake,4,Zomato,687.54,84.57,165.82,203.93,81.96,0.0,41.0,4.0,Delivered,New
+ORD00018,2025-01-31,Bengaluru,Healthy,Paneer Salad Bowl,1,Swiggy,263.4,24.68,61.93,113.05,20.39,0.0,37.0,4.0,Delivered,New
+ORD00019,2025-01-31,Pune,Biryani,Mutton Biryani,2,Swiggy,858.37,81.71,199.3,405.26,37.9,0.0,23.0,1.0,Delivered,New
+ORD00020,2025-01-04,Bengaluru,Beverages,Cold Coffee,3,Swiggy,429.12,41.33,104.29,119.79,53.03,0.0,28.0,2.0,Delivered,New
+ORD00021,2025-01-15,Pune,Chinese,Chicken Fried Rice,3,Swiggy,696.52,56.88,176.31,288.34,58.04,0.0,36.0,3.0,Delivered,New
+ORD00022,2025-01-18,Bengaluru,Biryani,Egg Biryani,1,Dine-in,247.86,23.59,0.0,110.71,8.02,0.0,,4.0,Delivered,Returning
+ORD00023,2025-01-02,Bengaluru,South Indian,Masala Dosa,2,Dine-in,286.18,20.08,0.0,94.77,15.82,0.0,,3.0,Delivered,Loyal
+ORD00024,2025-01-14,Pune,North Indian,Paneer Butter Masala,1,Swiggy,293.79,26.67,73.97,122.36,19.12,0.0,32.0,4.0,Delivered,New
+ORD00025,2025-01-13,Chennai,South Indian,Idli Vada,1,Swiggy,110.05,10.73,27.02,36.11,20.44,0.0,38.0,5.0,Delivered,Loyal
+ORD00026,2025-01-10,Bengaluru,South Indian,Mini Meals,1,Swiggy,228.53,20.37,51.09,91.52,16.3,0.0,27.0,5.0,Delivered,New
+ORD00027,2025-01-13,Pune,Healthy,Chicken Wrap,1,Zomato,266.22,30.32,67.36,94.98,17.33,0.0,29.0,5.0,Delivered,Returning
+ORD00028,2025-01-05,Bengaluru,South Indian,Mini Meals,1,Dine-in,223.2,14.03,0.0,82.02,7.31,56.73,,4.0,Cancelled,New
+ORD00029,2025-01-28,Hyderabad,Healthy,Chicken Wrap,1,Zomato,258.11,29.72,66.31,104.74,19.75,0.0,26.0,4.0,Delivered,Returning
+ORD00030,2025-01-05,Bengaluru,Beverages,Iced Tea,2,Swiggy,226.68,17.01,50.93,52.76,33.05,0.0,31.0,5.0,Delivered,New
+ORD00031,2025-01-05,Pune,Biryani,Egg Biryani,1,Zomato,277.68,25.27,70.44,110.9,18.37,0.0,23.0,4.0,Delivered,Loyal
+ORD00032,2025-01-30,Chennai,Biryani,Family Chicken Biryani,2,Zomato,1522.03,168.74,395.37,660.37,36.0,0.0,38.0,2.0,Delivered,Returning
+ORD00033,2025-01-01,Pune,South Indian,Idli Vada,3,Swiggy,336.14,25.02,87.04,108.47,61.69,0.0,43.0,4.0,Delivered,New
+ORD00034,2025-01-21,Bengaluru,Fast Food,French Fries,3,Direct,415.64,34.17,28.89,124.94,51.14,0.0,39.0,4.0,Delivered,New
+ORD00035,2025-01-18,Pune,South Indian,Mini Meals,1,Direct,217.85,18.75,16.02,82.82,20.3,0.0,21.0,5.0,Delivered,Returning
+ORD00036,2025-01-18,Bengaluru,Biryani,Family Chicken Biryani,4,Swiggy,2792.32,259.28,680.25,1467.95,79.96,0.0,46.0,4.0,Delivered,Loyal
+ORD00037,2025-01-03,Pune,North Indian,Veg Biryani,4,Swiggy,1079.56,125.38,261.39,458.52,80.09,0.0,23.0,5.0,Delivered,Loyal
+ORD00038,2025-01-13,Chennai,South Indian,Masala Dosa,1,Dine-in,145.22,13.26,0.0,49.35,8.9,0.0,,,Delivered,New
+ORD00039,2025-01-30,Bengaluru,Beverages,Cold Coffee,2,Swiggy,312.46,24.43,71.55,72.37,35.56,0.0,30.0,4.0,Delivered,Returning
+ORD00040,2025-01-27,Chennai,North Indian,Dal Tadka,1,Swiggy,195.87,24.87,49.73,72.9,20.37,0.0,29.0,5.0,Delivered,Returning
+ORD00041,2025-01-21,Bengaluru,Chinese,Veg Fried Rice,1,Zomato,184.68,20.66,45.43,63.51,19.33,0.0,18.0,5.0,Delivered,Returning
+ORD00042,2025-01-27,Bengaluru,Fast Food,Chicken Burger,1,Zomato,228.89,23.56,52.94,90.65,17.8,0.0,29.0,4.0,Delivered,Loyal
+ORD00043,2025-01-26,Chennai,Beverages,Cold Coffee,1,Dine-in,142.55,7.14,0.0,39.5,9.17,0.0,,5.0,Delivered,New
+ORD00044,2025-01-14,Bengaluru,Fast Food,Chicken Burger,2,Dine-in,490.53,37.74,0.0,170.03,16.19,0.0,,4.0,Delivered,New
+ORD00045,2025-01-25,Bengaluru,Beverages,Masala Chai,1,Swiggy,67.59,7.14,17.24,16.83,19.75,0.0,25.0,2.0,Delivered,New
+ORD00046,2025-01-15,Bengaluru,Beverages,Cold Coffee,3,Zomato,463.04,46.26,111.03,113.95,61.2,0.0,27.0,4.0,Delivered,New
+ORD00047,2025-01-30,Chennai,South Indian,Masala Dosa,4,Swiggy,540.16,69.23,127.52,207.33,79.51,0.0,21.0,3.0,Delivered,Returning
+ORD00048,2025-01-19,Chennai,Desserts,Brownie,2,Zomato,311.78,29.78,75.75,112.88,34.58,0.0,19.0,4.0,Delivered,New
+ORD00049,2025-01-11,Bengaluru,Healthy,Quinoa Bowl,1,Zomato,277.89,24.83,74.92,123.22,17.35,0.0,38.0,5.0,Delivered,New
+ORD00050,2025-01-11,Pune,Biryani,Egg Biryani,3,Swiggy,753.6,95.18,187.55,307.81,49.5,0.0,41.0,3.0,Delivered,Loyal
+ORD00051,2025-01-09,Bengaluru,Beverages,Masala Chai,2,Swiggy,142.52,17.48,33.43,32.28,39.75,0.0,34.0,4.0,Delivered,Loyal
+ORD00052,2025-01-19,Chennai,Fast Food,Veg Burger,3,Dine-in,539.95,53.66,0.0,194.12,22.3,0.0,,5.0,Delivered,New
+ORD00053,2025-01-08,Hyderabad,Fast Food,Chicken Wings,3,Dine-in,884.11,56.32,0.0,370.23,26.06,0.0,,4.0,Delivered,Returning
+ORD00054,2025-01-10,Pune,Biryani,Mutton Biryani,2,Swiggy,811.92,95.68,191.66,398.72,34.46,0.0,38.0,5.0,Delivered,New
+ORD00055,2025-01-04,Bengaluru,Beverages,Mango Shake,1,Swiggy,170.36,21.61,40.64,46.7,18.84,0.0,42.0,4.0,Delivered,Loyal
+ORD00056,2025-02-15,Chennai,Beverages,Mango Shake,3,Direct,531.39,43.62,35.13,149.91,54.33,0.0,24.0,5.0,Delivered,Returning
+ORD00057,2025-02-14,Bengaluru,South Indian,Masala Dosa,1,Swiggy,139.9,11.87,34.89,51.27,18.92,0.0,31.0,4.0,Delivered,New
+ORD00058,2025-02-26,Chennai,Healthy,Chicken Salad Bowl,1,Zomato,305.37,26.69,81.38,139.95,16.94,0.0,40.0,4.0,Delivered,Loyal
+ORD00059,2025-02-26,Pune,North Indian,Veg Biryani,1,Zomato,265.47,22.18,66.74,104.47,17.59,0.0,26.0,4.0,Delivered,Returning
+ORD00060,2025-02-24,Bengaluru,Desserts,Rasmalai,1,Zomato,148.23,15.44,38.33,53.57,18.36,0.0,29.0,4.0,Delivered,Loyal
+ORD00061,2025-02-23,Hyderabad,Healthy,Chicken Salad Bowl,1,Swiggy,310.5,34.79,77.09,128.8,17.2,0.0,34.0,5.0,Delivered,Returning
+ORD00062,2025-02-08,Hyderabad,North Indian,Veg Biryani,1,Swiggy,245.4,30.39,60.99,112.83,17.99,0.0,27.0,5.0,Delivered,New
+ORD00063,2025-02-07,Bengaluru,Fast Food,Veg Burger,1,Swiggy,180.86,21.98,46.13,62.08,17.37,0.0,24.0,4.0,Delivered,New
+ORD00064,2025-02-12,Chennai,Desserts,Rasmalai,1,Zomato,160.99,13.03,41.95,56.17,18.39,0.0,29.0,1.0,Delivered,Returning
+ORD00065,2025-02-14,Bengaluru,Beverages,Fresh Lime Soda,2,Zomato,215.59,17.85,54.12,43.6,32.57,0.0,43.0,3.0,Delivered,New
+ORD00066,2025-02-04,Hyderabad,Biryani,Mutton Biryani,1,Zomato,399.6,50.55,94.1,221.62,18.89,0.0,24.0,5.0,Delivered,Loyal
+ORD00067,2025-02-26,Bengaluru,Chinese,Chicken Hakka Noodles,1,Zomato,230.82,17.68,60.21,107.56,18.17,0.0,36.0,5.0,Delivered,Loyal
+ORD00068,2025-02-08,Pune,Biryani,Mutton Biryani,1,Zomato,413.74,34.02,104.09,220.63,20.01,19.2,28.0,4.0,Cancelled,New
+ORD00069,2025-02-08,Chennai,Beverages,Cold Coffee,1,Dine-in,144.02,15.2,0.0,36.13,7.41,0.0,,5.0,Delivered,Returning
+ORD00070,2025-02-17,Chennai,North Indian,Dal Tadka,3,Dine-in,597.7,55.61,0.0,238.19,25.42,539.94,,5.0,Refunded,New
+ORD00071,2025-02-27,Bengaluru,Healthy,Quinoa Bowl,4,Dine-in,1185.82,78.59,0.0,445.32,34.65,0.0,,3.0,Delivered,Returning
+ORD00072,2025-02-27,Bengaluru,Healthy,Chicken Salad Bowl,1,Dine-in,330.81,22.95,0.0,139.6,8.16,0.0,,4.0,Delivered,Returning
+ORD00073,2025-02-26,Hyderabad,Beverages,Masala Chai,2,Zomato,146.43,14.37,36.73,34.61,36.16,0.0,50.0,5.0,Delivered,Returning
+ORD00074,2025-02-27,Pune,Desserts,Rasmalai,1,Zomato,143.53,10.73,33.52,53.14,18.81,0.0,25.0,4.0,Delivered,New
+ORD00075,2025-02-20,Bengaluru,Beverages,Cold Coffee,1,Swiggy,147.06,10.82,32.71,41.73,18.12,0.0,30.0,5.0,Delivered,New
+ORD00076,2025-02-12,Bengaluru,Healthy,Quinoa Bowl,3,Dine-in,933.35,78.69,0.0,336.39,27.55,0.0,,5.0,Delivered,Returning
+ORD00077,2025-02-22,Bengaluru,Fast Food,Loaded Fries,1,Swiggy,236.38,28.49,59.69,88.78,17.17,0.0,37.0,4.0,Delivered,Returning
+ORD00078,2025-02-03,Hyderabad,Beverages,Cold Coffee,1,Swiggy,152.97,16.41,37.26,36.62,20.15,0.0,51.0,3.0,Delivered,New
+ORD00079,2025-02-09,Hyderabad,North Indian,Dal Tadka,1,Direct,182.65,12.76,12.6,74.17,19.46,0.0,28.0,5.0,Delivered,Returning
+ORD00080,2025-02-08,Chennai,Desserts,Rasmalai,1,Direct,159.36,12.55,11.57,56.17,17.3,0.0,34.0,3.0,Delivered,Returning
+ORD00081,2025-02-13,Bengaluru,Desserts,Gulab Jamun,1,Direct,117.11,8.83,8.8,32.46,16.22,0.0,34.0,1.0,Delivered,Returning
+ORD00082,2025-02-02,Bengaluru,Desserts,Rasmalai,1,Swiggy,153.42,14.59,34.56,49.47,19.88,0.0,31.0,4.0,Delivered,New
+ORD00083,2025-02-07,Hyderabad,Biryani,Mutton Biryani,1,Swiggy,450.17,34.47,111.29,204.0,19.39,0.0,,4.0,Delivered,Loyal
+ORD00084,2025-02-27,Hyderabad,Desserts,Rasmalai,1,Zomato,143.78,13.63,37.79,55.79,17.34,0.0,40.0,3.0,Delivered,Returning
+ORD00085,2025-02-02,Pune,Healthy,Paneer Salad Bowl,2,Swiggy,514.17,61.12,130.11,206.75,33.58,0.0,35.0,5.0,Delivered,Returning
+ORD00086,2025-02-20,Bengaluru,Chinese,Veg Hakka Noodles,2,Zomato,397.84,49.57,94.69,148.01,37.46,0.0,34.0,4.0,Delivered,New
+ORD00087,2025-02-28,Bengaluru,South Indian,Masala Dosa,1,Swiggy,133.33,12.02,33.52,52.17,20.55,0.0,45.0,4.0,Delivered,Returning
+ORD00088,2025-02-09,Hyderabad,South Indian,Masala Dosa,1,Swiggy,140.89,11.48,36.43,48.95,19.26,0.0,44.0,5.0,Delivered,New
+ORD00089,2025-02-06,Pune,South Indian,Mini Meals,2,Dine-in,460.85,24.73,0.0,176.06,14.47,0.0,,4.0,Delivered,Loyal
+ORD00090,2025-02-01,Chennai,Biryani,Mutton Biryani,1,Swiggy,400.81,38.6,89.71,198.83,18.75,0.0,27.0,3.0,Delivered,New
+ORD00091,2025-02-17,Bengaluru,Healthy,Quinoa Bowl,1,Dine-in,295.91,29.52,0.0,121.57,8.8,0.0,,5.0,Delivered,Loyal
+ORD00092,2025-02-07,Hyderabad,Fast Food,Chicken Wings,1,Zomato,271.97,31.55,67.32,129.87,19.13,0.0,36.0,4.0,Delivered,Returning
+ORD00093,2025-02-19,Pune,Healthy,Chicken Wrap,1,Dine-in,252.46,21.89,0.0,97.99,8.28,0.0,,3.0,Delivered,Returning
+ORD00094,2025-02-19,Bengaluru,Fast Food,Loaded Fries,1,Zomato,236.48,29.15,58.32,88.77,19.51,0.0,57.0,4.0,Delivered,Loyal
+ORD00095,2025-02-09,Chennai,Biryani,Family Chicken Biryani,2,Zomato,1490.62,133.46,402.0,672.59,35.85,0.0,35.0,5.0,Delivered,Returning
+ORD00096,2025-02-01,Bengaluru,North Indian,Chicken Biryani,4,Direct,1246.11,96.0,92.17,572.51,80.47,0.0,15.0,4.0,Delivered,New
+ORD00097,2025-02-06,Bengaluru,Fast Food,Veg Burger,1,Direct,189.1,19.99,12.46,63.12,17.26,0.0,34.0,3.0,Delivered,Returning
+ORD00098,2025-02-10,Chennai,Biryani,Paneer Biryani,1,Dine-in,312.56,17.99,0.0,119.44,8.67,0.0,,4.0,Delivered,New
+ORD00099,2025-02-17,Chennai,Fast Food,Chicken Wings,1,Direct,301.92,18.53,19.86,119.72,19.08,0.0,33.0,5.0,Delivered,Returning
+ORD00100,2025-02-20,Pune,Healthy,Veg Wrap,2,Swiggy,423.83,43.16,101.97,151.2,33.66,0.0,25.0,4.0,Delivered,Returning
+ORD00101,2025-02-16,Pune,Healthy,Chicken Wrap,2,Dine-in,524.0,30.46,0.0,206.56,17.75,107.41,,4.0,Cancelled,New
+ORD00102,2025-02-17,Pune,Desserts,Gulab Jamun,2,Swiggy,215.17,20.68,52.95,62.86,33.36,0.0,31.0,5.0,Delivered,Returning
+ORD00103,2025-02-09,Hyderabad,North Indian,Paneer Butter Masala,3,Swiggy,845.85,105.88,216.04,359.13,60.33,0.0,34.0,4.0,Delivered,Returning
+ORD00104,2025-02-07,Bengaluru,North Indian,Paneer Butter Masala,1,Zomato,282.33,26.79,67.62,118.09,16.53,0.0,41.0,4.0,Delivered,Returning
+ORD00105,2025-02-03,Bengaluru,Biryani,Mutton Biryani,1,Zomato,420.78,43.98,106.54,213.44,19.64,0.0,44.0,5.0,Delivered,New
+ORD00106,2025-02-27,Bengaluru,Biryani,Family Chicken Biryani,3,Swiggy,2120.37,161.39,543.66,1095.62,53.35,0.0,18.0,4.0,Delivered,Returning
+ORD00107,2025-02-27,Bengaluru,Healthy,Chicken Wrap,2,Zomato,512.43,40.9,126.34,191.53,38.53,0.0,31.0,4.0,Delivered,Returning
+ORD00108,2025-02-07,Bengaluru,South Indian,Masala Dosa,1,Zomato,147.67,11.09,37.21,50.16,20.48,0.0,32.0,3.0,Delivered,Loyal
+ORD00109,2025-02-09,Pune,Fast Food,Chicken Burger,1,Zomato,226.14,26.33,54.75,94.84,19.22,0.0,32.0,5.0,Delivered,Returning
+ORD00110,2025-02-10,Bengaluru,Biryani,Mutton Biryani,1,Swiggy,428.23,39.07,97.49,201.83,17.13,0.0,38.0,2.0,Delivered,Loyal
+ORD00111,2025-02-25,Hyderabad,Healthy,Veg Wrap,1,Zomato,219.28,20.39,50.57,77.24,18.91,0.0,21.0,5.0,Delivered,Returning
+ORD00112,2025-02-13,Bengaluru,North Indian,Veg Biryani,1,Direct,249.04,19.59,16.23,100.81,19.8,0.0,-12.0,5.0,Delivered,New
+ORD00113,2025-02-22,Hyderabad,South Indian,Idli Vada,2,Swiggy,224.95,22.59,55.98,67.13,37.46,11.83,33.0,5.0,Cancelled,Loyal
+ORD00114,2025-03-25,Chennai,South Indian,Idli Vada,1,Swiggy,114.01,14.89,28.66,34.48,18.0,0.0,42.0,4.0,Delivered,Returning
+ORD00115,2025-03-06,Chennai,South Indian,Masala Dosa,1,Zomato,135.14,12.91,32.31,48.34,17.76,0.0,33.0,4.0,Delivered,New
+ORD00116,2025-03-03,Chennai,Chinese,Chicken Hakka Noodles,1,Zomato,258.96,22.66,68.38,108.96,16.72,0.0,40.0,5.0,Delivered,Loyal
+ORD00117,2025-03-06,Bengaluru,South Indian,Ghee Roast Dosa,1,Dine-in,186.02,15.7,0.0,78.47,8.35,0.0,,4.0,Delivered,New
+ORD00118,2025-03-31,Pune,Biryani,Family Chicken Biryani,2,Swiggy,1390.79,146.54,332.63,659.87,33.12,0.0,30.0,3.0,Delivered,Loyal
+ORD00119,2025-03-28,Bengaluru,Chinese,Chicken Fried Rice,1,Zomato,237.03,19.94,60.68,91.12,19.71,0.0,33.0,5.0,Delivered,Returning
+ORD00120,2025-03-19,Bengaluru,South Indian,Mini Meals,2,Swiggy,421.56,56.83,101.33,182.26,37.94,0.0,30.0,4.0,Delivered,New
+ORD00121,2025-03-28,Pune,Desserts,Brownie,1,Swiggy,159.65,19.9,37.79,58.3,19.66,0.0,28.0,1.0,Delivered,Returning
+ORD00122,2025-03-15,Chennai,Fast Food,Chicken Burger,2,Swiggy,474.63,37.44,108.42,168.33,35.74,0.0,15.0,4.0,Delivered,New
+ORD00123,2025-03-21,Bengaluru,Desserts,Rasmalai,2,Zomato,303.56,29.95,74.38,105.97,39.47,0.0,41.0,4.0,Delivered,New
+ORD00124,2025-03-29,Pune,South Indian,Idli Vada,2,Swiggy,227.86,25.79,58.14,72.95,33.0,0.0,23.0,3.0,Delivered,Returning
+ORD00125,2025-03-12,Bengaluru,Biryani,Family Chicken Biryani,2,Swiggy,1518.16,117.1,341.35,687.61,35.89,0.0,24.0,4.0,Delivered,Returning
+ORD00126,2025-03-22,Bengaluru,Beverages,Fresh Lime Soda,1,Swiggy,105.0,10.28,25.7,21.58,16.75,0.0,18.0,5.0,Delivered,Loyal
+ORD00127,2025-03-09,Bengaluru,Healthy,Chicken Salad Bowl,1,Swiggy,324.22,34.45,83.05,140.73,16.9,0.0,34.0,3.0,Delivered,Returning
+ORD00128,2025-03-08,Bengaluru,Biryani,Paneer Biryani,3,Zomato,934.09,70.77,233.37,412.07,57.66,0.0,25.0,5.0,Delivered,New
+ORD00129,2025-03-12,Bengaluru,Healthy,Chicken Salad Bowl,2,Zomato,654.41,51.2,155.24,269.46,39.18,0.0,46.0,3.0,Delivered,Loyal
+ORD00130,2025-03-21,Chennai,Beverages,Mango Shake,1,Direct,170.64,16.14,12.44,50.01,16.68,0.0,35.0,3.0,Delivered,New
+ORD00131,2025-03-12,Chennai,Fast Food,Loaded Fries,1,Swiggy,4800.0,1200.0,1120.0,1550.0,70.0,0.0,46.0,4.0,Delivered,New
+ORD00132,2025-03-27,Chennai,Fast Food,Loaded Fries,2,Zomato,465.63,55.86,107.3,180.85,38.51,0.0,35.0,5.0,Delivered,Loyal
+ORD00133,2025-03-06,Bengaluru,Desserts,Rasmalai,2,Swiggy,293.47,33.69,66.35,98.83,34.01,0.0,29.0,4.0,Delivered,Returning
+ORD00134,2025-03-17,Hyderabad,Fast Food,Chicken Wings,1,Zomato,291.59,30.38,67.68,129.99,18.91,0.0,29.0,4.0,Delivered,New
+ORD00135,2025-03-31,Pune,North Indian,Veg Biryani,2,Dine-in,508.82,29.18,0.0,222.67,15.34,0.0,,3.0,Delivered,New
+ORD00136,2025-03-28,Bengaluru,Beverages,Mango Shake,2,Dine-in,344.93,31.44,0.0,105.47,17.39,0.0,,5.0,Delivered,New
+ORD00137,2025-03-05,Bengaluru,South Indian,Mini Meals,1,Direct,225.77,23.88,16.3,90.73,16.45,0.0,28.0,4.0,Delivered,Returning
+ORD00138,2025-03-20,Hyderabad,Beverages,Fresh Lime Soda,1,Direct,106.75,10.33,7.96,20.92,16.46,0.0,22.0,3.0,Delivered,Returning
+ORD00139,2025-03-25,Bengaluru,Beverages,Cold Coffee,1,Direct,147.6,15.41,9.91,37.52,17.42,0.0,44.0,2.0,Delivered,New
+ORD00140,2025-03-13,Pune,Desserts,Gajar Halwa,1,Swiggy,140.48,18.12,32.89,45.76,19.19,23.61,30.0,5.0,Cancelled,New
+ORD00141,2025-03-10,Pune,Desserts,Gulab Jamun,2,Zomato,214.47,20.06,52.23,65.52,41.11,0.0,26.0,5.0,Delivered,New
+ORD00142,2025-03-01,Bengaluru,Biryani,Family Chicken Biryani,2,Swiggy,1470.74,130.26,359.35,721.62,36.26,0.0,31.0,5.0,Delivered,Returning
+ORD00143,2025-03-25,Chennai,Fast Food,Chicken Burger,1,Direct,242.03,17.27,15.89,96.51,19.77,0.0,39.0,4.0,Delivered,Returning
+ORD00144,2025-03-04,Bengaluru,Beverages,Iced Tea,3,Zomato,337.53,36.62,87.77,77.47,49.87,0.0,29.0,4.0,Delivered,New
+ORD00145,2025-03-10,Bengaluru,Biryani,Paneer Biryani,1,Zomato,292.63,23.6,69.49,125.44,19.61,0.0,41.0,3.0,Delivered,New
+ORD00146,2025-03-14,Chennai,Biryani,Mutton Biryani,1,Zomato,418.83,35.66,111.36,210.34,18.89,0.0,21.0,4.0,Delivered,New
+ORD00147,2025-03-28,Chennai,Desserts,Rasmalai,3,Zomato,474.51,63.12,118.73,157.98,61.89,0.0,24.0,5.0,Delivered,New
+ORD00148,2025-03-31,Bengaluru,Fast Food,French Fries,2,Dine-in,254.09,27.55,0.0,84.04,15.59,0.0,,3.0,Delivered,New
+ORD00149,2025-03-28,Hyderabad,Chinese,Veg Fried Rice,1,Direct,190.17,15.5,14.12,64.13,16.71,0.0,36.0,,Delivered,New
+ORD00150,2025-03-03,Bengaluru,South Indian,Masala Dosa,1,Dine-in,143.51,14.12,0.0,51.67,7.71,0.0,,5.0,Delivered,Returning
+ORD00151,2025-03-02,Bengaluru,Chinese,Chicken Fried Rice,4,Dine-in,882.69,62.16,0.0,410.38,30.52,0.0,,3.0,Delivered,Returning
+ORD00152,2025-03-25,Pune,Chinese,Chicken Fried Rice,2,Direct,476.77,49.79,32.09,199.62,37.44,0.0,19.0,5.0,Delivered,Returning
+ORD00153,2025-03-08,Bengaluru,North Indian,Butter Naan,1,Direct,73.23,4.89,5.47,23.73,17.51,0.0,15.0,5.0,Delivered,Returning
+ORD00154,2025-03-09,Hyderabad,Desserts,Rasmalai,2,Direct,295.98,16.8,21.95,109.78,37.27,0.0,17.0,4.0,Delivered,New
+ORD00155,2025-03-03,Pune,South Indian,Masala Dosa,2,Swiggy,287.59,24.77,73.35,92.34,34.56,0.0,30.0,2.0,Delivered,Loyal
+ORD00156,2025-03-03,Hyderabad,South Indian,Idli Vada,1,Zomato,111.48,11.87,28.93,33.42,20.11,0.0,28.0,5.0,Delivered,New
+ORD00157,2025-03-14,Bengaluru,Beverages,Cold Coffee,3,Swiggy,453.55,51.42,113.88,119.87,50.38,0.0,34.0,5.0,Delivered,New
+ORD00158,2025-03-03,Chennai,Fast Food,Chicken Burger,1,Swiggy,230.67,17.34,58.83,84.12,18.92,0.0,31.0,4.0,Delivered,Loyal
+ORD00159,2025-03-13,Chennai,Biryani,Egg Biryani,1,Zomato,275.87,34.48,64.0,113.04,17.48,0.0,19.0,4.0,Delivered,Returning
+ORD00160,2025-03-30,Bengaluru,Chinese,Veg Hakka Noodles,1,Zomato,189.03,24.09,47.31,71.68,19.36,24.85,27.0,4.0,Refunded,Returning
+ORD00161,2025-03-12,Chennai,Desserts,Rasmalai,2,Dine-in,322.25,16.14,0.0,108.73,14.6,0.0,,3.0,Delivered,New
+ORD00162,2025-03-15,Bengaluru,Desserts,Brownie,1,Swiggy,154.52,18.55,36.6,52.84,16.56,0.0,20.0,5.0,Delivered,Returning
+ORD00163,2025-03-31,Chennai,Fast Food,Chicken Burger,2,Zomato,491.61,62.64,125.12,186.31,33.49,0.0,33.0,3.0,Delivered,New
+ORD00164,2025-03-17,Chennai,Fast Food,Chicken Wings,1,Swiggy,270.48,25.85,65.52,132.42,19.14,0.0,26.0,5.0,Delivered,Returning
+ORD00165,2025-03-18,Bengaluru,Chinese,Chilli Paneer,1,Swiggy,242.37,30.65,61.17,95.7,18.14,0.0,18.0,4.0,Delivered,Returning
+ORD00166,2025-03-04,Chennai,Chinese,Chicken Hakka Noodles,3,Swiggy,716.37,54.82,162.42,314.06,57.2,0.0,42.0,2.0,Delivered,New
+ORD00167,2025-03-30,Chennai,Fast Food,Veg Burger,1,Dine-in,194.12,,0.0,60.21,8.17,0.0,,4.0,Delivered,New
+ORD00168,2025-03-11,Bengaluru,North Indian,Dal Tadka,1,Swiggy,181.08,18.56,45.24,74.5,20.25,0.0,31.0,5.0,Delivered,Returning
+ORD00169,2025-03-04,Bengaluru,Healthy,Paneer Salad Bowl,1,Direct,260.03,21.45,17.74,102.18,18.69,0.0,34.0,5.0,Delivered,Loyal
+ORD00170,2025-03-27,Bengaluru,Desserts,Gajar Halwa,1,Swiggy,139.23,18.52,32.19,49.62,17.76,0.0,31.0,4.0,Delivered,New
+ORD00171,2025-03-11,Pune,South Indian,Mini Meals,1,Direct,226.75,16.71,15.11,81.25,18.34,0.0,23.0,3.0,Delivered,Returning
+ORD00172,2025-03-27,Chennai,Healthy,Veg Wrap,2,Swiggy,428.99,49.7,95.67,146.88,32.71,122.15,25.0,5.0,Cancelled,New
+ORD00173,2025-03-06,Chennai,Fast Food,Chicken Burger,1,Zomato,236.61,22.89,63.12,93.18,20.23,0.0,32.0,4.0,Delivered,Returning
+ORD00174,2025-03-15,Chennai,Beverages,Masala Chai,1,Dine-in,66.53,4.52,0.0,15.78,7.82,0.0,,3.0,Delivered,Loyal
+ORD00175,2025-03-15,Hyderabad,Fast Food,Chicken Burger,2,Zomato,445.04,42.96,107.69,188.44,34.91,0.0,28.0,1.0,Delivered,Returning
+ORD00176,2025-04-01,Bengaluru,Chinese,Chilli Paneer,2,Dine-in,476.38,49.19,0.0,183.4,14.75,0.0,,3.0,Delivered,Returning
+ORD00177,2025-04-04,Bengaluru,Chinese,Veg Fried Rice,3,Swiggy,518.08,56.4,133.39,194.01,49.64,0.0,39.0,5.0,Delivered,Loyal
+ORD00178,2025-04-16,Bengaluru,Biryani,Mutton Biryani,1,Swiggy,414.34,55.21,104.27,207.21,20.28,0.0,20.0,4.0,Delivered,New
+ORD00179,2025-04-21,Hyderabad,North Indian,Butter Naan,3,Swiggy,213.23,24.02,50.76,68.89,49.57,0.0,31.0,4.0,Delivered,New
+ORD00180,2025-04-28,Chennai,South Indian,Mini Meals,1,Dine-in,231.17,19.03,0.0,84.37,7.47,0.0,,3.0,Delivered,Returning
+ORD00181,2025-04-12,Chennai,Chinese,Veg Hakka Noodles,1,Swiggy,197.96,25.31,44.19,66.54,17.31,0.0,27.0,4.0,Delivered,New
+ORD00182,2025-04-19,Hyderabad,Biryani,Mutton Biryani,1,Swiggy,448.68,60.73,105.57,197.5,19.29,0.0,30.0,4.0,Delivered,Loyal
+ORD00183,2025-04-27,Bengaluru,Desserts,Brownie,1,Swiggy,157.79,18.63,35.63,60.04,17.41,0.0,33.0,4.0,Delivered,Loyal
+ORD00184,2025-04-09,Hyderabad,Biryani,Mutton Biryani,2,Zomato,818.31,83.83,206.28,433.76,35.74,0.0,25.0,5.0,Delivered,New
+ORD00185,2025-04-22,Bengaluru,South Indian,Mini Meals,3,Dine-in,637.79,70.78,0.0,244.25,25.69,0.0,,5.0,Delivered,Returning
+ORD00186,2025-04-21,Pune,South Indian,Paneer Dosa,1,Dine-in,173.34,11.62,0.0,70.63,8.88,0.0,,5.0,Delivered,Returning
+ORD00187,2025-04-03,Bengaluru,Biryani,Chicken Dum Biryani,3,Direct,945.86,92.92,65.13,458.21,52.21,0.0,26.0,4.0,Delivered,Returning
+ORD00188,2025-04-09,Hyderabad,North Indian,Veg Biryani,2,Swiggy,512.09,60.06,124.24,216.77,40.31,0.0,34.0,4.0,Delivered,New
+ORD00189,2025-04-08,Bengaluru,Beverages,Cold Coffee,3,Swiggy,469.04,53.33,120.45,116.4,49.41,0.0,34.0,4.0,Delivered,New
+ORD00190,2025-04-24,Chennai,Healthy,Chicken Salad Bowl,1,Zomato,334.19,43.87,85.15,145.41,17.62,0.0,33.0,5.0,Delivered,Returning
+ORD00191,2025-04-08,Hyderabad,Fast Food,Chicken Wings,1,Zomato,292.39,23.72,73.55,131.69,19.31,0.0,20.0,2.0,Delivered,Loyal
+ORD00192,2025-04-01,Bengaluru,Healthy,Veg Wrap,3,Dine-in,649.35,63.73,0.0,222.92,22.68,0.0,,4.0,Delivered,Loyal
+ORD00193,2025-04-06,Hyderabad,Biryani,Paneer Biryani,4,Direct,1222.25,112.5,84.08,483.17,76.26,0.0,32.0,4.0,Delivered,New
+ORD00194,2025-04-27,Chennai,Healthy,Paneer Salad Bowl,1,Swiggy,254.23,19.92,56.26,112.81,19.49,0.0,26.0,5.0,Delivered,Loyal
+ORD00195,2025-04-02,Hyderabad,Beverages,Iced Tea,1,Direct,111.05,12.23,8.12,26.61,20.05,0.0,45.0,5.0,Delivered,New
+ORD00196,2025-04-04,Hyderabad,Chinese,Chicken Fried Rice,1,Swiggy,243.86,20.29,60.67,96.36,16.33,0.0,26.0,4.0,Delivered,New
+ORD00197,2025-04-24,Bengaluru,Healthy,Chicken Salad Bowl,1,Direct,320.33,34.47,23.34,147.51,18.8,0.0,35.0,5.0,Delivered,Returning
+ORD00198,2025-04-20,Hyderabad,Chinese,Chilli Paneer,1,Swiggy,245.96,26.53,55.27,86.52,16.38,0.0,34.0,4.0,Delivered,New
+ORD00199,2025-04-29,Chennai,Biryani,Egg Biryani,2,Zomato,503.72,66.35,124.52,226.14,36.01,0.0,31.0,5.0,Delivered,New
+ORD00200,2025-04-20,Bengaluru,Biryani,Paneer Biryani,1,Swiggy,286.28,28.45,70.2,124.29,20.16,0.0,27.0,5.0,Delivered,New
+ORD00201,2025-04-02,Chennai,Desserts,Rasmalai,1,Swiggy,157.43,16.14,34.76,53.48,16.45,10.68,42.0,4.0,Cancelled,New
+ORD00202,2025-04-29,Bengaluru,Biryani,Egg Biryani,2,Swiggy,537.31,66.11,127.22,218.7,40.46,0.0,26.0,3.0,Delivered,New
+ORD00203,2025-04-16,Hyderabad,Healthy,Chicken Wrap,1,Direct,269.34,22.94,17.58,103.53,16.95,0.0,25.0,4.0,Delivered,Returning
+ORD00204,2025-04-11,Pune,Fast Food,Veg Burger,1,Zomato,184.11,22.09,48.09,60.5,20.58,0.0,30.0,3.0,Delivered,Returning
+ORD00205,2025-04-06,Pune,Healthy,Chicken Salad Bowl,2,Dine-in,624.24,45.34,0.0,296.13,17.83,0.0,,5.0,Delivered,New
+ORD00206,2025-04-15,Chennai,Biryani,Chicken Dum Biryani,1,Swiggy,352.39,43.85,78.03,145.3,19.79,0.0,30.0,5.0,Delivered,Returning
+ORD00207,2025-04-23,Hyderabad,South Indian,Paneer Dosa,1,Zomato,181.05,19.27,43.88,62.91,20.53,0.0,34.0,5.0,Delivered,Returning
+ORD00208,2025-04-12,Bengaluru,South Indian,Paneer Dosa,3,Zomato,572.72,65.97,154.22,192.49,50.8,0.0,34.0,1.0,Delivered,New
+ORD00209,2025-04-21,Pune,Chinese,Veg Fried Rice,3,Zomato,555.51,54.91,133.26,187.7,53.1,0.0,34.0,5.0,Delivered,Returning
+ORD00210,2025-04-07,Chennai,Fast Food,French Fries,1,Dine-in,139.41,7.41,0.0,42.74,9.15,0.0,,4.0,Delivered,Loyal
+ORD00211,2025-04-28,Chennai,Chinese,Chilli Paneer,1,Swiggy,220.71,23.95,53.87,93.37,19.04,0.0,32.0,5.0,Delivered,New
+ORD00212,2025-04-26,Pune,Fast Food,French Fries,1,Swiggy,133.62,15.56,32.7,41.58,16.27,10.06,42.0,4.0,Cancelled,New
+ORD00213,2025-04-09,Pune,Biryani,Egg Biryani,1,Zomato,252.23,30.69,67.55,113.66,17.11,0.0,41.0,5.0,Delivered,Loyal
+ORD00214,2025-04-25,Chennai,North Indian,Paneer Butter Masala,1,Swiggy,300.86,38.48,71.04,117.39,19.23,30.66,32.0,3.0,Refunded,New
+ORD00215,2025-04-27,Bengaluru,North Indian,Paneer Butter Masala,2,Zomato,532.66,60.88,135.07,250.96,34.58,0.0,31.0,3.0,Delivered,Returning
+ORD00216,2025-04-17,Bengaluru,Desserts,Ice Cream Sundae,1,Swiggy,176.79,18.57,39.46,61.47,18.93,0.0,,5.0,Delivered,New
+ORD00217,2025-04-27,Hyderabad,South Indian,Paneer Dosa,1,Zomato,172.6,22.91,42.26,67.45,18.62,0.0,36.0,4.0,Delivered,Returning
+ORD00218,2025-04-22,Chennai,Desserts,Brownie,1,Dine-in,166.67,13.18,0.0,57.61,9.07,0.0,,5.0,Delivered,Returning
+ORD00219,2025-04-22,Bengaluru,Beverages,Fresh Lime Soda,1,Swiggy,101.38,8.5,26.0,23.42,18.04,0.0,27.0,3.0,Delivered,Returning
+ORD00220,2025-04-05,Pune,Beverages,Masala Chai,2,Dine-in,135.01,9.6,0.0,31.6,16.46,0.0,,4.0,Delivered,Loyal
+ORD00221,2025-04-26,Bengaluru,Desserts,Gulab Jamun,2,Dine-in,227.08,15.62,0.0,59.09,15.67,0.0,,3.0,Delivered,Loyal
+ORD00222,2025-04-13,Hyderabad,Biryani,Chicken Dum Biryani,2,Direct,691.21,61.61,47.91,292.22,38.46,0.0,29.0,5.0,Delivered,Loyal
+ORD00223,2025-04-15,Bengaluru,Biryani,Family Chicken Biryani,2,Swiggy,1464.4,120.83,332.41,638.42,33.89,0.0,27.0,3.0,Delivered,Returning
+ORD00224,2025-04-04,Bengaluru,North Indian,Dal Tadka,1,Zomato,186.28,25.17,44.48,78.18,18.71,0.0,22.0,4.0,Delivered,New
+ORD00225,2025-04-19,Chennai,Fast Food,Chicken Burger,3,Swiggy,712.14,60.12,171.8,274.78,50.18,0.0,36.0,3.0,Delivered,Returning
+ORD00226,2025-04-05,Chennai,Beverages,Mango Shake,1,Swiggy,179.02,18.97,40.0,49.64,19.03,0.0,26.0,4.0,Delivered,Returning
+ORD00227,2025-04-25,Pune,Beverages,Cold Coffee,2,Zomato,303.92,37.99,73.96,77.34,34.05,0.0,32.0,2.0,Delivered,Loyal
+ORD00228,2025-04-30,Bengaluru,Fast Food,Chicken Burger,3,Direct,690.43,76.35,48.65,253.44,57.35,0.0,41.0,4.0,Delivered,New
+ORD00229,2025-04-13,Chennai,Healthy,Chicken Wrap,1,Direct,258.85,14.66,17.75,98.53,18.29,0.0,43.0,1.0,Delivered,New
+ORD00230,2025-04-11,Hyderabad,Desserts,Gulab Jamun,1,Zomato,105.2,10.84,26.64,30.97,18.54,0.0,40.0,5.0,Delivered,New
+ORD00231,2025-04-20,Hyderabad,South Indian,Mini Meals,2,Swiggy,437.85,38.1,103.25,168.08,37.85,0.0,37.0,4.0,Delivered,Returning
+ORD00232,2025-04-30,Hyderabad,South Indian,Idli Vada,1,Zomato,107.15,13.84,27.22,37.81,19.46,0.0,36.0,4.0,Delivered,Returning
+ORD00233,2025-04-26,Chennai,Fast Food,Chicken Wings,1,Zomato,286.0,33.09,71.88,132.78,17.21,0.0,31.0,4.0,Delivered,Loyal
+ORD00234,2025-04-27,Hyderabad,Fast Food,Chicken Burger,2,Dine-in,448.23,42.33,0.0,176.92,16.13,0.0,,4.0,Delivered,Returning
+ORD00235,2025-04-06,Hyderabad,Chinese,Veg Fried Rice,2,Dine-in,362.08,30.18,0.0,137.86,16.15,0.0,,3.0,Delivered,Loyal
+ORD00236,2025-04-08,Bengaluru,South Indian,Mini Meals,1,Swiggy,230.4,29.72,58.01,93.47,17.29,0.0,43.0,4.0,Delivered,Loyal
+ORD00237,2025-04-17,Hyderabad,Healthy,Veg Wrap,1,Zomato,217.36,17.03,52.01,76.66,19.01,0.0,41.0,4.0,Delivered,Returning
+ORD00238,2025-04-21,Pune,Chinese,Veg Fried Rice,1,Zomato,187.55,17.11,46.06,67.57,20.38,0.0,49.0,4.0,Delivered,Returning
+ORD00239,2025-04-05,Pune,Fast Food,Loaded Fries,2,Direct,458.9,25.56,32.6,173.1,38.47,0.0,37.0,3.0,Delivered,Returning
+ORD00240,2025-04-05,Hyderabad,North Indian,Butter Naan,1,Dine-in,72.29,4.57,0.0,23.23,8.11,0.0,,5.0,Delivered,New
+ORD00241,2025-05-14,Chennai,North Indian,Dal Tadka,2,Dine-in,400.66,34.92,0.0,153.49,16.01,0.0,,5.0,Delivered,Returning
+ORD00242,2025-05-06,Bengaluru,Fast Food,Chicken Burger,2,Dine-in,440.98,48.48,0.0,183.47,15.39,0.0,,5.0,Delivered,Returning
+ORD00243,2025-05-16,Bengaluru,Desserts,Gajar Halwa,4,Dine-in,534.19,49.34,0.0,210.43,32.52,0.0,,3.0,Delivered,Loyal
+ORD00244,2025-05-20,Hyderabad,Chinese,Chilli Paneer,3,Direct,663.13,39.3,45.57,259.15,51.7,0.0,32.0,4.0,Delivered,Loyal
+ORD00245,2025-05-10,Pune,North Indian,Veg Biryani,1,Zomato,237.78,21.98,56.17,109.68,17.19,0.0,29.0,4.0,Delivered,New
+ORD00246,2025-05-13,Pune,North Indian,Veg Biryani,1,Swiggy,269.57,23.16,62.33,112.81,19.38,0.0,42.0,3.0,Delivered,Returning
+ORD00247,2025-05-06,Bengaluru,Beverages,Mango Shake,1,Swiggy,183.25,22.52,43.25,47.63,17.84,0.0,38.0,5.0,Delivered,Loyal
+ORD00248,2025-05-17,Pune,Desserts,Rasmalai,1,Direct,152.04,12.86,11.05,53.17,19.97,0.0,17.0,5.0,Delivered,New
+ORD00249,2025-05-18,Chennai,North Indian,Chicken Biryani,3,Zomato,1014.07,125.92,253.93,446.72,60.34,0.0,26.0,3.0,Delivered,Loyal
+ORD00250,2025-05-24,Bengaluru,South Indian,Paneer Dosa,1,Swiggy,192.69,22.02,49.72,63.14,17.89,0.0,41.0,4.0,Delivered,Loyal
+ORD00251,2025-05-27,Hyderabad,Chinese,Veg Fried Rice,2,Direct,352.32,37.85,23.55,128.37,34.77,0.0,35.0,4.0,Delivered,New
+ORD00252,2025-05-13,Bengaluru,South Indian,Ghee Roast Dosa,1,Zomato,203.24,19.81,47.07,70.64,17.27,0.0,36.0,4.0,Delivered,New
+ORD00253,2025-05-17,Chennai,Beverages,Iced Tea,1,Swiggy,118.79,12.34,29.74,26.85,16.97,0.0,28.0,4.0,Delivered,Returning
+ORD00254,2025-05-20,Chennai,Fast Food,Chicken Wings,1,Zomato,286.06,37.29,70.81,121.76,16.31,0.0,24.0,4.0,Delivered,New
+ORD00255,2025-05-15,Chennai,Biryani,Family Chicken Biryani,1,Swiggy,719.54,74.49,181.02,355.98,16.76,0.0,39.0,4.0,Delivered,New
+ORD00256,2025-05-23,Hyderabad,Healthy,Chicken Salad Bowl,1,Swiggy,315.76,30.8,74.8,134.98,17.52,0.0,24.0,4.0,Delivered,Returning
+ORD00257,2025-05-27,Bengaluru,Fast Food,French Fries,1,Swiggy,132.06,17.8,30.94,42.04,18.25,0.0,16.0,4.0,Delivered,Returning
+ORD00258,2025-05-19,Bengaluru,Chinese,Veg Fried Rice,1,Swiggy,194.21,27.01,46.92,70.91,18.24,0.0,38.0,3.0,Delivered,Loyal
+ORD00259,2025-05-15,Bengaluru,South Indian,Ghee Roast Dosa,3,Swiggy,555.53,46.45,122.77,234.51,57.34,0.0,28.0,3.0,Delivered,Returning
+ORD00260,2025-05-27,Hyderabad,North Indian,Butter Naan,1,Swiggy,74.55,10.03,19.02,21.94,19.31,0.0,26.0,3.0,Delivered,Returning
+ORD00261,2025-05-30,Pune,Healthy,Quinoa Bowl,2,Zomato,591.07,64.76,142.75,228.85,37.76,0.0,40.0,4.0,Delivered,New
+ORD00262,2025-05-15,Pune,North Indian,Butter Naan,2,Direct,149.35,11.14,10.29,41.87,39.84,0.0,34.0,3.0,Delivered,Returning
+ORD00263,2025-05-13,Pune,North Indian,Veg Biryani,1,Swiggy,256.83,21.05,64.0,110.12,18.6,0.0,35.0,4.0,Delivered,New
+ORD00264,2025-05-29,Bengaluru,South Indian,Ghee Roast Dosa,1,Direct,189.08,11.0,12.28,75.87,18.26,0.0,23.0,4.0,Delivered,Loyal
+ORD00265,2025-05-01,Pune,North Indian,Dal Tadka,1,Swiggy,189.17,24.28,44.4,74.94,17.14,0.0,21.0,5.0,Delivered,Loyal
+ORD00266,2025-05-14,Hyderabad,South Indian,Mini Meals,1,Zomato,214.84,25.94,49.56,81.73,18.09,0.0,15.0,5.0,Delivered,Returning
+ORD00267,2025-05-26,Pune,Chinese,Veg Fried Rice,2,Zomato,345.2,30.03,85.16,135.45,40.85,0.0,31.0,4.0,Delivered,Returning
+ORD00268,2025-05-26,Pune,Desserts,Rasmalai,1,Zomato,157.13,17.64,39.48,51.57,17.18,0.0,28.0,4.0,Delivered,Loyal
+ORD00269,2025-05-16,Bengaluru,Desserts,Ice Cream Sundae,1,Zomato,176.41,21.86,44.12,63.44,17.19,0.0,44.0,4.0,Delivered,Loyal
+ORD00270,2025-05-10,Chennai,Chinese,Chicken Hakka Noodles,2,Dine-in,465.14,40.66,0.0,215.34,16.13,0.0,,5.0,Delivered,Returning
+ORD00271,2025-05-10,Bengaluru,Desserts,Brownie,1,Zomato,152.82,12.28,36.81,60.32,20.55,0.0,44.0,5.0,Delivered,Returning
+ORD00272,2025-05-05,Bengaluru,Desserts,Gajar Halwa,1,Direct,151.02,13.78,9.77,50.35,19.3,0.0,23.0,4.0,Delivered,Returning
+ORD00273,2025-05-23,Chennai,Chinese,Chicken Fried Rice,2,Swiggy,480.31,48.24,118.79,203.44,32.87,0.0,37.0,4.0,Delivered,Returning
+ORD00274,2025-05-10,Pune,South Indian,Paneer Dosa,1,Dine-in,177.55,10.15,0.0,70.79,7.63,0.0,,3.0,Delivered,New
+ORD00275,2025-05-03,Hyderabad,North Indian,Dal Tadka,1,Direct,197.73,17.59,13.54,71.32,16.48,0.0,45.0,3.0,Delivered,New
+ORD00276,2025-05-23,Pune,Biryani,Paneer Biryani,1,Zomato,293.82,39.91,77.18,120.54,18.23,0.0,36.0,5.0,Delivered,Loyal
+ORD00277,2025-05-30,Pune,South Indian,Idli Vada,2,Dine-in,222.85,19.65,0.0,68.77,15.23,0.0,,5.0,Delivered,Returning
+ORD00278,2025-05-29,Bengaluru,South Indian,Ghee Roast Dosa,2,Zomato,389.89,49.97,94.94,142.12,41.18,0.0,23.0,3.0,Delivered,New
+ORD00279,2025-05-19,Pune,Chinese,Chicken Fried Rice,2,Dine-in,460.74,45.74,0.0,190.77,17.09,0.0,,3.0,Delivered,Returning
+ORD00280,2025-05-10,Hyderabad,Biryani,Paneer Biryani,1,Direct,318.78,26.48,21.56,130.36,18.05,0.0,24.0,4.0,Delivered,Returning
+ORD00281,2025-05-17,Bengaluru,Biryani,Family Chicken Biryani,1,Zomato,740.46,70.5,185.81,341.92,18.42,0.0,42.0,5.0,Delivered,New
+ORD00282,2025-05-10,Bengaluru,Desserts,Ice Cream Sundae,3,Swiggy,522.48,69.69,118.41,189.94,58.94,0.0,38.0,1.0,Delivered,New
+ORD00283,2025-05-20,Chennai,South Indian,Masala Dosa,1,Swiggy,145.03,13.79,35.66,50.28,17.16,0.0,28.0,5.0,Delivered,Loyal
+ORD00284,2025-05-26,Chennai,Fast Food,Chicken Wings,1,Swiggy,275.41,32.47,61.11,126.74,18.67,0.0,36.0,4.0,Delivered,New
+ORD00285,2025-05-31,Pune,Beverages,Fresh Lime Soda,1,Swiggy,101.5,8.67,22.68,22.88,17.73,0.0,24.0,5.0,Delivered,Returning
+ORD00286,2025-05-04,Hyderabad,Beverages,Iced Tea,2,Direct,236.05,13.0,15.98,49.54,34.36,0.0,31.0,4.0,Delivered,Returning
+ORD00287,2025-05-14,Hyderabad,Biryani,Paneer Biryani,1,Swiggy,290.25,37.7,65.14,135.97,19.12,0.0,45.0,5.0,Delivered,Returning
+ORD00288,2025-05-15,Bengaluru,Desserts,Rasmalai,1,Dine-in,153.04,17.21,0.0,53.81,8.23,0.0,,4.0,Delivered,New
+ORD00289,2025-05-22,Bengaluru,Fast Food,Loaded Fries,1,Zomato,211.76,29.49,50.2,86.41,18.59,0.0,28.0,5.0,Delivered,New
+ORD00290,2025-05-14,Bengaluru,Biryani,Mutton Biryani,2,Zomato,862.68,87.89,222.39,434.92,38.4,0.0,20.0,5.0,Delivered,Returning
+ORD00291,2025-05-19,Bengaluru,Biryani,Egg Biryani,1,Zomato,261.97,34.32,66.72,102.84,16.76,8.49,37.0,4.0,Cancelled,New
+ORD00292,2025-05-11,Bengaluru,South Indian,Masala Dosa,1,Swiggy,142.91,16.9,32.84,51.5,16.39,0.0,24.0,4.0,Delivered,New
+ORD00293,2025-05-10,Chennai,South Indian,Paneer Dosa,1,Dine-in,186.0,12.35,0.0,68.59,8.31,0.0,,5.0,Delivered,Returning
+ORD00294,2025-05-14,Pune,Beverages,Cold Coffee,3,Direct,464.24,44.37,34.74,113.55,53.6,0.0,40.0,5.0,Delivered,New
+ORD00295,2025-05-18,Bengaluru,Fast Food,Veg Burger,1,Zomato,174.79,24.45,44.8,63.1,17.8,0.0,19.0,5.0,Delivered,New
+ORD00296,2025-05-22,Hyderabad,Fast Food,Veg Burger,1,Direct,182.17,16.38,12.96,62.63,17.72,0.0,22.0,4.0,Delivered,Loyal
+ORD00297,2025-05-02,Bengaluru,North Indian,Chicken Biryani,1,Swiggy,340.27,34.28,82.67,155.22,18.63,0.0,40.0,4.0,Delivered,Returning
+ORD00298,2025-05-28,Chennai,Desserts,Gajar Halwa,1,Swiggy,150.1,17.29,37.49,51.56,16.56,0.0,34.0,4.0,Delivered,Returning
+ORD00299,2025-05-30,Pune,Chinese,Chicken Hakka Noodles,3,Swiggy,774.88,95.56,176.36,286.81,54.07,0.0,38.0,5.0,Delivered,New
+ORD00300,2025-05-01,Bengaluru,South Indian,Ghee Roast Dosa,1,Direct,200.62,12.62,13.55,73.15,19.1,0.0,34.0,2.0,Delivered,Loyal
+ORD00301,2025-05-03,Bengaluru,South Indian,Idli Vada,1,Zomato,116.23,13.4,30.58,35.1,19.8,0.0,36.0,5.0,Delivered,Returning
+ORD00302,2025-05-25,Chennai,North Indian,Butter Naan,1,Direct,72.19,4.77,5.11,21.1,18.92,0.0,42.0,4.0,Delivered,Returning
+ORD00303,2025-05-10,Chennai,Biryani,Mutton Biryani,1,Swiggy,410.05,34.06,96.63,206.98,18.5,0.0,42.0,3.0,Delivered,New
+ORD00304,2025-05-04,Chennai,North Indian,Butter Naan,3,Swiggy,214.73,17.81,55.33,63.67,49.19,0.0,30.0,4.0,Delivered,Returning
+ORD00305,2025-05-05,Pune,Biryani,Mutton Biryani,1,Direct,408.28,25.48,26.87,210.7,17.31,0.0,41.0,2.0,Delivered,New
+ORD00306,2025-05-28,Bengaluru,South Indian,Ghee Roast Dosa,1,Zomato,181.09,16.41,44.08,69.46,20.51,0.0,16.0,5.0,Delivered,Returning
+ORD00307,2025-05-16,Bengaluru,North Indian,Veg Biryani,2,Swiggy,519.04,56.32,125.51,228.56,33.05,0.0,42.0,5.0,Delivered,New
+ORD00308,2025-05-21,Bengaluru,Fast Food,Loaded Fries,4,Swiggy,856.69,85.71,215.45,360.27,72.36,0.0,28.0,5.0,Delivered,Returning
+ORD00309,2025-06-27,Pune,North Indian,Paneer Butter Masala,1,Direct,290.6,26.62,20.73,115.07,19.05,0.0,37.0,4.0,Delivered,Returning
+ORD00310,2025-06-21,Bengaluru,Healthy,Paneer Salad Bowl,2,Swiggy,533.82,55.25,137.11,207.18,38.3,0.0,46.0,4.0,Delivered,Returning
+ORD00311,2025-06-12,Bengaluru,South Indian,Paneer Dosa,1,Dine-in,187.36,19.15,0.0,65.77,7.59,0.0,,4.0,Delivered,Returning
+ORD00312,2025-06-17,Bengaluru,North Indian,Veg Biryani,1,Direct,247.87,27.76,17.12,103.57,16.61,0.0,28.0,,Delivered,Returning
+ORD00313,2025-06-17,Hyderabad,Chinese,Chilli Paneer,1,Swiggy,222.14,22.54,54.06,91.88,19.84,0.0,34.0,4.0,Delivered,New
+ORD00314,2025-06-09,Bengaluru,Fast Food,French Fries,1,Swiggy,130.87,15.43,31.88,40.32,19.94,0.0,41.0,5.0,Delivered,Returning
+ORD00315,2025-06-18,Chennai,South Indian,Ghee Roast Dosa,2,Zomato,376.25,37.05,90.96,143.99,37.42,0.0,39.0,5.0,Delivered,Returning
+ORD00316,2025-06-15,Bengaluru,Fast Food,Chicken Burger,1,Dine-in,222.47,17.06,0.0,84.35,7.48,0.0,,5.0,Delivered,Returning
+ORD00317,2025-06-10,Bengaluru,Desserts,Rasmalai,2,Dine-in,297.19,20.83,0.0,114.03,16.98,0.0,,4.0,Delivered,Returning
+ORD00318,2025-06-19,Bengaluru,Desserts,Gulab Jamun,1,Swiggy,118.3,14.25,28.07,31.77,17.85,0.0,28.0,4.0,Delivered,New
+ORD00319,2025-06-22,Pune,Chinese,Veg Fried Rice,2,Zomato,379.21,48.69,92.13,126.29,38.32,0.0,25.0,1.0,Delivered,Loyal
+ORD00320,2025-06-17,Bengaluru,North Indian,Butter Naan,3,Swiggy,207.76,27.83,52.72,70.27,50.58,0.0,34.0,4.0,Delivered,Loyal
+ORD00321,2025-06-17,Bengaluru,Fast Food,French Fries,2,Zomato,276.12,38.56,65.02,83.94,38.36,0.0,36.0,5.0,Delivered,New
+ORD00322,2025-06-20,Pune,South Indian,Paneer Dosa,1,Dine-in,186.14,17.83,0.0,64.74,8.92,12.16,,3.0,Cancelled,Returning
+ORD00323,2025-06-23,Hyderabad,South Indian,Paneer Dosa,1,Dine-in,178.2,18.73,0.0,71.32,9.06,0.0,,4.0,Delivered,Returning
+ORD00324,2025-06-14,Bengaluru,Fast Food,Loaded Fries,1,Direct,226.5,17.46,15.36,81.65,17.77,0.0,39.0,4.0,Delivered,New
+ORD00325,2025-06-13,Bengaluru,South Indian,Mini Meals,4,Swiggy,878.23,90.59,205.96,349.55,72.73,0.0,25.0,4.0,Delivered,Returning
+ORD00326,2025-06-29,Bengaluru,Chinese,Veg Fried Rice,1,Swiggy,180.71,23.42,42.83,63.66,19.89,0.0,24.0,4.0,Delivered,Returning
+ORD00327,2025-06-02,Bengaluru,Healthy,Chicken Salad Bowl,1,Dine-in,304.07,27.9,0.0,137.94,8.92,0.0,,4.0,Delivered,Loyal
+ORD00328,2025-06-22,Bengaluru,Desserts,Brownie,2,Swiggy,342.64,30.72,81.32,112.95,35.54,0.0,15.0,4.0,Delivered,New
+ORD00329,2025-06-28,Bengaluru,South Indian,Ghee Roast Dosa,2,Direct,374.56,23.36,26.74,146.57,39.05,0.0,35.0,5.0,Delivered,New
+ORD00330,2025-06-22,Bengaluru,North Indian,Dal Tadka,1,Zomato,194.39,25.16,46.88,81.22,17.99,0.0,35.0,4.0,Delivered,Loyal
+ORD00331,2025-06-26,Pune,Chinese,Veg Fried Rice,1,Swiggy,192.16,27.29,42.93,71.03,16.82,0.0,31.0,2.0,Delivered,New
+ORD00332,2025-06-28,Pune,Chinese,Chilli Paneer,1,Direct,221.69,13.55,16.64,87.53,17.54,0.0,23.0,3.0,Delivered,Returning
+ORD00333,2025-06-14,Bengaluru,Healthy,Veg Wrap,3,Zomato,614.07,70.73,161.41,207.72,61.5,0.0,32.0,5.0,Delivered,New
+ORD00334,2025-06-08,Pune,South Indian,Ghee Roast Dosa,2,Dine-in,404.88,30.18,0.0,143.04,15.91,0.0,,4.0,Delivered,Loyal
+ORD00335,2025-06-07,Bengaluru,Fast Food,Chicken Burger,2,Swiggy,481.22,44.2,118.18,181.64,33.19,0.0,35.0,4.0,Delivered,Returning
+ORD00336,2025-06-23,Pune,Healthy,Quinoa Bowl,1,Direct,282.25,32.28,19.42,111.69,19.64,0.0,33.0,5.0,Delivered,New
+ORD00337,2025-06-26,Bengaluru,Beverages,Mango Shake,3,Swiggy,543.34,71.18,133.02,138.29,53.12,0.0,35.0,4.0,Delivered,Loyal
+ORD00338,2025-06-07,Hyderabad,Fast Food,Chicken Burger,1,Zomato,224.38,22.55,53.74,92.08,18.9,0.0,42.0,3.0,Delivered,Returning
+ORD00339,2025-06-14,Bengaluru,Biryani,Mutton Biryani,1,Swiggy,436.34,54.06,96.77,204.47,16.45,0.0,30.0,4.0,Delivered,Loyal
+ORD00340,2025-06-06,Pune,South Indian,Masala Dosa,1,Swiggy,135.24,18.67,31.46,46.76,20.55,0.0,36.0,5.0,Delivered,New
+ORD00341,2025-06-24,Bengaluru,North Indian,Paneer Butter Masala,1,Swiggy,279.54,28.75,69.88,131.14,19.52,0.0,46.0,5.0,Delivered,Loyal
+ORD00342,2025-06-09,Bengaluru,Chinese,Veg Fried Rice,3,Zomato,542.75,76.09,132.26,198.26,55.2,0.0,34.0,5.0,Delivered,Returning
+ORD00343,2025-06-17,Pune,Chinese,Veg Fried Rice,2,Zomato,386.04,49.03,98.41,139.2,40.01,0.0,40.0,2.0,Delivered,New
+ORD00344,2025-06-10,Chennai,North Indian,Dal Tadka,1,Zomato,196.84,17.57,47.0,77.96,18.38,0.0,26.0,4.0,Delivered,Returning
+ORD00345,2025-06-26,Pune,Healthy,Chicken Wrap,2,Zomato,511.05,45.95,126.67,192.26,32.41,0.0,31.0,5.0,Delivered,Returning
+ORD00346,2025-06-15,Chennai,Chinese,Veg Hakka Noodles,2,Dine-in,390.65,40.5,0.0,153.48,16.69,0.0,,5.0,Delivered,New
+ORD00347,2025-06-06,Bengaluru,Biryani,Paneer Biryani,1,Swiggy,300.35,40.18,71.78,125.13,20.11,0.0,38.0,3.0,Delivered,Loyal
+ORD00348,2025-06-03,Hyderabad,South Indian,Mini Meals,1,Zomato,210.19,24.4,51.05,91.69,19.2,0.0,37.0,5.0,Delivered,New
+ORD00349,2025-06-14,Chennai,Fast Food,Chicken Wings,1,Swiggy,294.82,32.85,74.29,119.82,16.99,0.0,38.0,4.0,Delivered,Loyal
+ORD00350,2025-06-19,Bengaluru,Healthy,Paneer Salad Bowl,1,Dine-in,247.84,20.32,0.0,104.15,7.47,0.0,,5.0,Delivered,New
+ORD00351,2025-06-16,Chennai,South Indian,Mini Meals,2,Zomato,464.05,40.23,109.27,184.28,35.89,0.0,36.0,5.0,Delivered,Loyal
+ORD00352,2025-06-06,Pune,North Indian,Chicken Biryani,1,Swiggy,329.94,33.65,73.65,152.38,17.72,0.0,31.0,4.0,Delivered,New
+ORD00353,2025-06-18,Pune,North Indian,Paneer Butter Masala,1,Zomato,296.14,41.87,72.59,122.39,19.76,0.0,19.0,4.0,Delivered,New
+ORD00354,2025-06-23,Bengaluru,North Indian,Paneer Butter Masala,1,Direct,282.35,25.91,20.01,119.98,17.62,0.0,27.0,5.0,Delivered,Returning
+ORD00355,2025-06-11,Chennai,Desserts,Brownie,1,Direct,165.12,14.27,11.48,58.5,17.47,0.0,31.0,5.0,Delivered,Returning
+ORD00356,2025-06-21,Chennai,North Indian,Dal Tadka,1,Direct,188.98,17.21,13.97,77.04,16.65,0.0,32.0,4.0,Delivered,Returning
+ORD00357,2025-06-02,Bengaluru,North Indian,Dal Tadka,2,Direct,400.62,35.95,26.52,146.82,38.87,0.0,36.0,4.0,Delivered,New
+ORD00358,2025-06-15,Bengaluru,South Indian,Ghee Roast Dosa,2,Dine-in,384.42,36.33,0.0,137.67,15.7,0.0,,4.0,Delivered,New
+ORD00359,2025-06-27,Bengaluru,Desserts,Rasmalai,1,Swiggy,153.53,12.98,34.02,52.88,19.87,0.0,34.0,5.0,Delivered,Returning
+ORD00360,2025-06-22,Pune,Fast Food,French Fries,3,Swiggy,404.8,56.18,95.03,124.91,53.08,0.0,26.0,5.0,Delivered,Returning
+ORD00361,2025-06-19,Bengaluru,South Indian,Masala Dosa,1,Swiggy,136.7,18.81,35.19,45.94,17.72,0.0,38.0,4.0,Delivered,Returning
+ORD00362,2025-06-21,Hyderabad,South Indian,Paneer Dosa,1,Zomato,182.45,17.71,42.94,64.59,20.36,0.0,23.0,4.0,Delivered,New
+ORD00363,2025-06-01,Pune,South Indian,Idli Vada,1,Swiggy,114.14,11.74,25.27,37.43,16.55,0.0,21.0,5.0,Delivered,Loyal
+ORD00364,2025-06-08,Pune,Fast Food,French Fries,1,Zomato,132.56,14.46,34.29,45.81,17.53,0.0,38.0,5.0,Delivered,Returning
+ORD00365,2025-06-17,Chennai,North Indian,Paneer Butter Masala,1,Direct,292.46,20.69,21.7,116.85,16.48,0.0,26.0,4.0,Delivered,New
+ORD00366,2025-06-05,Bengaluru,Desserts,Rasmalai,2,Swiggy,303.39,28.06,69.64,103.99,40.86,0.0,20.0,5.0,Delivered,New
+ORD00367,2025-06-10,Bengaluru,Chinese,Chilli Paneer,2,Zomato,468.19,65.63,110.02,183.99,39.29,0.0,30.0,5.0,Delivered,New
+ORD00368,2025-06-11,Bengaluru,North Indian,Chicken Biryani,1,Zomato,336.95,32.87,90.8,148.84,20.29,0.0,23.0,4.0,Delivered,Returning
+ORD00369,2025-06-28,Bengaluru,Healthy,Chicken Wrap,1,Zomato,266.6,26.46,64.33,99.05,20.69,0.0,27.0,3.0,Delivered,Loyal
+ORD00370,2025-06-13,Bengaluru,Biryani,Paneer Biryani,3,Swiggy,965.53,112.73,225.61,407.41,48.68,0.0,34.0,5.0,Delivered,New
+ORD00371,2025-06-07,Chennai,Fast Food,Chicken Burger,1,Direct,231.95,23.54,16.74,96.74,17.49,0.0,15.0,3.0,Delivered,New
+ORD00372,2025-06-06,Bengaluru,North Indian,Chicken Biryani,1,Direct,316.29,30.86,20.69,140.65,20.03,0.0,40.0,1.0,Delivered,New
+ORD00373,2025-06-01,Bengaluru,Chinese,Chicken Fried Rice,1,Swiggy,242.32,30.25,56.65,92.92,19.58,0.0,31.0,3.0,Delivered,New
+ORD00374,2025-06-22,Hyderabad,Biryani,Egg Biryani,1,Dine-in,262.21,25.46,0.0,105.87,7.46,0.0,,5.0,Delivered,Loyal
+ORD00375,2025-06-09,Bengaluru,South Indian,Paneer Dosa,3,Direct,580.86,44.59,40.29,200.64,57.88,0.0,31.0,5.0,Delivered,New
+ORD00376,2025-06-06,Bengaluru,North Indian,Paneer Butter Masala,1,Swiggy,273.0,38.49,63.52,121.4,18.2,0.0,43.0,4.0,Delivered,Returning
+ORD00377,2025-06-23,Chennai,Biryani,Mutton Biryani,1,Swiggy,444.95,59.24,98.76,208.91,17.18,0.0,41.0,5.0,Delivered,Returning
+ORD00378,2025-06-03,Hyderabad,North Indian,Veg Biryani,1,Swiggy,246.92,23.53,56.78,106.23,19.37,0.0,23.0,5.0,Delivered,Returning
+ORD00379,2025-06-27,Bengaluru,Chinese,Chicken Fried Rice,1,Swiggy,233.63,31.31,58.56,102.29,17.82,0.0,20.0,4.0,Delivered,New
+ORD00380,2025-06-03,Bengaluru,Fast Food,Chicken Burger,2,Swiggy,482.82,63.35,112.25,174.96,36.42,0.0,39.0,4.0,Delivered,New
+ORD00381,2025-07-24,Chennai,Biryani,Chicken Dum Biryani,1,Dine-in,327.82,37.16,0.0,155.31,8.46,0.0,,3.0,Delivered,New
+ORD00382,2025-07-11,Bengaluru,Biryani,Family Chicken Biryani,1,Swiggy,708.16,65.86,168.98,364.87,20.1,0.0,24.0,3.0,Delivered,Returning
+ORD00383,2025-07-06,Hyderabad,Chinese,Chicken Fried Rice,1,Swiggy,237.83,27.76,56.7,90.74,19.08,0.0,20.0,4.0,Delivered,Loyal
+ORD00384,2025-07-10,Bengaluru,Biryani,Paneer Biryani,1,Dine-in,319.21,28.1,0.0,120.75,8.5,0.0,,5.0,Delivered,New
+ORD00385,2025-07-24,Bengaluru,Fast Food,Chicken Burger,3,Zomato,667.48,89.62,163.84,289.19,54.73,0.0,29.0,4.0,Delivered,Returning
+ORD00386,2025-07-29,Pune,Desserts,Brownie,1,Swiggy,171.36,21.73,38.0,58.23,19.96,50.15,44.0,3.0,Cancelled,New
+ORD00387,2025-07-31,Chennai,South Indian,Masala Dosa,1,Direct,148.04,12.96,10.7,46.0,18.12,0.0,44.0,5.0,Delivered,New
+ORD00388,2025-07-10,Bengaluru,South Indian,Ghee Roast Dosa,1,Zomato,192.3,24.22,46.96,75.55,19.42,0.0,28.0,5.0,Delivered,Loyal
+ORD00389,2025-07-01,Pune,North Indian,Butter Naan,1,Direct,67.2,7.34,4.83,21.71,18.1,0.0,31.0,5.0,Delivered,Returning
+ORD00390,2025-07-08,Hyderabad,Biryani,Family Chicken Biryani,2,Swiggy,1464.23,179.97,357.36,689.47,37.64,0.0,40.0,5.0,Delivered,New
+ORD00391,2025-07-13,Bengaluru,South Indian,Masala Dosa,1,Direct,147.91,11.98,10.07,49.89,17.43,0.0,41.0,5.0,Delivered,New
+ORD00392,2025-07-11,Bengaluru,Desserts,Rasmalai,1,Dine-in,145.03,16.17,0.0,56.91,8.46,0.0,,3.0,Delivered,New
+ORD00393,2025-07-03,Hyderabad,Fast Food,Chicken Burger,2,Zomato,440.36,59.91,114.45,174.75,38.16,0.0,24.0,5.0,Delivered,Returning
+ORD00394,2025-07-11,Chennai,South Indian,Ghee Roast Dosa,3,Swiggy,613.83,59.84,140.77,229.62,52.02,0.0,36.0,4.0,Delivered,New
+ORD00395,2025-07-02,Chennai,Fast Food,Chicken Burger,4,Swiggy,908.95,96.6,210.99,364.21,69.34,0.0,38.0,3.0,Delivered,Returning
+ORD00396,2025-07-15,Hyderabad,South Indian,Ghee Roast Dosa,1,Zomato,192.09,25.76,44.73,72.03,18.79,0.0,31.0,4.0,Delivered,New
+ORD00397,2025-07-05,Pune,South Indian,Paneer Dosa,1,Dine-in,176.54,11.91,0.0,65.32,7.66,0.0,,3.0,Delivered,Returning
+ORD00398,2025-07-15,Pune,South Indian,Idli Vada,2,Zomato,237.36,30.03,56.15,73.58,41.22,162.99,40.0,3.0,Refunded,Returning
+ORD00399,2025-07-19,Hyderabad,Desserts,Brownie,1,Zomato,158.46,22.37,41.28,60.01,16.99,0.0,28.0,5.0,Delivered,Returning
+ORD00400,2025-07-01,Pune,Biryani,Mutton Biryani,2,Swiggy,826.08,71.61,205.22,412.58,38.04,0.0,29.0,5.0,Delivered,Returning
+ORD00401,2025-07-19,Bengaluru,Desserts,Brownie,1,Swiggy,169.05,16.51,43.81,54.44,19.18,46.45,39.0,4.0,Cancelled,Loyal
+ORD00402,2025-07-12,Pune,Fast Food,Loaded Fries,1,Direct,211.86,23.08,14.29,85.57,16.6,0.0,34.0,4.0,Delivered,New
+ORD00403,2025-07-13,Bengaluru,Healthy,Veg Wrap,1,Dine-in,202.79,23.47,0.0,73.76,8.89,0.0,,5.0,Delivered,New
+ORD00404,2025-07-24,Chennai,South Indian,Masala Dosa,1,Dine-in,138.46,13.58,0.0,51.78,7.89,0.0,,5.0,Delivered,New
+ORD00405,2025-07-12,Pune,Chinese,Chicken Hakka Noodles,2,Swiggy,457.8,46.53,112.4,203.49,35.51,0.0,34.0,4.0,Delivered,New
+ORD00406,2025-07-02,Hyderabad,South Indian,Masala Dosa,1,Swiggy,133.35,18.9,32.98,50.15,18.16,0.0,39.0,5.0,Delivered,Returning
+ORD00407,2025-07-01,Pune,Biryani,Egg Biryani,1,Swiggy,258.89,23.08,61.54,108.86,18.89,0.0,28.0,1.0,Delivered,Returning
+ORD00408,2025-07-11,Bengaluru,Biryani,Egg Biryani,2,Dine-in,528.3,35.84,0.0,208.67,17.88,0.0,,3.0,Delivered,Loyal
+ORD00409,2025-07-18,Chennai,Fast Food,Chicken Wings,3,Swiggy,834.63,97.64,214.81,391.77,55.93,0.0,27.0,4.0,Delivered,New
+ORD00410,2025-07-09,Chennai,South Indian,Paneer Dosa,3,Swiggy,578.47,62.43,130.51,186.08,60.14,0.0,32.0,4.0,Delivered,Loyal
+ORD00411,2025-07-19,Hyderabad,North Indian,Paneer Butter Masala,2,Swiggy,588.55,71.73,145.17,260.13,33.11,0.0,45.0,5.0,Delivered,New
+ORD00412,2025-07-14,Pune,Desserts,Ice Cream Sundae,1,Swiggy,187.44,18.96,43.54,63.78,20.06,0.0,28.0,5.0,Delivered,New
+ORD00413,2025-07-26,Bengaluru,Beverages,Cold Coffee,3,Swiggy,463.99,42.66,104.84,122.74,50.48,0.0,43.0,4.0,Delivered,Returning
+ORD00414,2025-07-03,Chennai,Desserts,Ice Cream Sundae,1,Swiggy,193.02,22.98,43.97,58.38,20.54,0.0,42.0,4.0,Delivered,Loyal
+ORD00415,2025-07-19,Bengaluru,Healthy,Veg Wrap,3,Swiggy,653.04,56.03,164.82,222.76,54.8,0.0,35.0,4.0,Delivered,Returning
+ORD00416,2025-07-26,Chennai,Biryani,Chicken Dum Biryani,1,Dine-in,339.57,33.48,0.0,159.66,8.37,0.0,,3.0,Delivered,Loyal
+ORD00417,2025-07-22,Bengaluru,Desserts,Rasmalai,2,Direct,305.31,33.25,21.95,102.87,35.07,0.0,30.0,5.0,Delivered,Returning
+ORD00418,2025-07-30,Hyderabad,South Indian,Ghee Roast Dosa,2,Swiggy,378.59,37.49,95.06,150.61,34.52,0.0,36.0,3.0,Delivered,New
+ORD00419,2025-07-16,Hyderabad,Biryani,Mutton Biryani,1,Dine-in,443.48,40.27,0.0,223.97,8.27,0.0,,5.0,Delivered,New
+ORD00420,2025-07-07,Pune,Chinese,Chicken Hakka Noodles,1,Zomato,238.4,28.46,59.52,98.58,19.77,0.0,42.0,4.0,Delivered,Loyal
+ORD00421,2025-07-04,Hyderabad,Healthy,Quinoa Bowl,1,Swiggy,283.43,39.01,70.09,114.26,16.57,0.0,24.0,4.0,Delivered,New
+ORD00422,2025-07-09,Bengaluru,Biryani,Egg Biryani,1,Dine-in,261.16,20.98,0.0,108.63,7.61,0.0,,3.0,Delivered,Returning
+ORD00423,2025-07-26,Bengaluru,Desserts,Brownie,1,Direct,170.84,12.08,11.24,56.32,16.57,0.0,43.0,5.0,Delivered,Returning
+ORD00424,2025-07-22,Chennai,Beverages,Mango Shake,2,Direct,352.12,26.73,26.58,100.88,32.87,0.0,38.0,4.0,Delivered,New
+ORD00425,2025-07-23,Hyderabad,North Indian,Butter Naan,1,Zomato,66.66,7.31,15.61,23.98,19.07,0.0,39.0,4.0,Delivered,Returning
+ORD00426,2025-07-24,Hyderabad,Healthy,Quinoa Bowl,1,Swiggy,290.72,27.76,75.28,120.85,16.98,0.0,50.0,3.0,Delivered,New
+ORD00427,2025-07-10,Chennai,Beverages,Mango Shake,1,Dine-in,177.63,11.32,0.0,48.84,7.61,0.0,,5.0,Delivered,Loyal
+ORD00428,2025-07-18,Bengaluru,North Indian,Butter Naan,3,Swiggy,199.77,23.83,50.88,65.98,58.36,0.0,34.0,4.0,Delivered,New
+ORD00429,2025-07-30,Bengaluru,Healthy,Chicken Wrap,1,Swiggy,255.68,23.28,57.36,96.03,20.7,0.0,26.0,5.0,Delivered,New
+ORD00430,2025-07-12,Bengaluru,South Indian,Ghee Roast Dosa,1,Zomato,186.99,26.29,48.75,73.62,17.62,0.0,37.0,5.0,Delivered,Loyal
+ORD00431,2025-07-22,Hyderabad,North Indian,Chicken Biryani,1,Swiggy,319.25,30.04,75.07,155.12,19.38,0.0,27.0,4.0,Delivered,Loyal
+ORD00432,2025-07-18,Bengaluru,Healthy,Chicken Salad Bowl,3,Dine-in,981.15,81.16,0.0,435.97,25.47,0.0,,5.0,Delivered,Returning
+ORD00433,2025-07-07,Hyderabad,Fast Food,Chicken Burger,1,Zomato,223.49,28.65,58.53,84.74,18.29,0.0,31.0,4.0,Delivered,Returning
+ORD00434,2025-07-08,Chennai,North Indian,Chicken Biryani,2,Zomato,625.93,85.18,146.98,282.31,41.17,0.0,37.0,3.0,Delivered,Returning
+ORD00435,2025-07-08,Pune,Desserts,Gajar Halwa,1,Swiggy,143.75,14.42,35.34,48.22,20.0,0.0,34.0,5.0,Delivered,New
+ORD00436,2025-07-19,Bengaluru,Biryani,Chicken Dum Biryani,2,Dine-in,664.08,57.86,0.0,291.43,15.96,63.7,,5.0,Cancelled,Returning
+ORD00437,2025-07-25,Hyderabad,South Indian,Idli Vada,1,Swiggy,115.62,12.9,27.23,35.22,17.85,0.0,30.0,4.0,Delivered,Returning
+ORD00438,2025-07-20,Pune,Beverages,Iced Tea,1,Swiggy,113.76,13.89,25.25,25.66,18.66,0.0,43.0,2.0,Delivered,Returning
+ORD00439,2025-07-10,Chennai,Fast Food,Veg Burger,1,Zomato,187.78,21.69,47.23,61.16,19.55,0.0,32.0,4.0,Delivered,New
+ORD00440,2025-07-24,Pune,North Indian,Chicken Biryani,1,Zomato,315.38,38.09,84.9,153.19,16.23,0.0,23.0,2.0,Delivered,Returning
+ORD00441,2025-07-23,Chennai,Beverages,Fresh Lime Soda,2,Zomato,191.69,19.06,47.66,44.9,36.5,0.0,25.0,4.0,Delivered,Loyal
+ORD00442,2025-07-20,Pune,Healthy,Quinoa Bowl,1,Swiggy,276.99,37.3,69.04,125.95,20.2,0.0,30.0,4.0,Delivered,Loyal
+ORD00443,2025-07-25,Bengaluru,Fast Food,French Fries,1,Direct,134.46,13.18,9.75,40.79,18.19,0.0,32.0,5.0,Delivered,Loyal
+ORD00444,2025-07-29,Chennai,Fast Food,French Fries,2,Dine-in,264.67,22.45,0.0,83.57,17.39,0.0,,4.0,Delivered,Loyal
+ORD00445,2025-07-23,Pune,Chinese,Veg Hakka Noodles,2,Swiggy,400.39,55.35,92.55,135.88,35.43,0.0,43.0,3.0,Delivered,Returning
+ORD00446,2025-07-05,Chennai,Healthy,Paneer Salad Bowl,3,Swiggy,830.4,109.18,199.78,325.81,56.06,0.0,34.0,4.0,Delivered,Returning
+ORD00447,2025-07-08,Bengaluru,Beverages,Mango Shake,2,Swiggy,342.05,41.47,79.31,91.91,33.25,0.0,25.0,4.0,Delivered,Loyal
+ORD00448,2025-07-24,Bengaluru,South Indian,Masala Dosa,4,Dine-in,582.31,68.07,0.0,196.42,34.42,0.0,,4.0,Delivered,Returning
+ORD00449,2025-07-30,Bengaluru,Healthy,Chicken Wrap,2,Dine-in,530.98,55.87,0.0,204.49,16.56,0.0,,5.0,Delivered,Returning
+ORD00450,2025-07-03,Pune,Biryani,Egg Biryani,1,Zomato,263.64,25.0,69.46,104.11,16.5,0.0,29.0,4.0,Delivered,New
+ORD00451,2025-07-20,Chennai,Chinese,Veg Hakka Noodles,1,Swiggy,204.79,17.85,51.83,73.41,17.49,0.0,23.0,4.0,Delivered,Loyal
+ORD00452,2025-07-19,Hyderabad,Fast Food,Veg Burger,1,Direct,190.78,22.67,13.84,60.35,17.22,0.0,29.0,2.0,Delivered,Returning
+ORD00453,2025-07-17,Bengaluru,Beverages,Masala Chai,1,Dine-in,74.7,4.52,0.0,15.38,7.7,0.0,,5.0,Delivered,Loyal
+ORD00454,2025-07-07,Hyderabad,Beverages,Masala Chai,1,Swiggy,71.0,8.42,15.91,16.41,16.85,0.0,38.0,4.0,Delivered,Loyal
+ORD00455,2025-07-13,Hyderabad,Biryani,Chicken Dum Biryani,1,Swiggy,315.77,44.94,78.88,147.9,17.66,0.0,24.0,4.0,Delivered,Returning
+ORD00456,2025-08-20,Hyderabad,North Indian,Veg Biryani,1,Swiggy,243.01,35.48,59.6,112.75,16.47,0.0,36.0,5.0,Delivered,Returning
+ORD00457,2025-08-03,Pune,Desserts,Gulab Jamun,1,Direct,109.36,8.72,7.92,29.62,17.8,0.0,41.0,4.0,Delivered,Returning
+ORD00458,2025-08-03,Pune,South Indian,Ghee Roast Dosa,1,Swiggy,195.23,26.54,45.85,74.05,16.73,0.0,46.0,4.0,Delivered,Returning
+ORD00459,2025-08-24,Bengaluru,Beverages,Mango Shake,1,Dine-in,177.6,15.06,0.0,49.21,8.65,0.0,,4.0,Delivered,New
+ORD00460,2025-08-22,Bengaluru,Beverages,Cold Coffee,2,Dine-in,306.68,26.75,0.0,73.78,17.06,0.0,,5.0,Delivered,Loyal
+ORD00461,2025-08-24,Chennai,Biryani,Family Chicken Biryani,2,Swiggy,1460.59,151.26,372.68,677.77,40.49,0.0,41.0,2.0,Delivered,Returning
+ORD00462,2025-08-18,Bengaluru,Biryani,Chicken Dum Biryani,1,Swiggy,327.25,34.45,73.95,155.38,18.19,0.0,37.0,5.0,Delivered,Returning
+ORD00463,2025-08-23,Hyderabad,Chinese,Chicken Fried Rice,1,Swiggy,228.83,23.41,57.62,91.15,16.79,0.0,23.0,4.0,Delivered,New
+ORD00464,2025-08-16,Pune,South Indian,Masala Dosa,2,Swiggy,266.59,28.95,62.68,99.03,33.05,0.0,,3.0,Delivered,New
+ORD00465,2025-08-15,Hyderabad,South Indian,Idli Vada,2,Dine-in,217.43,23.31,0.0,70.48,15.61,0.0,,5.0,Delivered,New
+ORD00466,2025-08-09,Pune,South Indian,Paneer Dosa,1,Dine-in,187.59,21.37,0.0,65.8,7.38,0.0,,4.0,Delivered,New
+ORD00467,2025-08-05,Pune,Fast Food,French Fries,1,Swiggy,125.02,11.61,29.22,45.96,19.83,0.0,26.0,4.0,Delivered,Returning
+ORD00468,2025-08-25,Pune,South Indian,Mini Meals,1,Swiggy,225.31,26.16,57.2,93.43,19.26,0.0,30.0,5.0,Delivered,New
+ORD00469,2025-08-25,Bengaluru,Beverages,Fresh Lime Soda,1,Zomato,100.84,12.29,26.57,24.2,17.49,0.0,32.0,4.0,Delivered,New
+ORD00470,2025-08-09,Bengaluru,Biryani,Mutton Biryani,1,Direct,405.16,40.79,30.04,199.82,18.13,0.0,32.0,5.0,Delivered,Loyal
+ORD00471,2025-08-29,Bengaluru,Chinese,Chicken Hakka Noodles,1,Swiggy,237.86,33.3,59.18,109.08,19.82,0.0,44.0,4.0,Delivered,Returning
+ORD00472,2025-08-01,Bengaluru,North Indian,Veg Biryani,1,Zomato,240.69,21.88,60.43,101.49,17.19,0.0,36.0,4.0,Delivered,Loyal
+ORD00473,2025-08-31,Bengaluru,Desserts,Gulab Jamun,2,Zomato,210.49,28.47,48.52,61.29,33.58,0.0,33.0,4.0,Delivered,New
+ORD00474,2025-08-11,Bengaluru,Beverages,Fresh Lime Soda,2,Dine-in,200.53,13.6,0.0,45.18,18.07,0.0,,4.0,Delivered,New
+ORD00475,2025-08-15,Pune,North Indian,Butter Naan,1,Swiggy,67.6,9.6,15.15,21.54,18.07,0.0,49.0,4.0,Delivered,Loyal
+ORD00476,2025-08-14,Chennai,Desserts,Gulab Jamun,1,Dine-in,115.02,11.53,0.0,30.17,7.65,0.0,,5.0,Delivered,New
+ORD00477,2025-08-10,Bengaluru,Biryani,Family Chicken Biryani,1,Swiggy,724.01,77.96,180.24,334.76,17.48,0.0,33.0,5.0,Delivered,New
+ORD00478,2025-08-05,Chennai,Beverages,Cold Coffee,1,Swiggy,160.76,22.19,36.15,38.85,19.17,0.0,23.0,4.0,Delivered,Loyal
+ORD00479,2025-08-20,Bengaluru,Chinese,Chicken Hakka Noodles,2,Zomato,489.03,62.76,121.9,215.77,38.06,0.0,29.0,4.0,Delivered,New
+ORD00480,2025-08-14,Bengaluru,Desserts,Rasmalai,2,Swiggy,299.8,38.33,74.89,107.09,33.29,0.0,44.0,5.0,Delivered,Loyal
+ORD00481,2025-08-27,Chennai,South Indian,Ghee Roast Dosa,1,Direct,187.46,21.41,13.59,75.46,18.5,0.0,33.0,2.0,Delivered,Returning
+ORD00482,2025-08-28,Bengaluru,Beverages,Fresh Lime Soda,1,Dine-in,95.06,7.6,0.0,23.81,7.49,0.0,,5.0,Delivered,Returning
+ORD00483,2025-08-16,Bengaluru,Beverages,Mango Shake,1,Zomato,173.45,22.49,44.59,52.48,18.59,0.0,29.0,5.0,Delivered,Loyal
+ORD00484,2025-08-15,Pune,Desserts,Ice Cream Sundae,2,Swiggy,364.03,45.0,83.16,111.26,36.12,0.0,47.0,5.0,Delivered,New
+ORD00485,2025-08-22,Chennai,North Indian,Butter Naan,2,Swiggy,148.33,16.8,34.48,44.91,33.82,0.0,31.0,5.0,Delivered,Loyal
+ORD00486,2025-08-15,Pune,Chinese,Veg Fried Rice,2,Swiggy,384.66,48.0,90.04,124.26,34.08,0.0,28.0,4.0,Delivered,Returning
+ORD00487,2025-08-03,Bengaluru,Desserts,Ice Cream Sundae,1,Dine-in,185.2,11.81,0.0,55.42,9.01,0.0,,5.0,Delivered,New
+ORD00488,2025-08-17,Pune,Biryani,Chicken Dum Biryani,1,Swiggy,316.77,39.44,78.86,142.57,16.24,0.0,44.0,4.0,Delivered,Returning
+ORD00489,2025-08-30,Pune,Fast Food,Chicken Wings,1,Direct,297.41,29.13,20.04,128.23,16.28,0.0,36.0,5.0,Delivered,Loyal
+ORD00490,2025-08-14,Pune,South Indian,Masala Dosa,1,Zomato,137.96,19.42,34.29,48.88,18.7,0.0,30.0,4.0,Delivered,New
+ORD00491,2025-08-15,Hyderabad,Biryani,Paneer Biryani,1,Zomato,300.14,42.91,71.94,128.53,16.26,0.0,33.0,4.0,Delivered,Returning
+ORD00492,2025-08-20,Bengaluru,Biryani,Paneer Biryani,1,Swiggy,296.04,43.57,65.8,127.79,19.6,0.0,34.0,2.0,Delivered,Returning
+ORD00493,2025-08-10,Bengaluru,Fast Food,Loaded Fries,1,Swiggy,214.76,26.7,55.33,84.09,16.5,0.0,38.0,4.0,Delivered,Loyal
+ORD00494,2025-08-30,Bengaluru,South Indian,Paneer Dosa,3,Zomato,569.47,73.49,132.48,201.98,60.85,0.0,31.0,4.0,Delivered,Returning
+ORD00495,2025-08-24,Bengaluru,Fast Food,Chicken Burger,1,Zomato,246.76,28.41,59.54,92.46,16.93,0.0,39.0,4.0,Delivered,New
+ORD00496,2025-08-07,Bengaluru,Beverages,Fresh Lime Soda,1,Direct,107.14,11.54,7.76,21.62,18.19,0.0,37.0,5.0,Delivered,Returning
+ORD00497,2025-08-01,Bengaluru,South Indian,Mini Meals,1,Direct,222.21,21.63,15.09,90.06,18.05,0.0,43.0,2.0,Delivered,Loyal
+ORD00498,2025-08-24,Pune,North Indian,Chicken Biryani,1,Swiggy,337.6,31.58,79.16,158.67,19.14,0.0,42.0,4.0,Delivered,Loyal
+ORD00499,2025-08-29,Bengaluru,South Indian,Ghee Roast Dosa,1,Swiggy,192.14,18.48,43.72,71.15,20.32,0.0,40.0,5.0,Delivered,Returning
+ORD00500,2025-08-03,Chennai,Biryani,Chicken Dum Biryani,2,Swiggy,681.56,63.02,173.39,326.18,35.04,0.0,40.0,4.0,Delivered,New
+ORD00501,2025-08-19,Pune,Chinese,Chicken Hakka Noodles,1,Direct,254.65,17.5,18.63,96.61,16.66,0.0,37.0,4.0,Delivered,Loyal
+ORD00502,2025-08-28,Pune,Chinese,Chicken Fried Rice,3,Direct,693.48,61.75,44.73,272.72,55.94,0.0,34.0,4.0,Delivered,New
+ORD00503,2025-08-03,Pune,Fast Food,Chicken Burger,1,Dine-in,236.44,26.49,0.0,84.34,8.16,0.0,,4.0,Delivered,Returning
+ORD00504,2025-08-04,Pune,Desserts,Gulab Jamun,1,Dine-in,108.13,13.14,0.0,32.66,8.77,0.0,,5.0,Delivered,Returning
+ORD00505,2025-08-06,Bengaluru,North Indian,Veg Biryani,1,Swiggy,247.92,31.24,63.92,100.12,18.14,0.0,29.0,5.0,Delivered,Returning
+ORD00506,2025-08-15,Bengaluru,Fast Food,Veg Burger,1,Swiggy,182.8,19.1,44.19,67.72,19.99,0.0,32.0,2.0,Delivered,Returning
+ORD00507,2025-08-25,Pune,North Indian,Paneer Butter Masala,1,Swiggy,279.25,26.6,68.52,121.75,17.44,0.0,30.0,5.0,Delivered,New
+ORD00508,2025-08-18,Bengaluru,South Indian,Idli Vada,1,Zomato,118.65,15.04,27.48,35.57,20.47,0.0,41.0,4.0,Delivered,New
+ORD00509,2025-08-25,Bengaluru,Chinese,Veg Fried Rice,1,Swiggy,184.42,25.67,42.24,70.94,18.53,0.0,41.0,4.0,Delivered,Returning
+ORD00510,2025-08-16,Bengaluru,Biryani,Chicken Dum Biryani,1,Zomato,343.81,36.88,92.01,143.45,18.43,0.0,24.0,3.0,Delivered,Returning
+ORD00511,2025-08-04,Bengaluru,Fast Food,Veg Burger,2,Direct,363.24,41.22,25.59,126.73,35.76,0.0,24.0,5.0,Delivered,Loyal
+ORD00512,2025-08-02,Bengaluru,Biryani,Egg Biryani,1,Zomato,259.26,33.32,62.23,110.52,18.46,0.0,37.0,5.0,Delivered,New
+ORD00513,2025-08-02,Pune,Fast Food,French Fries,1,Swiggy,135.7,13.36,30.38,43.61,18.72,0.0,32.0,1.0,Delivered,New
+ORD00514,2025-08-11,Bengaluru,South Indian,Idli Vada,1,Zomato,112.87,13.23,28.28,35.0,16.52,0.0,36.0,4.0,Delivered,Returning
+ORD00515,2025-08-13,Hyderabad,South Indian,Mini Meals,1,Swiggy,214.52,26.7,48.32,86.41,17.05,0.0,35.0,4.0,Delivered,Loyal
+ORD00516,2025-08-12,Bengaluru,Chinese,Chicken Hakka Noodles,1,Dine-in,234.56,27.28,0.0,98.16,7.66,0.0,,4.0,Delivered,Returning
+ORD00517,2025-08-26,Hyderabad,Beverages,Cold Coffee,2,Swiggy,306.74,38.82,70.74,73.53,37.23,0.0,25.0,4.0,Delivered,New
+ORD00518,2025-08-24,Chennai,Biryani,Family Chicken Biryani,1,Direct,708.06,59.86,49.4,364.17,17.86,0.0,43.0,5.0,Delivered,Returning
+ORD00519,2025-08-06,Bengaluru,Fast Food,Veg Burger,1,Dine-in,180.32,18.49,0.0,59.02,8.94,0.0,,4.0,Delivered,Loyal
+ORD00520,2025-08-02,Bengaluru,Beverages,Mango Shake,1,Zomato,182.75,24.84,46.41,46.39,17.99,0.0,31.0,4.0,Delivered,Returning
+ORD00521,2025-08-18,Pune,South Indian,Mini Meals,2,Swiggy,449.05,42.66,113.51,164.81,37.41,55.91,42.0,5.0,Cancelled,New
+ORD00522,2025-08-20,Bengaluru,South Indian,Mini Meals,2,Swiggy,434.32,58.51,99.89,162.94,35.72,0.0,21.0,4.0,Delivered,Returning
+ORD00523,2025-08-24,Chennai,Healthy,Quinoa Bowl,2,Zomato,570.56,54.01,133.16,226.25,36.9,0.0,42.0,4.0,Delivered,Returning
+ORD00524,2025-08-10,Bengaluru,Desserts,Gulab Jamun,4,Swiggy,427.54,57.41,95.17,118.55,79.73,0.0,39.0,5.0,Delivered,Returning
+ORD00525,2025-08-26,Chennai,Biryani,Chicken Dum Biryani,1,Zomato,336.18,44.25,88.22,157.44,16.71,0.0,42.0,5.0,Delivered,New
+ORD00526,2025-08-25,Chennai,Desserts,Brownie,2,Zomato,304.35,37.24,72.05,116.29,40.65,0.0,34.0,5.0,Delivered,New
+ORD00527,2025-08-21,Chennai,Beverages,Cold Coffee,1,Swiggy,156.75,14.41,37.75,37.19,19.98,0.0,41.0,3.0,Delivered,Returning
+ORD00528,2025-08-21,Pune,Chinese,Chicken Hakka Noodles,3,Direct,759.42,60.94,54.03,324.97,59.95,0.0,24.0,,Delivered,Returning
+ORD00529,2025-08-29,Pune,Chinese,Veg Hakka Noodles,2,Direct,365.56,30.46,26.53,147.3,35.76,0.0,27.0,4.0,Delivered,New
+ORD00530,2025-08-13,Pune,Fast Food,Chicken Burger,3,Direct,664.88,63.78,43.78,286.2,61.75,0.0,32.0,4.0,Delivered,Loyal
+ORD00531,2025-08-05,Bengaluru,South Indian,Masala Dosa,1,Zomato,134.31,12.34,31.68,51.45,19.59,0.0,42.0,4.0,Delivered,New
+ORD00532,2025-08-27,Bengaluru,Desserts,Rasmalai,1,Swiggy,156.67,17.61,39.62,55.37,16.99,0.0,44.0,5.0,Delivered,Returning
+ORD00533,2025-08-18,Chennai,Biryani,Mutton Biryani,1,Direct,449.75,43.75,29.83,211.83,19.53,0.0,28.0,4.0,Delivered,New
+ORD00534,2025-09-08,Bengaluru,Desserts,Brownie,1,Dine-in,154.64,17.89,0.0,59.65,7.73,0.0,,3.0,Delivered,Loyal
+ORD00535,2025-09-14,Bengaluru,Fast Food,Chicken Wings,1,Dine-in,266.58,22.55,0.0,126.95,7.76,0.0,,3.0,Delivered,New
+ORD00536,2025-09-23,Hyderabad,South Indian,Idli Vada,1,Swiggy,107.04,13.27,24.08,38.12,16.45,0.0,30.0,5.0,Delivered,New
+ORD00537,2025-09-19,Bengaluru,Biryani,Paneer Biryani,3,Direct,920.97,100.03,64.64,388.87,50.79,0.0,37.0,5.0,Delivered,New
+ORD00538,2025-09-18,Bengaluru,Fast Food,Veg Burger,1,Swiggy,181.43,26.01,45.74,63.73,18.74,0.0,32.0,5.0,Delivered,Loyal
+ORD00539,2025-09-18,Bengaluru,Desserts,Ice Cream Sundae,3,Swiggy,573.84,69.82,148.36,185.86,59.95,0.0,31.0,5.0,Delivered,Returning
+ORD00540,2025-09-29,Hyderabad,Chinese,Chicken Hakka Noodles,2,Swiggy,483.29,61.84,124.02,198.65,38.15,0.0,18.0,4.0,Delivered,Returning
+ORD00541,2025-09-23,Chennai,Chinese,Chilli Paneer,1,Swiggy,231.32,30.91,56.87,83.61,20.42,0.0,28.0,2.0,Delivered,Returning
+ORD00542,2025-09-24,Bengaluru,Biryani,Mutton Biryani,2,Swiggy,891.32,81.34,205.6,403.22,32.91,0.0,27.0,4.0,Delivered,New
+ORD00543,2025-09-24,Pune,Chinese,Veg Fried Rice,1,Swiggy,179.29,20.57,42.21,68.84,18.23,0.0,33.0,4.0,Delivered,Loyal
+ORD00544,2025-09-25,Bengaluru,Chinese,Chicken Fried Rice,1,Zomato,232.12,30.53,59.01,95.71,20.11,0.0,38.0,4.0,Delivered,Loyal
+ORD00545,2025-09-03,Pune,North Indian,Veg Biryani,1,Zomato,237.94,31.38,57.61,112.2,17.53,0.0,20.0,4.0,Delivered,Returning
+ORD00546,2025-09-09,Bengaluru,Desserts,Brownie,1,Swiggy,159.79,18.5,36.4,60.37,17.54,0.0,22.0,5.0,Delivered,Returning
+ORD00547,2025-09-07,Pune,Healthy,Veg Wrap,1,Zomato,205.62,23.64,50.49,76.46,16.62,0.0,32.0,5.0,Delivered,New
+ORD00548,2025-09-15,Bengaluru,Chinese,Chilli Paneer,2,Zomato,463.4,65.31,115.68,185.84,36.81,0.0,57.0,5.0,Delivered,Returning
+ORD00549,2025-09-10,Hyderabad,Chinese,Veg Fried Rice,4,Swiggy,696.2,79.15,175.0,266.2,80.65,0.0,29.0,1.0,Delivered,New
+ORD00550,2025-09-09,Bengaluru,Fast Food,Loaded Fries,2,Swiggy,428.21,62.7,95.86,168.15,40.08,0.0,35.0,5.0,Delivered,Returning
+ORD00551,2025-09-01,Chennai,North Indian,Chicken Biryani,1,Dine-in,309.07,30.94,0.0,145.57,8.15,0.0,,5.0,Delivered,New
+ORD00552,2025-09-09,Bengaluru,South Indian,Masala Dosa,2,Zomato,299.92,44.09,72.33,92.11,37.83,0.0,35.0,5.0,Delivered,Returning
+ORD00553,2025-09-28,Pune,Healthy,Veg Wrap,1,Swiggy,212.29,19.5,51.75,71.37,16.35,0.0,42.0,5.0,Delivered,New
+ORD00554,2025-09-27,Pune,North Indian,Veg Biryani,1,Swiggy,267.46,35.81,66.83,110.92,17.1,0.0,26.0,4.0,Delivered,Returning
+ORD00555,2025-09-10,Hyderabad,Chinese,Chilli Paneer,2,Zomato,450.66,49.07,108.59,170.28,34.86,0.0,40.0,4.0,Delivered,Loyal
+ORD00556,2025-09-25,Hyderabad,Fast Food,Veg Burger,3,Dine-in,552.91,61.04,0.0,183.88,25.76,0.0,,5.0,Delivered,New
+ORD00557,2025-09-04,Hyderabad,Desserts,Ice Cream Sundae,1,Swiggy,185.45,26.64,44.2,59.43,19.99,0.0,23.0,4.0,Delivered,Returning
+ORD00558,2025-09-05,Hyderabad,North Indian,Veg Biryani,2,Zomato,490.97,67.59,115.07,202.62,34.84,0.0,31.0,4.0,Delivered,New
+ORD00559,2025-09-12,Bengaluru,North Indian,Paneer Butter Masala,1,Swiggy,269.67,24.77,66.87,129.66,16.82,0.0,42.0,4.0,Delivered,Returning
+ORD00560,2025-09-06,Chennai,South Indian,Mini Meals,1,Zomato,236.13,34.93,55.91,80.94,18.37,0.0,39.0,4.0,Delivered,Returning
+ORD00561,2025-09-26,Hyderabad,South Indian,Paneer Dosa,2,Zomato,353.7,44.25,89.97,130.71,36.77,0.0,31.0,3.0,Delivered,Returning
+ORD00562,2025-09-16,Hyderabad,Biryani,Egg Biryani,3,Direct,828.48,82.97,57.47,345.37,55.79,0.0,31.0,2.0,Delivered,New
+ORD00563,2025-09-29,Hyderabad,Beverages,Cold Coffee,1,Swiggy,161.11,23.8,41.21,38.54,17.09,0.0,28.0,5.0,Delivered,Returning
+ORD00564,2025-09-10,Hyderabad,Fast Food,Chicken Wings,1,Swiggy,285.29,36.44,66.17,120.96,19.15,0.0,37.0,1.0,Delivered,New
+ORD00565,2025-09-13,Bengaluru,South Indian,Masala Dosa,1,Direct,150.67,15.95,10.33,46.06,17.98,24.36,29.0,5.0,Cancelled,Returning
+ORD00566,2025-09-19,Bengaluru,North Indian,Paneer Butter Masala,2,Dine-in,558.64,58.84,0.0,235.08,17.98,0.0,,5.0,Delivered,New
+ORD00567,2025-09-03,Hyderabad,Beverages,Masala Chai,1,Swiggy,70.97,10.38,17.64,15.42,16.29,0.0,31.0,3.0,Delivered,Returning
+ORD00568,2025-09-29,Bengaluru,South Indian,Ghee Roast Dosa,2,Zomato,405.94,41.36,109.32,139.7,32.91,0.0,29.0,5.0,Delivered,New
+ORD00569,2025-09-24,Bengaluru,South Indian,Mini Meals,1,Swiggy,228.88,23.77,51.59,85.22,19.61,0.0,25.0,5.0,Delivered,New
+ORD00570,2025-09-16,Pune,North Indian,Butter Naan,2,Zomato,137.64,12.87,32.36,43.82,33.82,0.0,18.0,4.0,Delivered,New
+ORD00571,2025-09-16,Pune,Fast Food,Chicken Wings,1,Dine-in,275.07,20.66,0.0,129.66,9.15,0.0,,4.0,Delivered,Loyal
+ORD00572,2025-09-20,Bengaluru,South Indian,Mini Meals,1,Zomato,216.24,20.78,57.6,81.38,16.22,0.0,42.0,5.0,Delivered,New
+ORD00573,2025-09-02,Hyderabad,Chinese,Chilli Paneer,1,Swiggy,242.15,32.2,60.93,86.3,17.31,25.03,32.0,4.0,Refunded,New
+ORD00574,2025-09-21,Bengaluru,North Indian,Butter Naan,1,Dine-in,72.48,7.37,0.0,23.2,7.88,0.0,,3.0,Delivered,Loyal
+ORD00575,2025-09-10,Chennai,Desserts,Ice Cream Sundae,1,Dine-in,171.62,21.21,0.0,62.7,7.86,0.0,,5.0,Delivered,Returning
+ORD00576,2025-09-12,Chennai,Healthy,Chicken Salad Bowl,2,Swiggy,613.9,83.66,140.01,290.58,37.96,0.0,33.0,1.0,Delivered,Loyal
+ORD00577,2025-09-09,Hyderabad,North Indian,Dal Tadka,1,Swiggy,185.47,20.45,42.22,75.96,18.49,0.0,22.0,4.0,Delivered,New
+ORD00578,2025-09-23,Chennai,North Indian,Dal Tadka,2,Direct,371.18,25.57,25.74,161.07,33.53,0.0,47.0,5.0,Delivered,New
+ORD00579,2025-09-07,Chennai,North Indian,Veg Biryani,1,Dine-in,268.08,24.87,0.0,112.11,8.84,0.0,,4.0,Delivered,Returning
+ORD00580,2025-09-23,Hyderabad,North Indian,Paneer Butter Masala,1,Dine-in,289.54,19.68,0.0,129.34,8.3,0.0,,4.0,Delivered,New
+ORD00581,2025-09-11,Bengaluru,Desserts,Rasmalai,1,Swiggy,147.05,17.8,35.03,55.36,18.21,0.0,27.0,3.0,Delivered,Loyal
+ORD00582,2025-09-20,Chennai,Fast Food,Veg Burger,1,Dine-in,176.31,15.94,0.0,63.69,7.54,0.0,,5.0,Delivered,Returning
+ORD00583,2025-09-30,Bengaluru,Biryani,Paneer Biryani,3,Dine-in,944.7,103.71,0.0,366.13,21.99,0.0,,4.0,Delivered,Returning
+ORD00584,2025-09-29,Pune,Desserts,Rasmalai,1,Zomato,151.36,13.66,36.08,51.28,18.49,0.0,36.0,4.0,Delivered,Returning
+ORD00585,2025-09-19,Bengaluru,Healthy,Veg Wrap,2,Zomato,430.16,42.58,112.03,149.15,34.68,0.0,29.0,5.0,Delivered,New
+ORD00586,2025-09-16,Bengaluru,North Indian,Butter Naan,1,Swiggy,68.25,9.12,15.94,23.11,16.52,0.0,31.0,2.0,Delivered,Returning
+ORD00587,2025-09-28,Bengaluru,Chinese,Chilli Paneer,1,Zomato,225.73,32.46,54.43,92.0,19.49,0.0,36.0,3.0,Delivered,Loyal
+ORD00588,2025-09-24,Pune,Healthy,Quinoa Bowl,2,Direct,626.07,57.1,42.09,236.45,35.05,0.0,37.0,3.0,Delivered,New
+ORD00589,2025-09-18,Pune,North Indian,Chicken Biryani,1,Swiggy,331.04,48.79,81.4,137.82,17.32,0.0,36.0,5.0,Delivered,Returning
+ORD00590,2025-09-07,Bengaluru,Beverages,Cold Coffee,1,Swiggy,151.64,15.34,38.95,41.67,20.67,0.0,37.0,3.0,Delivered,Loyal
+ORD00591,2025-09-09,Bengaluru,Desserts,Gajar Halwa,1,Swiggy,146.35,18.41,32.32,52.19,17.5,0.0,45.0,5.0,Delivered,Loyal
+ORD00592,2025-09-05,Pune,South Indian,Mini Meals,2,Direct,443.87,33.03,30.7,172.37,37.24,0.0,42.0,4.0,Delivered,Returning
+ORD00593,2025-09-04,Pune,Chinese,Chilli Paneer,1,Zomato,242.04,26.49,60.91,85.4,20.19,0.0,36.0,5.0,Delivered,New
+ORD00594,2025-09-30,Hyderabad,Desserts,Ice Cream Sundae,1,Zomato,173.24,16.54,46.18,60.74,18.06,0.0,42.0,5.0,Delivered,New
+ORD00595,2025-09-15,Pune,Chinese,Chicken Fried Rice,3,Dine-in,714.36,67.23,0.0,293.92,27.11,0.0,,4.0,Delivered,New
+ORD00596,2025-09-09,Bengaluru,Healthy,Paneer Salad Bowl,2,Zomato,498.72,50.06,128.22,210.35,32.95,0.0,38.0,3.0,Delivered,New
+ORD00597,2025-09-17,Chennai,Beverages,Fresh Lime Soda,2,Dine-in,190.25,22.72,0.0,46.69,16.57,0.0,,4.0,Delivered,Returning
+ORD00598,2025-09-22,Hyderabad,Chinese,Chicken Hakka Noodles,3,Zomato,729.65,69.15,186.23,306.96,50.69,0.0,37.0,4.0,Delivered,Loyal
+ORD00599,2025-09-21,Bengaluru,Healthy,Chicken Salad Bowl,2,Direct,650.56,46.28,46.59,290.7,37.64,414.03,38.0,4.0,Refunded,Loyal
+ORD00600,2025-09-26,Bengaluru,South Indian,Paneer Dosa,1,Zomato,193.9,23.92,50.88,70.98,18.47,0.0,38.0,4.0,Delivered,Loyal
+ORD00601,2025-09-24,Chennai,Biryani,Family Chicken Biryani,1,Zomato,770.79,88.23,195.43,350.97,19.66,115.51,33.0,4.0,Cancelled,Returning
+ORD00602,2025-09-20,Chennai,South Indian,Idli Vada,1,Direct,111.62,11.0,7.88,36.96,17.0,0.0,27.0,5.0,Delivered,Returning
+ORD00603,2025-09-28,Bengaluru,South Indian,Ghee Roast Dosa,1,Zomato,195.17,22.24,46.05,78.17,20.7,172.08,47.0,4.0,Refunded,New
+ORD00604,2025-09-22,Chennai,North Indian,Veg Biryani,2,Zomato,475.77,42.99,115.01,211.35,32.97,0.0,27.0,4.0,Delivered,New
+ORD00605,2025-09-17,Hyderabad,Healthy,Chicken Salad Bowl,2,Zomato,683.38,89.14,180.78,265.19,38.14,0.0,41.0,5.0,Delivered,Returning
+ORD00606,2025-09-19,Bengaluru,Desserts,Gulab Jamun,2,Swiggy,228.53,30.53,56.61,65.48,39.89,0.0,38.0,5.0,Delivered,Loyal
+ORD00607,2025-09-24,Bengaluru,Chinese,Chicken Fried Rice,1,Zomato,247.73,29.44,59.77,96.63,16.74,0.0,28.0,4.0,Delivered,Loyal
+ORD00608,2025-09-15,Chennai,North Indian,Butter Naan,1,Swiggy,74.98,10.11,18.59,21.55,19.7,0.0,30.0,4.0,Delivered,Returning
+ORD00609,2025-09-03,Hyderabad,South Indian,Masala Dosa,2,Zomato,275.22,34.52,66.04,92.21,32.64,0.0,41.0,5.0,Delivered,New
+ORD00610,2025-09-27,Hyderabad,Biryani,Paneer Biryani,1,Zomato,295.86,32.86,77.18,133.97,17.64,0.0,35.0,4.0,Delivered,New
+ORD00611,2025-09-15,Bengaluru,Biryani,Family Chicken Biryani,1,Swiggy,774.29,98.84,186.1,336.16,17.66,0.0,15.0,3.0,Delivered,New
+ORD00612,2025-09-29,Chennai,Beverages,Masala Chai,1,Swiggy,68.49,6.8,16.5,16.8,18.92,0.0,35.0,2.0,Delivered,Returning
+ORD00613,2025-09-12,Hyderabad,Fast Food,Chicken Wings,1,Swiggy,274.62,29.68,67.25,136.9,19.36,0.0,20.0,4.0,Delivered,New
+ORD00614,2025-09-24,Hyderabad,South Indian,Paneer Dosa,3,Zomato,515.94,64.52,129.05,212.17,49.26,0.0,24.0,5.0,Delivered,Returning
+ORD00615,2025-09-30,Hyderabad,North Indian,Dal Tadka,2,Swiggy,382.69,55.57,85.16,153.08,32.66,0.0,26.0,3.0,Delivered,Loyal
+ORD00616,2025-10-19,Bengaluru,Fast Food,Veg Burger,2,Zomato,380.57,54.22,98.55,121.54,36.47,0.0,34.0,4.0,Delivered,Loyal
+ORD00617,2025-10-31,Pune,North Indian,Dal Tadka,1,Swiggy,188.73,19.88,44.38,77.83,18.19,0.0,43.0,5.0,Delivered,New
+ORD00618,2025-10-06,Bengaluru,North Indian,Paneer Butter Masala,2,Swiggy,603.38,56.16,144.67,233.04,35.3,0.0,30.0,2.0,Delivered,New
+ORD00619,2025-10-23,Hyderabad,Chinese,Chicken Hakka Noodles,1,Direct,247.56,26.05,17.71,103.31,20.64,0.0,38.0,3.0,Delivered,Returning
+ORD00620,2025-10-08,Pune,Desserts,Gulab Jamun,1,Zomato,112.04,14.5,25.94,32.23,16.91,0.0,37.0,4.0,Delivered,Returning
+ORD00621,2025-10-06,Chennai,Desserts,Ice Cream Sundae,1,Swiggy,175.82,24.67,39.82,55.65,19.29,0.0,32.0,5.0,Delivered,Returning
+ORD00622,2025-10-13,Bengaluru,Desserts,Rasmalai,1,Direct,158.57,16.08,10.22,52.05,17.65,0.0,29.0,5.0,Delivered,Returning
+ORD00623,2025-10-18,Hyderabad,Chinese,Chicken Fried Rice,3,Swiggy,725.03,90.19,182.46,278.73,54.35,0.0,42.0,4.0,Delivered,Returning
+ORD00624,2025-10-29,Hyderabad,Biryani,Chicken Dum Biryani,1,Dine-in,324.76,37.0,0.0,152.75,8.42,0.0,,5.0,Delivered,Returning
+ORD00625,2025-10-19,Chennai,Healthy,Chicken Salad Bowl,2,Zomato,654.49,64.33,166.89,295.05,39.52,0.0,47.0,4.0,Delivered,Returning
+ORD00626,2025-10-05,Chennai,North Indian,Chicken Biryani,1,Dine-in,316.53,30.83,0.0,150.35,7.77,0.0,,3.0,Delivered,Returning
+ORD00627,2025-10-01,Chennai,Healthy,Veg Wrap,1,Dine-in,218.17,16.2,0.0,74.16,7.4,0.0,,4.0,Delivered,Returning
+ORD00628,2025-10-24,Bengaluru,North Indian,Veg Biryani,1,Swiggy,238.21,27.63,57.36,108.84,19.36,0.0,20.0,4.0,Delivered,New
+ORD00629,2025-10-09,Chennai,North Indian,Dal Tadka,3,Zomato,564.3,80.63,132.31,247.4,52.55,0.0,21.0,5.0,Delivered,Loyal
+ORD00630,2025-10-23,Pune,South Indian,Paneer Dosa,1,Direct,182.8,15.12,12.72,66.67,16.34,0.0,37.0,4.0,Delivered,Returning
+ORD00631,2025-10-22,Hyderabad,Fast Food,Chicken Burger,1,Dine-in,228.61,19.97,0.0,93.57,7.86,0.0,,4.0,Delivered,Returning
+ORD00632,2025-10-05,Chennai,Beverages,Mango Shake,1,Zomato,177.02,25.64,44.35,47.68,16.59,0.0,38.0,4.0,Delivered,New
+ORD00633,2025-10-24,Bengaluru,Biryani,Egg Biryani,3,Swiggy,822.09,100.36,195.18,311.8,58.11,0.0,43.0,4.0,Delivered,New
+ORD00634,2025-10-27,Bengaluru,Healthy,Chicken Wrap,3,Swiggy,838.44,113.73,213.88,305.1,57.91,0.0,51.0,4.0,Delivered,Returning
+ORD00635,2025-10-04,Chennai,Beverages,Masala Chai,1,Swiggy,73.72,10.97,17.3,16.48,18.88,0.0,38.0,4.0,Delivered,Returning
+ORD00636,2025-10-30,Hyderabad,Chinese,Chilli Paneer,2,Dine-in,485.94,41.85,0.0,184.52,15.24,0.0,,4.0,Delivered,New
+ORD00637,2025-10-02,Bengaluru,Healthy,Chicken Salad Bowl,1,Direct,315.52,27.9,22.21,130.92,17.4,0.0,26.0,2.0,Delivered,New
+ORD00638,2025-10-30,Chennai,North Indian,Veg Biryani,3,Zomato,713.34,74.18,165.43,307.15,51.05,0.0,36.0,3.0,Delivered,Returning
+ORD00639,2025-10-09,Chennai,Healthy,Paneer Salad Bowl,2,Dine-in,526.51,61.71,0.0,216.44,15.01,0.0,,4.0,Delivered,Returning
+ORD00640,2025-10-15,Bengaluru,Biryani,Egg Biryani,3,Zomato,779.06,98.0,186.71,336.87,48.65,0.0,34.0,4.0,Delivered,Returning
+ORD00641,2025-10-06,Hyderabad,Biryani,Egg Biryani,1,Swiggy,260.27,36.92,60.38,106.86,18.46,0.0,22.0,3.0,Delivered,Returning
+ORD00642,2025-10-03,Bengaluru,North Indian,Chicken Biryani,1,Swiggy,330.01,33.03,77.16,146.76,16.27,0.0,32.0,4.0,Delivered,Returning
+ORD00643,2025-10-28,Bengaluru,Biryani,Mutton Biryani,1,Zomato,444.46,60.23,109.37,221.71,17.17,0.0,29.0,5.0,Delivered,New
+ORD00644,2025-10-08,Hyderabad,North Indian,Veg Biryani,2,Zomato,477.91,52.24,115.59,204.1,35.0,0.0,45.0,4.0,Delivered,Returning
+ORD00645,2025-10-31,Pune,South Indian,Mini Meals,1,Dine-in,237.5,23.35,0.0,91.27,8.83,0.0,,5.0,Delivered,Returning
+ORD00646,2025-10-29,Hyderabad,Fast Food,Chicken Wings,3,Zomato,849.03,101.19,214.76,393.85,57.1,0.0,28.0,1.0,Delivered,Returning
+ORD00647,2025-10-01,Bengaluru,Biryani,Egg Biryani,2,Swiggy,527.36,61.35,134.28,207.96,35.53,0.0,35.0,4.0,Delivered,New
+ORD00648,2025-10-10,Hyderabad,Biryani,Family Chicken Biryani,1,Zomato,707.39,86.61,180.14,367.96,18.28,0.0,25.0,5.0,Delivered,Loyal
+ORD00649,2025-10-27,Hyderabad,Beverages,Cold Coffee,1,Zomato,156.06,20.93,38.04,41.14,18.32,0.0,23.0,4.0,Delivered,New
+ORD00650,2025-10-27,Bengaluru,Beverages,Cold Coffee,1,Swiggy,146.95,16.2,37.09,40.12,18.51,0.0,39.0,3.0,Delivered,Returning
+ORD00651,2025-10-07,Bengaluru,Desserts,Rasmalai,1,Swiggy,158.21,20.15,39.74,55.49,17.06,0.0,28.0,5.0,Delivered,Returning
+ORD00652,2025-10-08,Bengaluru,Biryani,Paneer Biryani,1,Dine-in,285.46,29.17,0.0,125.8,8.27,0.0,,5.0,Delivered,Loyal
+ORD00653,2025-10-03,Pune,Fast Food,Chicken Burger,1,Zomato,240.24,22.34,58.89,83.72,18.27,0.0,39.0,4.0,Delivered,Loyal
+ORD00654,2025-10-10,Bengaluru,North Indian,Paneer Butter Masala,1,Zomato,290.42,28.79,75.56,122.42,16.52,0.0,21.0,4.0,Delivered,Returning
+ORD00655,2025-10-06,Chennai,Desserts,Rasmalai,4,Swiggy,572.37,74.36,148.33,215.03,65.87,0.0,33.0,5.0,Delivered,New
+ORD00656,2025-10-22,Hyderabad,South Indian,Mini Meals,1,Zomato,222.05,30.06,54.5,81.64,20.57,0.0,40.0,4.0,Delivered,New
+ORD00657,2025-10-26,Pune,North Indian,Chicken Biryani,1,Dine-in,318.77,34.39,0.0,155.7,7.81,24.18,,5.0,Refunded,New
+ORD00658,2025-10-04,Bengaluru,Beverages,Masala Chai,2,Zomato,138.14,15.4,36.39,33.88,33.49,0.0,41.0,4.0,Delivered,Returning
+ORD00659,2025-10-07,Hyderabad,Desserts,Gulab Jamun,1,Zomato,104.61,10.34,27.21,28.87,16.21,0.0,21.0,4.0,Delivered,Returning
+ORD00660,2025-10-04,Pune,Biryani,Family Chicken Biryani,1,Swiggy,703.63,84.71,157.36,349.18,16.63,206.96,40.0,3.0,Cancelled,Returning
+ORD00661,2025-10-14,Chennai,Fast Food,French Fries,1,Swiggy,135.3,14.05,33.12,42.86,19.44,0.0,35.0,4.0,Delivered,Returning
+ORD00662,2025-10-10,Bengaluru,Biryani,Egg Biryani,4,Swiggy,1011.31,137.81,237.18,459.73,67.6,0.0,48.0,4.0,Delivered,Returning
+ORD00663,2025-10-16,Bengaluru,Fast Food,French Fries,1,Swiggy,124.25,14.6,29.31,42.74,19.92,0.0,43.0,5.0,Delivered,Returning
+ORD00664,2025-10-27,Hyderabad,Beverages,Fresh Lime Soda,1,Swiggy,105.22,15.03,26.8,22.82,17.32,0.0,44.0,4.0,Delivered,New
+ORD00665,2025-10-15,Bengaluru,Chinese,Veg Fried Rice,1,Swiggy,187.68,20.2,42.58,63.28,20.49,0.0,33.0,4.0,Delivered,Returning
+ORD00666,2025-10-11,Bengaluru,North Indian,Dal Tadka,1,Zomato,199.45,23.79,51.14,73.78,19.47,0.0,46.0,3.0,Delivered,Returning
+ORD00667,2025-10-07,Bengaluru,Fast Food,Loaded Fries,1,Dine-in,233.57,21.43,0.0,86.48,9.14,0.0,,5.0,Delivered,New
+ORD00668,2025-10-30,Chennai,Healthy,Paneer Salad Bowl,1,Direct,278.02,28.15,19.11,112.4,18.12,0.0,35.0,5.0,Delivered,New
+ORD00669,2025-10-08,Bengaluru,South Indian,Mini Meals,1,Dine-in,231.9,24.04,0.0,90.99,8.78,0.0,,5.0,Delivered,Loyal
+ORD00670,2025-10-02,Hyderabad,North Indian,Dal Tadka,1,Dine-in,185.46,14.32,0.0,74.05,7.65,0.0,,4.0,Delivered,Returning
+ORD00671,2025-10-10,Bengaluru,Healthy,Chicken Salad Bowl,3,Direct,956.82,71.36,68.05,388.17,54.16,0.0,45.0,4.0,Delivered,Returning
+ORD00672,2025-10-19,Chennai,Chinese,Chicken Hakka Noodles,1,Zomato,246.32,27.6,61.35,105.82,16.54,0.0,20.0,1.0,Delivered,New
+ORD00673,2025-10-03,Bengaluru,Biryani,Mutton Biryani,1,Zomato,404.97,45.21,103.83,218.34,17.13,0.0,27.0,4.0,Delivered,New
+ORD00674,2025-10-15,Hyderabad,Beverages,Iced Tea,1,Zomato,118.31,17.08,31.67,25.62,16.83,0.0,35.0,4.0,Delivered,Loyal
+ORD00675,2025-10-08,Bengaluru,South Indian,Idli Vada,1,Zomato,114.77,13.8,29.93,37.0,19.51,0.0,30.0,3.0,Delivered,New
+ORD00676,2025-10-12,Pune,South Indian,Ghee Roast Dosa,2,Swiggy,386.2,44.88,94.5,153.39,36.23,0.0,30.0,4.0,Delivered,Returning
+ORD00677,2025-10-21,Hyderabad,South Indian,Idli Vada,3,Swiggy,349.6,39.5,85.88,112.03,56.37,86.53,39.0,1.0,Refunded,Returning
+ORD00678,2025-10-09,Bengaluru,Healthy,Paneer Salad Bowl,1,Dine-in,272.53,26.19,0.0,112.71,7.74,0.0,,5.0,Delivered,Loyal
+ORD00679,2025-10-07,Chennai,Biryani,Paneer Biryani,1,Zomato,312.13,39.03,83.5,133.16,16.6,0.0,36.0,4.0,Delivered,New
+ORD00680,2025-10-17,Bengaluru,North Indian,Chicken Biryani,1,Zomato,327.84,43.02,87.54,146.77,20.39,0.0,32.0,5.0,Delivered,New
+ORD00681,2025-10-04,Hyderabad,Biryani,Egg Biryani,1,Dine-in,250.82,20.72,0.0,111.99,9.11,0.0,,5.0,Delivered,Loyal
+ORD00682,2025-10-03,Hyderabad,Biryani,Mutton Biryani,2,Swiggy,819.67,114.75,196.53,418.76,37.23,0.0,32.0,5.0,Delivered,Returning
+ORD00683,2025-10-24,Pune,South Indian,Ghee Roast Dosa,1,Swiggy,202.48,27.59,46.61,77.16,20.07,59.54,30.0,4.0,Refunded,New
+ORD00684,2025-10-17,Bengaluru,North Indian,Butter Naan,1,Swiggy,73.2,10.94,18.52,23.77,18.37,0.0,37.0,3.0,Delivered,Loyal
+ORD00685,2025-10-05,Hyderabad,Desserts,Gulab Jamun,2,Zomato,227.41,21.51,55.35,59.59,39.32,0.0,40.0,3.0,Delivered,Loyal
+ORD00686,2025-10-28,Hyderabad,North Indian,Paneer Butter Masala,1,Zomato,295.93,44.5,74.72,117.91,19.41,0.0,48.0,4.0,Delivered,Returning
+ORD00687,2025-10-07,Pune,South Indian,Mini Meals,2,Swiggy,463.42,58.81,119.57,167.12,40.16,0.0,28.0,4.0,Delivered,Loyal
+ORD00688,2025-10-26,Bengaluru,Healthy,Veg Wrap,1,Direct,208.46,15.28,15.55,74.95,18.23,0.0,15.0,3.0,Delivered,New
+ORD00689,2025-10-17,Chennai,Chinese,Chicken Hakka Noodles,1,Swiggy,247.87,31.54,56.96,104.71,19.29,0.0,40.0,5.0,Delivered,New
+ORD00690,2025-10-18,Hyderabad,North Indian,Dal Tadka,2,Zomato,407.37,37.98,94.57,157.38,35.0,0.0,20.0,4.0,Delivered,Loyal
+ORD00691,2025-10-22,Chennai,Healthy,Chicken Salad Bowl,1,Zomato,314.45,35.68,74.42,143.27,19.61,0.0,38.0,4.0,Delivered,Returning
+ORD00692,2025-10-06,Hyderabad,Desserts,Ice Cream Sundae,2,Zomato,348.36,52.62,81.05,126.85,32.94,0.0,23.0,3.0,Delivered,New
+ORD00693,2025-10-03,Chennai,Chinese,Veg Fried Rice,3,Swiggy,574.1,64.29,139.07,193.83,49.05,0.0,19.0,4.0,Delivered,New
+ORD00694,2025-10-29,Pune,Healthy,Paneer Salad Bowl,1,Direct,254.34,22.25,17.44,102.52,18.93,0.0,30.0,5.0,Delivered,Loyal
+ORD00695,2025-10-09,Hyderabad,Healthy,Veg Wrap,2,Dine-in,449.66,43.93,0.0,137.1,14.43,0.0,,3.0,Delivered,Loyal
+ORD00696,2025-10-30,Pune,Fast Food,French Fries,2,Swiggy,252.14,36.83,64.51,88.04,38.45,0.0,37.0,4.0,Delivered,New
+ORD00697,2025-10-11,Bengaluru,Chinese,Chicken Fried Rice,1,Zomato,225.22,31.16,56.83,99.08,17.24,0.0,41.0,5.0,Delivered,Loyal
+ORD00698,2025-10-04,Pune,Desserts,Rasmalai,1,Zomato,151.8,21.1,37.63,53.51,17.63,0.0,35.0,3.0,Delivered,Returning
+ORD00699,2025-10-15,Chennai,Biryani,Paneer Biryani,3,Dine-in,949.46,81.39,0.0,411.54,23.24,0.0,,4.0,Delivered,Loyal
+ORD00700,2025-10-03,Chennai,South Indian,Idli Vada,1,Zomato,104.96,14.22,26.71,35.44,19.61,0.0,31.0,3.0,Delivered,Returning
+ORD00701,2025-11-20,Pune,Chinese,Chicken Fried Rice,1,Direct,240.05,19.23,16.11,104.1,18.98,81.08,27.0,4.0,Refunded,Returning
+ORD00702,2025-11-09,Bengaluru,Fast Food,Chicken Burger,2,Swiggy,466.43,49.12,104.68,169.91,37.91,0.0,41.0,5.0,Delivered,New
+ORD00703,2025-11-27,Pune,Healthy,Veg Wrap,2,Swiggy,431.8,66.76,106.65,141.82,38.02,0.0,38.0,4.0,Delivered,Returning
+ORD00704,2025-11-24,Pune,Chinese,Chilli Paneer,2,Zomato,483.63,61.01,126.4,189.85,35.92,0.0,28.0,4.0,Delivered,Returning
+ORD00705,2025-11-06,Bengaluru,Biryani,Paneer Biryani,3,Zomato,952.57,125.71,240.18,382.93,53.89,0.0,33.0,4.0,Delivered,New
+ORD00706,2025-11-08,Bengaluru,Biryani,Mutton Biryani,1,Swiggy,445.98,60.82,107.76,209.18,18.18,0.0,27.0,4.0,Delivered,Returning
+ORD00707,2025-11-10,Bengaluru,Chinese,Chicken Fried Rice,1,Swiggy,224.11,28.28,49.67,99.94,16.59,0.0,26.0,5.0,Delivered,New
+ORD00708,2025-11-11,Chennai,South Indian,Ghee Roast Dosa,2,Direct,392.84,38.77,28.5,147.71,40.06,0.0,41.0,5.0,Delivered,Loyal
+ORD00709,2025-11-30,Bengaluru,Healthy,Quinoa Bowl,1,Zomato,301.1,46.04,77.99,113.74,16.28,0.0,43.0,3.0,Delivered,Returning
+ORD00710,2025-11-12,Pune,Chinese,Chilli Paneer,2,Swiggy,471.72,54.23,118.16,189.15,34.87,0.0,40.0,3.0,Delivered,Returning
+ORD00711,2025-11-12,Pune,Chinese,Veg Fried Rice,2,Swiggy,388.06,53.14,85.98,128.43,32.76,0.0,35.0,5.0,Delivered,New
+ORD00712,2025-11-11,Hyderabad,South Indian,Mini Meals,2,Dine-in,420.4,39.47,0.0,169.41,16.21,0.0,,4.0,Delivered,Loyal
+ORD00713,2025-11-05,Chennai,Beverages,Cold Coffee,2,Direct,299.06,28.28,20.7,76.47,40.73,0.0,56.0,3.0,Delivered,Returning
+ORD00714,2025-11-25,Bengaluru,Beverages,Masala Chai,1,Zomato,69.38,8.61,17.84,17.55,20.13,0.0,42.0,5.0,Delivered,Returning
+ORD00715,2025-11-12,Pune,North Indian,Veg Biryani,3,Swiggy,717.72,91.1,178.02,321.83,51.62,0.0,27.0,3.0,Delivered,New
+ORD00716,2025-11-22,Pune,Beverages,Cold Coffee,2,Dine-in,296.73,25.94,0.0,79.19,15.82,0.0,,3.0,Delivered,New
+ORD00717,2025-11-12,Hyderabad,Beverages,Fresh Lime Soda,1,Direct,104.61,10.18,7.87,23.64,20.59,0.0,61.0,3.0,Delivered,New
+ORD00718,2025-11-20,Bengaluru,North Indian,Paneer Butter Masala,1,Zomato,269.65,39.86,68.86,129.98,20.51,0.0,29.0,1.0,Delivered,Returning
+ORD00719,2025-11-06,Chennai,Biryani,Paneer Biryani,1,Zomato,320.27,39.36,80.11,137.45,18.42,0.0,46.0,5.0,Delivered,Returning
+ORD00720,2025-11-17,Pune,Desserts,Brownie,1,Swiggy,154.71,22.76,39.96,59.62,20.19,0.0,35.0,4.0,Delivered,Loyal
+ORD00721,2025-11-08,Chennai,Healthy,Chicken Salad Bowl,1,Dine-in,324.46,28.14,0.0,131.47,7.59,14.9,,4.0,Cancelled,Returning
+ORD00722,2025-11-22,Hyderabad,North Indian,Paneer Butter Masala,1,Dine-in,300.14,33.58,0.0,115.48,8.04,0.0,,4.0,Delivered,New
+ORD00723,2025-11-06,Hyderabad,Biryani,Mutton Biryani,1,Swiggy,444.79,64.61,99.98,199.45,16.57,0.0,42.0,4.0,Delivered,Loyal
+ORD00724,2025-11-24,Bengaluru,Chinese,Chicken Hakka Noodles,2,Zomato,509.23,56.52,136.94,211.48,35.95,0.0,35.0,4.0,Delivered,Returning
+ORD00725,2025-11-25,Pune,North Indian,Chicken Biryani,2,Direct,646.2,59.59,43.44,276.38,37.12,0.0,39.0,5.0,Delivered,Loyal
+ORD00726,2025-11-22,Bengaluru,Fast Food,Veg Burger,2,Swiggy,381.34,40.99,94.2,126.39,40.59,0.0,35.0,4.0,Delivered,Returning
+ORD00727,2025-11-16,Bengaluru,Chinese,Veg Fried Rice,1,Dine-in,185.19,22.25,0.0,69.69,8.27,0.0,,3.0,Delivered,Returning
+ORD00728,2025-11-17,Bengaluru,South Indian,Mini Meals,2,Dine-in,444.46,52.17,0.0,166.99,14.66,0.0,,3.0,Delivered,Returning
+ORD00729,2025-11-09,Hyderabad,Biryani,Chicken Dum Biryani,1,Direct,348.16,38.96,23.07,160.06,17.69,0.0,44.0,3.0,Delivered,New
+ORD00730,2025-11-28,Chennai,Biryani,Egg Biryani,2,Direct,533.38,65.89,34.77,200.47,39.14,0.0,36.0,5.0,Delivered,Returning
+ORD00731,2025-11-20,Bengaluru,Chinese,Chicken Fried Rice,1,Swiggy,243.0,24.05,61.36,92.68,17.6,0.0,44.0,4.0,Delivered,Loyal
+ORD00732,2025-11-19,Bengaluru,South Indian,Ghee Roast Dosa,1,Zomato,189.84,,49.06,74.56,17.71,0.0,47.0,3.0,Delivered,Returning
+ORD00733,2025-11-06,Pune,Biryani,Chicken Dum Biryani,3,Dine-in,1016.47,122.71,0.0,447.53,23.73,0.0,,5.0,Delivered,Returning
+ORD00734,2025-11-24,Pune,Fast Food,Chicken Wings,4,Swiggy,1132.76,143.62,274.21,499.13,66.15,0.0,32.0,5.0,Delivered,Returning
+ORD00735,2025-11-19,Pune,Fast Food,Chicken Burger,1,Swiggy,236.73,29.22,53.1,86.16,17.14,0.0,38.0,5.0,Delivered,Returning
+ORD00736,2025-11-15,Pune,Healthy,Veg Wrap,2,Zomato,428.3,44.29,111.39,144.32,35.91,0.0,34.0,4.0,Delivered,Returning
+ORD00737,2025-11-07,Hyderabad,North Indian,Chicken Biryani,1,Direct,312.67,32.3,21.97,153.9,17.19,0.0,33.0,4.0,Delivered,Loyal
+ORD00738,2025-11-28,Hyderabad,Fast Food,French Fries,1,Dine-in,131.7,13.4,0.0,41.73,8.58,0.0,,4.0,Delivered,New
+ORD00739,2025-11-27,Bengaluru,Fast Food,Chicken Burger,1,Zomato,236.44,30.14,56.09,87.23,19.49,0.0,43.0,4.0,Delivered,Loyal
+ORD00740,2025-11-16,Bengaluru,Fast Food,Veg Burger,1,Zomato,181.81,25.21,43.68,59.58,17.2,0.0,42.0,4.0,Delivered,New
+ORD00741,2025-11-20,Bengaluru,Biryani,Chicken Dum Biryani,3,Swiggy,953.89,103.56,224.82,484.65,52.77,36.84,32.0,5.0,Refunded,New
+ORD00742,2025-11-21,Hyderabad,Beverages,Masala Chai,1,Swiggy,66.7,7.39,14.86,15.36,17.86,0.0,31.0,4.0,Delivered,New
+ORD00743,2025-11-03,Bengaluru,Fast Food,Chicken Burger,2,Zomato,495.16,55.51,114.63,172.36,32.5,0.0,26.0,4.0,Delivered,Loyal
+ORD00744,2025-11-10,Hyderabad,South Indian,Idli Vada,4,Swiggy,449.62,59.01,99.71,136.05,79.17,0.0,41.0,4.0,Delivered,Returning
+ORD00745,2025-11-24,Bengaluru,Biryani,Egg Biryani,1,Zomato,272.42,36.61,63.52,100.04,19.94,0.0,21.0,5.0,Delivered,Returning
+ORD00746,2025-11-10,Hyderabad,Biryani,Family Chicken Biryani,1,Swiggy,730.67,77.57,162.6,365.21,20.6,0.0,36.0,4.0,Delivered,New
+ORD00747,2025-11-28,Pune,Fast Food,Veg Burger,4,Swiggy,730.4,69.48,182.91,268.66,69.66,0.0,31.0,4.0,Delivered,New
+ORD00748,2025-11-14,Hyderabad,Healthy,Quinoa Bowl,1,Direct,283.79,32.06,18.3,115.19,19.74,0.0,38.0,5.0,Delivered,Returning
+ORD00749,2025-11-11,Bengaluru,Fast Food,Chicken Burger,2,Swiggy,442.8,64.31,103.74,168.96,40.88,39.22,28.0,5.0,Refunded,New
+ORD00750,2025-11-02,Bengaluru,Beverages,Mango Shake,2,Dine-in,348.52,39.04,0.0,94.1,16.12,0.0,,3.0,Delivered,Loyal
+ORD00751,2025-11-04,Chennai,North Indian,Paneer Butter Masala,3,Dine-in,891.02,74.61,0.0,348.57,23.78,0.0,,4.0,Delivered,New
+ORD00752,2025-11-14,Bengaluru,North Indian,Veg Biryani,2,Dine-in,508.98,38.6,0.0,203.67,17.11,0.0,,5.0,Delivered,Returning
+ORD00753,2025-11-18,Chennai,Biryani,Family Chicken Biryani,1,Swiggy,755.46,97.01,181.62,338.92,18.27,0.0,23.0,5.0,Delivered,New
+ORD00754,2025-11-10,Bengaluru,North Indian,Paneer Butter Masala,2,Swiggy,566.38,87.77,140.87,263.65,39.1,0.0,40.0,4.0,Delivered,Returning
+ORD00755,2025-11-14,Chennai,Healthy,Veg Wrap,1,Zomato,215.69,28.84,56.13,70.93,19.49,0.0,31.0,3.0,Delivered,Returning
+ORD00756,2025-11-02,Bengaluru,Desserts,Ice Cream Sundae,1,Swiggy,178.31,23.24,42.89,61.97,19.15,0.0,29.0,4.0,Delivered,New
+ORD00757,2025-11-05,Hyderabad,South Indian,Paneer Dosa,1,Zomato,185.51,18.29,46.64,62.54,19.09,0.0,15.0,5.0,Delivered,New
+ORD00758,2025-11-30,Bengaluru,Chinese,Chicken Fried Rice,3,Zomato,727.71,80.31,174.07,272.12,52.61,0.0,39.0,2.0,Delivered,New
+ORD00759,2025-11-06,Bengaluru,South Indian,Idli Vada,1,Zomato,118.31,17.98,31.53,37.59,17.78,0.0,34.0,5.0,Delivered,New
+ORD00760,2025-11-28,Bengaluru,South Indian,Masala Dosa,3,Swiggy,407.88,59.09,96.45,151.08,53.93,0.0,26.0,5.0,Delivered,Loyal
+ORD00761,2025-11-06,Bengaluru,Fast Food,Chicken Burger,1,Swiggy,246.09,36.58,54.36,95.27,17.63,0.0,32.0,4.0,Delivered,Returning
+ORD00762,2025-11-30,Bengaluru,Fast Food,Chicken Wings,1,Swiggy,267.57,36.31,68.02,131.13,18.97,0.0,44.0,4.0,Delivered,New
+ORD00763,2025-11-15,Chennai,Beverages,Iced Tea,1,Swiggy,112.95,11.09,26.31,27.31,19.09,0.0,35.0,5.0,Delivered,Returning
+ORD00764,2025-11-25,Pune,North Indian,Dal Tadka,3,Dine-in,609.97,76.78,0.0,227.18,27.32,0.0,,3.0,Delivered,New
+ORD00765,2025-11-20,Chennai,North Indian,Butter Naan,1,Zomato,74.06,8.25,17.08,20.91,18.07,0.0,23.0,,Delivered,New
+ORD00766,2025-11-27,Pune,Healthy,Chicken Salad Bowl,1,Dine-in,333.66,31.09,0.0,136.48,7.53,0.0,,4.0,Delivered,Returning
+ORD00767,2025-11-01,Chennai,Desserts,Brownie,1,Swiggy,166.93,16.75,41.7,59.36,19.86,0.0,40.0,3.0,Delivered,Loyal
+ORD00768,2025-11-25,Bengaluru,North Indian,Dal Tadka,1,Zomato,181.63,23.04,43.95,75.84,17.43,0.0,26.0,4.0,Delivered,Loyal
+ORD00769,2025-11-23,Chennai,Biryani,Family Chicken Biryani,2,Direct,1546.36,111.96,113.35,669.9,36.63,0.0,23.0,5.0,Delivered,Returning
+ORD00770,2025-11-08,Bengaluru,North Indian,Butter Naan,2,Direct,139.59,10.64,10.14,47.01,37.19,0.0,45.0,3.0,Delivered,Loyal
+ORD00771,2025-11-04,Pune,Healthy,Chicken Wrap,1,Zomato,272.48,38.08,67.46,96.11,17.87,0.0,46.0,1.0,Delivered,Loyal
+ORD00772,2025-11-30,Chennai,Fast Food,Veg Burger,2,Zomato,355.49,48.25,86.37,128.28,33.86,0.0,37.0,5.0,Delivered,Loyal
+ORD00773,2025-11-26,Hyderabad,North Indian,Chicken Biryani,2,Swiggy,647.04,94.95,151.48,312.66,32.6,0.0,40.0,4.0,Delivered,New
+ORD00774,2025-11-18,Bengaluru,South Indian,Mini Meals,2,Direct,432.43,51.93,29.42,180.93,35.36,0.0,28.0,5.0,Delivered,Returning
+ORD00775,2025-11-24,Pune,South Indian,Ghee Roast Dosa,1,Dine-in,204.63,14.7,0.0,76.22,9.01,0.0,,5.0,Delivered,Returning
+ORD00776,2025-11-08,Hyderabad,Chinese,Veg Fried Rice,2,Swiggy,370.44,39.79,83.98,135.62,33.55,0.0,35.0,5.0,Delivered,New
+ORD00777,2025-11-11,Bengaluru,Beverages,Fresh Lime Soda,2,Swiggy,213.44,30.22,54.63,43.31,32.62,0.0,38.0,5.0,Delivered,Returning
+ORD00778,2025-11-21,Chennai,Desserts,Rasmalai,1,Swiggy,151.11,17.99,33.74,55.37,20.32,0.0,29.0,4.0,Delivered,Returning
+ORD00779,2025-11-13,Bengaluru,Desserts,Rasmalai,2,Zomato,317.55,30.76,80.13,106.0,36.56,0.0,56.0,4.0,Delivered,New
+ORD00780,2025-11-28,Pune,South Indian,Mini Meals,1,Swiggy,226.04,34.81,58.34,88.14,16.2,0.0,35.0,4.0,Delivered,New
+ORD00781,2025-11-25,Bengaluru,Chinese,Veg Hakka Noodles,1,Zomato,188.85,24.67,45.33,68.68,17.66,0.0,36.0,5.0,Delivered,Loyal
+ORD00782,2025-11-16,Bengaluru,Biryani,Egg Biryani,2,Swiggy,545.47,59.85,125.94,229.92,32.47,0.0,43.0,3.0,Delivered,Returning
+ORD00783,2025-11-07,Hyderabad,Fast Food,Chicken Burger,1,Zomato,235.06,22.93,60.93,83.75,18.26,0.0,26.0,4.0,Delivered,Returning
+ORD00784,2025-11-04,Bengaluru,Biryani,Mutton Biryani,3,Zomato,1358.78,194.51,338.25,652.21,52.61,0.0,40.0,3.0,Delivered,New
+ORD00785,2025-11-09,Bengaluru,Beverages,Cold Coffee,2,Dine-in,318.56,35.38,0.0,72.42,17.23,0.0,,4.0,Delivered,Returning
+ORD00786,2025-11-17,Hyderabad,Desserts,Gajar Halwa,1,Swiggy,142.15,14.85,33.92,49.85,19.54,0.0,35.0,5.0,Delivered,Loyal
+ORD00787,2025-11-11,Chennai,Chinese,Veg Hakka Noodles,1,Swiggy,198.39,30.33,45.22,70.74,19.14,0.0,45.0,3.0,Delivered,Loyal
+ORD00788,2025-11-27,Chennai,Healthy,Chicken Salad Bowl,1,Dine-in,314.15,29.9,0.0,148.12,7.9,0.0,,5.0,Delivered,Returning
+ORD00789,2025-12-06,Pune,North Indian,Veg Biryani,2,Zomato,505.35,55.32,120.84,212.9,39.2,0.0,26.0,4.0,Delivered,Returning
+ORD00790,2025-12-04,Bengaluru,Fast Food,Chicken Burger,1,Swiggy,242.06,34.69,55.81,92.68,17.65,0.0,43.0,3.0,Delivered,Returning
+ORD00791,2025-12-24,Pune,Biryani,Chicken Dum Biryani,1,Zomato,338.43,41.09,84.69,145.19,18.08,0.0,34.0,4.0,Delivered,Returning
+ORD00792,2025-12-07,Chennai,Fast Food,French Fries,1,Dine-in,139.42,17.06,0.0,42.2,7.4,0.0,,3.0,Delivered,Returning
+ORD00793,2025-12-05,Pune,Biryani,Paneer Biryani,2,Zomato,609.61,93.47,152.3,270.87,39.47,0.0,28.0,4.0,Delivered,Returning
+ORD00794,2025-12-02,Pune,Healthy,Paneer Salad Bowl,1,Zomato,247.6,26.73,65.48,109.54,16.31,0.0,21.0,5.0,Delivered,Loyal
+ORD00795,2025-12-31,Bengaluru,South Indian,Ghee Roast Dosa,3,Swiggy,592.14,80.65,136.71,232.69,54.02,0.0,30.0,3.0,Delivered,New
+ORD00796,2025-12-09,Bengaluru,Biryani,Family Chicken Biryani,2,Swiggy,1475.66,180.87,332.35,662.94,33.04,0.0,38.0,4.0,Delivered,Loyal
+ORD00797,2025-12-30,Hyderabad,Beverages,Iced Tea,2,Dine-in,212.91,27.76,0.0,51.17,14.85,0.0,,5.0,Delivered,Loyal
+ORD00798,2025-12-17,Pune,Desserts,Ice Cream Sundae,1,Zomato,193.21,24.67,48.21,60.5,16.22,0.0,41.0,4.0,Delivered,New
+ORD00799,2025-12-29,Hyderabad,Beverages,Masala Chai,3,Zomato,210.51,26.93,54.38,51.39,58.22,0.0,26.0,4.0,Delivered,Returning
+ORD00800,2025-12-16,Bengaluru,Fast Food,Chicken Wings,1,Swiggy,274.17,37.35,64.25,129.0,19.55,0.0,29.0,4.0,Delivered,Returning
+ORD00801,2025-12-07,Chennai,Desserts,Ice Cream Sundae,3,Zomato,551.48,59.74,147.87,184.2,59.57,0.0,45.0,5.0,Delivered,Returning
+ORD00802,2025-12-21,Bengaluru,Biryani,Family Chicken Biryani,1,Zomato,759.66,74.25,182.73,343.15,16.65,0.0,51.0,4.0,Delivered,Loyal
+ORD00803,2025-12-07,Hyderabad,Beverages,Mango Shake,2,Swiggy,363.55,53.14,89.76,92.77,34.66,0.0,42.0,5.0,Delivered,New
+ORD00804,2025-12-20,Hyderabad,Chinese,Chilli Paneer,3,Dine-in,685.65,85.62,0.0,282.36,24.69,0.0,,4.0,Delivered,Returning
+ORD00805,2025-12-23,Hyderabad,Healthy,Paneer Salad Bowl,2,Direct,517.76,38.57,34.31,211.65,40.53,0.0,46.0,3.0,Delivered,New
+ORD00806,2025-12-25,Bengaluru,Chinese,Chicken Hakka Noodles,1,Dine-in,252.68,27.01,0.0,101.88,7.75,0.0,,4.0,Delivered,Loyal
+ORD00807,2025-12-16,Bengaluru,Healthy,Chicken Salad Bowl,1,Swiggy,339.63,48.77,84.05,145.18,16.75,0.0,44.0,5.0,Delivered,Returning
+ORD00808,2025-12-10,Bengaluru,North Indian,Dal Tadka,1,Zomato,194.84,21.04,45.39,81.26,18.94,58.38,35.0,4.0,Cancelled,Loyal
+ORD00809,2025-12-15,Pune,Chinese,Chilli Paneer,1,Direct,227.63,29.49,16.43,84.62,16.33,0.0,24.0,3.0,Delivered,New
+ORD00810,2025-12-27,Bengaluru,Fast Food,Chicken Burger,1,Zomato,240.88,35.23,58.12,85.16,19.6,0.0,21.0,4.0,Delivered,Loyal
+ORD00811,2025-12-26,Pune,South Indian,Mini Meals,1,Dine-in,222.28,28.14,0.0,81.9,7.46,0.0,,3.0,Delivered,New
+ORD00812,2025-12-31,Chennai,Fast Food,Chicken Burger,1,Zomato,224.38,29.11,51.75,91.01,17.93,0.0,28.0,4.0,Delivered,New
+ORD00813,2025-12-05,Hyderabad,Chinese,Chicken Hakka Noodles,1,Dine-in,258.39,31.48,0.0,103.43,7.73,0.0,,4.0,Delivered,New
+ORD00814,2025-12-31,Hyderabad,Chinese,Chilli Paneer,3,Direct,730.26,73.04,54.63,281.24,56.59,0.0,38.0,5.0,Delivered,New
+ORD00815,2025-12-08,Pune,South Indian,Idli Vada,1,Swiggy,110.64,14.66,27.63,38.16,20.1,0.0,29.0,5.0,Delivered,Returning
+ORD00816,2025-12-11,Bengaluru,South Indian,Masala Dosa,1,Zomato,133.4,13.89,30.73,47.32,17.2,40.82,36.0,3.0,Refunded,New
+ORD00817,2025-12-16,Bengaluru,South Indian,Ghee Roast Dosa,2,Swiggy,396.18,56.03,88.92,152.77,38.34,0.0,45.0,5.0,Delivered,Loyal
+ORD00818,2025-12-19,Hyderabad,South Indian,Paneer Dosa,2,Zomato,388.67,44.67,101.52,128.92,38.4,0.0,33.0,4.0,Delivered,New
+ORD00819,2025-12-29,Hyderabad,Beverages,Iced Tea,1,Dine-in,115.32,12.22,0.0,26.81,7.64,0.0,,5.0,Delivered,Loyal
+ORD00820,2025-12-16,Chennai,Chinese,Chicken Fried Rice,2,Zomato,454.37,69.82,110.68,185.2,32.78,0.0,40.0,5.0,Delivered,Returning
+ORD00821,2025-12-07,Bengaluru,Beverages,Iced Tea,1,Dine-in,112.99,12.74,0.0,27.43,7.33,0.0,,5.0,Delivered,New
+ORD00822,2025-12-30,Chennai,Healthy,Quinoa Bowl,1,Dine-in,288.95,34.09,0.0,124.96,7.23,0.0,,5.0,Delivered,New
+ORD00823,2025-12-24,Hyderabad,North Indian,Chicken Biryani,2,Dine-in,645.81,64.95,0.0,276.95,15.36,0.0,,5.0,Delivered,Returning
+ORD00824,2025-12-17,Bengaluru,North Indian,Chicken Biryani,1,Zomato,333.88,37.44,78.28,144.23,18.72,0.0,41.0,5.0,Delivered,New
+ORD00825,2025-12-15,Bengaluru,Biryani,Chicken Dum Biryani,1,Zomato,351.93,36.88,90.68,143.96,20.59,0.0,49.0,5.0,Delivered,New
+ORD00826,2025-12-12,Bengaluru,Beverages,Iced Tea,2,Swiggy,234.28,24.67,57.27,48.36,32.83,0.0,30.0,4.0,Delivered,Loyal
+ORD00827,2025-12-30,Pune,Desserts,Rasmalai,3,Swiggy,427.74,53.66,94.79,153.79,57.91,0.0,26.0,5.0,Delivered,New
+ORD00828,2025-12-10,Bengaluru,Fast Food,Chicken Burger,1,Zomato,244.2,35.92,65.2,88.01,17.43,0.0,32.0,5.0,Delivered,New
+ORD00829,2025-12-18,Hyderabad,Fast Food,French Fries,2,Swiggy,269.93,34.59,69.49,91.31,41.11,0.0,28.0,4.0,Delivered,Loyal
+ORD00830,2025-12-24,Bengaluru,Biryani,Paneer Biryani,1,Swiggy,297.51,40.12,70.11,121.71,20.07,0.0,30.0,5.0,Delivered,Returning
+ORD00831,2025-12-29,Bengaluru,Beverages,Masala Chai,1,Swiggy,70.06,7.99,17.06,15.62,19.69,2.11,38.0,4.0,Cancelled,Returning
+ORD00832,2025-12-22,Hyderabad,Desserts,Gajar Halwa,3,Swiggy,422.41,52.56,107.38,157.95,61.56,0.0,34.0,5.0,Delivered,Returning
+ORD00833,2025-12-18,Bengaluru,Desserts,Gulab Jamun,1,Zomato,105.51,13.94,25.96,32.35,20.58,0.0,22.0,4.0,Delivered,Loyal
+ORD00834,2025-12-31,Bengaluru,Healthy,Paneer Salad Bowl,1,Direct,273.58,23.26,19.92,102.85,19.09,0.0,52.0,5.0,Delivered,New
+ORD00835,2025-12-14,Pune,Beverages,Mango Shake,1,Zomato,167.64,22.89,40.77,51.05,19.57,0.0,33.0,3.0,Delivered,Loyal
+ORD00836,2025-12-06,Bengaluru,Fast Food,Loaded Fries,1,Swiggy,228.28,29.95,53.92,88.87,20.58,0.0,46.0,4.0,Delivered,New
+ORD00837,2025-12-07,Hyderabad,Healthy,Veg Wrap,1,Direct,217.82,23.45,14.11,74.38,17.76,0.0,35.0,4.0,Delivered,Returning
+ORD00838,2025-12-13,Pune,South Indian,Paneer Dosa,1,Swiggy,175.15,24.88,44.54,68.18,18.03,0.0,29.0,5.0,Delivered,Returning
+ORD00839,2025-12-08,Pune,Biryani,Paneer Biryani,3,Swiggy,966.64,148.32,242.14,396.02,60.69,0.0,45.0,4.0,Delivered,Returning
+ORD00840,2025-12-14,Chennai,Beverages,Mango Shake,1,Zomato,181.9,28.53,43.8,50.43,18.29,0.0,29.0,4.0,Delivered,Loyal
+ORD00841,2025-12-10,Bengaluru,South Indian,Masala Dosa,1,Swiggy,134.87,18.02,34.19,52.52,19.22,0.0,53.0,1.0,Delivered,Returning
+ORD00842,2025-12-17,Chennai,Beverages,Cold Coffee,1,Swiggy,155.63,17.92,37.93,36.18,16.55,0.0,32.0,3.0,Delivered,Returning
+ORD00843,2025-12-22,Hyderabad,Chinese,Veg Fried Rice,1,Swiggy,171.03,19.52,40.7,62.77,16.54,0.0,44.0,3.0,Delivered,Returning
+ORD00844,2025-12-12,Bengaluru,North Indian,Paneer Butter Masala,1,Swiggy,281.05,39.44,62.84,126.65,18.96,0.0,38.0,4.0,Delivered,Loyal
+ORD00845,2025-12-07,Pune,South Indian,Masala Dosa,3,Swiggy,445.26,68.1,106.51,157.74,55.38,0.0,41.0,4.0,Delivered,Loyal
+ORD00846,2025-12-26,Chennai,Healthy,Veg Wrap,1,Direct,218.01,20.13,15.38,70.22,18.3,0.0,43.0,4.0,Delivered,New
+ORD00847,2025-12-17,Chennai,Biryani,Paneer Biryani,1,Swiggy,323.11,35.62,72.72,127.62,20.56,0.0,33.0,5.0,Delivered,New
+ORD00848,2025-12-10,Pune,Healthy,Paneer Salad Bowl,1,Swiggy,267.85,38.59,59.23,110.0,17.16,0.0,41.0,1.0,Delivered,Returning
+ORD00849,2025-12-01,Pune,Fast Food,Chicken Wings,1,Zomato,293.79,42.34,68.74,125.71,16.38,0.0,28.0,5.0,Delivered,Loyal
+ORD00850,2025-12-26,Bengaluru,Desserts,Ice Cream Sundae,2,Swiggy,370.92,50.55,95.36,113.96,38.96,0.0,38.0,5.0,Delivered,Loyal
+ORD00851,2025-12-12,Bengaluru,Beverages,Fresh Lime Soda,3,Dine-in,300.76,37.85,0.0,64.78,27.49,0.0,,4.0,Delivered,New
+ORD00852,2025-12-19,Chennai,North Indian,Veg Biryani,2,Direct,534.18,54.92,36.04,229.7,33.95,0.0,48.0,4.0,Delivered,New
+ORD00853,2025-12-30,Bengaluru,Chinese,Chilli Paneer,4,Zomato,925.63,98.04,248.79,365.41,68.42,0.0,43.0,5.0,Delivered,New
+ORD00854,2025-12-23,Bengaluru,Healthy,Quinoa Bowl,1,Swiggy,282.22,41.59,69.78,116.3,19.32,0.0,35.0,5.0,Delivered,New
+ORD00855,2025-12-01,Hyderabad,Fast Food,French Fries,1,Swiggy,124.38,18.91,31.84,41.32,18.66,18.53,37.0,4.0,Cancelled,New
+ORD00856,2025-12-06,Hyderabad,Beverages,Cold Coffee,1,Zomato,148.87,18.96,34.7,36.94,19.85,0.0,26.0,5.0,Delivered,Returning
+ORD00857,2025-12-26,Hyderabad,North Indian,Butter Naan,2,Dine-in,134.67,14.22,0.0,44.78,14.46,0.0,,5.0,Delivered,New
+ORD00858,2025-12-16,Bengaluru,South Indian,Idli Vada,1,Direct,109.96,12.84,7.8,33.27,17.37,0.0,37.0,4.0,Delivered,Returning
+ORD00859,2025-12-23,Bengaluru,Chinese,Chicken Hakka Noodles,1,Zomato,249.39,26.15,58.56,103.48,17.42,0.0,26.0,1.0,Delivered,New
+ORD00860,2025-12-02,Chennai,Fast Food,Veg Burger,3,Dine-in,559.73,59.74,0.0,189.04,24.94,0.0,,5.0,Delivered,Returning
+ORD00861,2025-12-24,Chennai,Healthy,Chicken Salad Bowl,1,Swiggy,319.31,49.9,75.11,134.4,17.39,0.0,32.0,4.0,Delivered,New
+ORD00862,2025-12-13,Chennai,South Indian,Masala Dosa,2,Swiggy,277.23,40.03,70.55,91.42,39.75,0.0,32.0,4.0,Delivered,Loyal
+ORD00863,2025-12-18,Hyderabad,Desserts,Rasmalai,2,Swiggy,296.54,32.79,68.26,100.93,37.36,0.0,31.0,5.0,Delivered,Loyal
+ORD00864,2025-12-27,Chennai,South Indian,Idli Vada,1,Dine-in,105.32,12.66,0.0,35.29,7.97,0.0,,4.0,Delivered,Returning
+ORD00865,2025-12-03,Bengaluru,South Indian,Idli Vada,2,Swiggy,214.92,22.69,50.23,67.28,41.33,0.0,48.0,5.0,Delivered,Returning
+ORD00866,2025-12-11,Hyderabad,Chinese,Chicken Fried Rice,4,Swiggy,953.58,104.5,245.58,410.25,70.58,150.37,37.0,4.0,Refunded,New
+ORD00867,2025-12-07,Pune,Healthy,Quinoa Bowl,3,Swiggy,865.15,130.87,206.46,341.86,60.96,0.0,29.0,5.0,Delivered,Returning
+ORD00868,2025-12-13,Bengaluru,North Indian,Veg Biryani,2,Zomato,478.22,65.72,127.0,218.93,38.03,0.0,26.0,4.0,Delivered,Returning
+ORD00869,2025-12-13,Bengaluru,Fast Food,Veg Burger,1,Zomato,183.29,28.78,43.0,61.71,19.06,0.0,30.0,5.0,Delivered,Returning
+ORD00870,2025-12-06,Hyderabad,South Indian,Mini Meals,3,Dine-in,651.47,52.35,0.0,267.48,24.89,0.0,,4.0,Delivered,Returning
+ORD00871,2025-12-31,Chennai,South Indian,Paneer Dosa,1,Swiggy,189.76,27.12,48.57,69.77,17.17,0.0,43.0,3.0,Delivered,Returning
+ORD00872,2025-12-24,Pune,Biryani,Family Chicken Biryani,1,Dine-in,723.85,53.85,0.0,353.2,8.08,0.0,,4.0,Delivered,Returning
+ORD00873,2025-12-24,Bengaluru,Biryani,Egg Biryani,1,Zomato,267.4,39.97,71.08,113.77,17.42,0.0,28.0,5.0,Delivered,Loyal
+ORD00874,2025-12-29,Bengaluru,Biryani,Chicken Dum Biryani,2,Swiggy,700.76,76.8,180.04,298.94,34.56,0.0,28.0,5.0,Delivered,Returning
+ORD00875,2025-12-09,Bengaluru,North Indian,Butter Naan,1,Zomato,73.04,10.29,17.43,23.58,18.05,0.0,49.0,5.0,Delivered,New
+ORD00876,2025-12-29,Bengaluru,North Indian,Veg Biryani,2,Zomato,534.61,57.89,131.4,208.48,36.5,0.0,28.0,4.0,Delivered,New
+ORD00877,2025-12-19,Bengaluru,Healthy,Chicken Salad Bowl,3,Swiggy,966.3,148.24,233.22,391.28,60.24,0.0,23.0,4.0,Delivered,Returning
+ORD00878,2025-12-31,Hyderabad,Fast Food,Loaded Fries,1,Direct,234.26,20.12,15.52,82.38,18.18,0.0,35.0,4.0,Delivered,Returning
+ORD00879,2025-12-17,Hyderabad,Healthy,Veg Wrap,1,Swiggy,219.54,32.13,52.82,76.2,18.97,0.0,35.0,4.0,Delivered,Returning
+ORD00880,2025-12-08,Hyderabad,North Indian,Dal Tadka,1,Dine-in,195.56,17.89,0.0,78.45,8.07,0.0,,5.0,Delivered,Returning
+ORD00881,2026-01-27,Bengaluru,North Indian,Paneer Butter Masala,1,Zomato,272.28,29.96,81.28,143.43,22.94,0.0,27.0,3.0,Delivered,Loyal
+ORD00882,2026-01-10,Chennai,Chinese,Veg Fried Rice,3,Zomato,578.35,89.97,189.08,248.17,58.49,0.0,36.0,5.0,Delivered,Returning
+ORD00883,2026-01-17,Bengaluru,Desserts,Brownie,1,Zomato,154.3,24.96,52.37,68.57,22.89,0.0,32.0,5.0,Delivered,New
+ORD00884,2026-01-14,Bengaluru,Desserts,Brownie,1,Swiggy,164.76,23.62,53.28,66.9,24.0,0.0,47.0,4.0,Delivered,Returning
+ORD00885,2026-01-29,Bengaluru,Desserts,Gajar Halwa,1,Swiggy,136.76,15.84,40.04,58.37,19.05,0.0,29.0,4.0,Delivered,Returning
+ORD00886,2026-01-17,Bengaluru,North Indian,Butter Naan,1,Zomato,73.7,9.94,25.57,28.0,23.42,0.0,30.0,4.0,Delivered,New
+ORD00887,2026-01-08,Bengaluru,Biryani,Family Chicken Biryani,3,Dine-in,2082.55,269.95,0.0,1219.47,26.11,0.0,,4.0,Delivered,Returning
+ORD00888,2026-01-03,Bengaluru,North Indian,Veg Biryani,1,Direct,257.45,25.71,22.24,131.87,24.35,0.0,51.0,3.0,Delivered,New
+ORD00889,2026-01-20,Bengaluru,Chinese,Chicken Hakka Noodles,1,Swiggy,237.38,39.77,75.52,117.66,20.07,0.0,38.0,4.0,Delivered,New
+ORD00890,2026-01-15,Bengaluru,Beverages,Cold Coffee,1,Direct,152.09,18.92,14.43,42.88,20.89,0.0,45.0,4.0,Delivered,Returning
+ORD00891,2026-01-07,Pune,Fast Food,French Fries,4,Zomato,546.8,89.28,166.59,197.65,91.66,0.0,33.0,2.0,Delivered,Loyal
+ORD00892,2026-01-25,Chennai,Chinese,Chicken Hakka Noodles,3,Direct,742.46,74.38,65.09,358.25,70.92,0.0,46.0,5.0,Delivered,Returning
+ORD00893,2026-01-17,Hyderabad,North Indian,Dal Tadka,1,Swiggy,194.37,30.0,59.48,89.38,21.3,0.0,33.0,4.0,Delivered,New
+ORD00894,2026-01-21,Pune,Desserts,Brownie,1,Direct,168.91,23.43,15.99,66.17,24.17,19.69,44.0,5.0,Refunded,Returning
+ORD00895,2026-01-03,Pune,Desserts,Gajar Halwa,2,Zomato,291.9,36.22,100.69,116.51,42.34,0.0,33.0,4.0,Delivered,Returning
+ORD00896,2026-01-14,Hyderabad,Desserts,Ice Cream Sundae,1,Swiggy,172.32,21.79,50.65,67.04,22.61,0.0,29.0,5.0,Delivered,Returning
+ORD00897,2026-01-15,Bengaluru,North Indian,Butter Naan,1,Zomato,70.54,10.43,24.08,25.46,21.27,0.0,32.0,2.0,Delivered,Loyal
+ORD00898,2026-01-23,Pune,Fast Food,French Fries,1,Direct,138.17,16.86,11.77,51.77,19.9,0.0,40.0,2.0,Delivered,Loyal
+ORD00899,2026-01-17,Bengaluru,Beverages,Fresh Lime Soda,2,Swiggy,191.99,31.92,58.21,49.59,41.4,0.0,46.0,3.0,Delivered,Returning
+ORD00900,2026-01-01,Bengaluru,Chinese,Chicken Hakka Noodles,1,Swiggy,245.85,39.13,77.73,124.85,20.07,0.0,37.0,5.0,Delivered,Loyal
+ORD00901,2026-01-03,Hyderabad,Healthy,Chicken Salad Bowl,2,Direct,642.51,65.43,53.85,334.79,48.26,0.0,39.0,5.0,Delivered,New
+ORD00902,2026-01-18,Bengaluru,Healthy,Chicken Wrap,1,Zomato,253.29,32.36,78.68,114.61,21.27,0.0,23.0,2.0,Delivered,New
+ORD00903,2026-01-17,Hyderabad,Beverages,Iced Tea,1,Zomato,113.67,18.46,39.42,29.52,22.47,0.0,,4.0,Delivered,Loyal
+ORD00904,2026-01-26,Bengaluru,Healthy,Veg Wrap,2,Swiggy,420.02,61.07,125.06,169.85,39.85,0.0,36.0,5.0,Delivered,New
+ORD00905,2026-01-09,Bengaluru,Chinese,Chicken Hakka Noodles,1,Dine-in,236.38,32.67,0.0,127.16,8.7,0.0,,5.0,Delivered,Returning
+ORD00906,2026-01-02,Bengaluru,Fast Food,Chicken Wings,3,Swiggy,830.42,108.96,271.08,421.44,69.18,0.0,28.0,5.0,Delivered,Loyal
+ORD00907,2026-01-27,Hyderabad,North Indian,Veg Biryani,4,Swiggy,956.77,129.9,289.92,525.24,92.42,0.0,29.0,4.0,Delivered,New
+ORD00908,2026-01-01,Pune,Chinese,Veg Fried Rice,1,Dine-in,179.06,20.07,0.0,80.19,9.8,0.0,,5.0,Delivered,New
+ORD00909,2026-01-23,Pune,South Indian,Idli Vada,1,Dine-in,106.94,11.39,0.0,44.39,10.47,0.0,,5.0,Delivered,Returning
+ORD00910,2026-01-02,Pune,Chinese,Veg Hakka Noodles,3,Direct,546.43,54.24,53.05,246.39,58.61,0.0,36.0,4.0,Delivered,New
+ORD00911,2026-01-23,Bengaluru,Fast Food,French Fries,1,Swiggy,124.55,14.46,36.67,53.19,19.79,0.0,36.0,4.0,Delivered,New
+ORD00912,2026-01-07,Bengaluru,South Indian,Masala Dosa,1,Swiggy,143.22,20.4,45.82,56.76,21.1,0.0,41.0,5.0,Delivered,Returning
+ORD00913,2026-01-19,Bengaluru,Biryani,Family Chicken Biryani,1,Zomato,701.52,114.36,226.96,384.48,24.0,201.81,29.0,5.0,Cancelled,New
+ORD00914,2026-01-09,Bengaluru,Chinese,Chicken Fried Rice,3,Dine-in,669.23,69.66,0.0,344.33,26.11,0.0,,4.0,Delivered,New
+ORD00915,2026-01-15,Hyderabad,Healthy,Chicken Wrap,1,Swiggy,254.32,37.88,83.28,109.79,21.63,0.0,42.0,4.0,Delivered,Loyal
+ORD00916,2026-01-10,Bengaluru,Beverages,Fresh Lime Soda,1,Swiggy,98.26,16.03,29.57,26.67,19.82,0.0,44.0,3.0,Delivered,New
+ORD00917,2026-01-02,Bengaluru,Healthy,Paneer Salad Bowl,3,Swiggy,794.67,103.25,227.31,370.51,62.54,0.0,29.0,4.0,Delivered,Returning
+ORD00918,2026-01-07,Bengaluru,Beverages,Mango Shake,1,Swiggy,169.17,20.31,48.62,59.38,20.76,0.0,38.0,5.0,Delivered,New
+ORD00919,2026-01-31,Hyderabad,South Indian,Paneer Dosa,2,Swiggy,349.86,41.7,105.58,157.52,45.64,0.0,51.0,4.0,Delivered,Loyal
+ORD00920,2026-01-29,Hyderabad,South Indian,Mini Meals,1,Swiggy,236.37,31.72,77.81,98.39,20.28,0.0,39.0,3.0,Delivered,New
+ORD00921,2026-01-23,Pune,North Indian,Dal Tadka,2,Zomato,376.47,56.47,123.07,183.75,47.44,0.0,43.0,3.0,Delivered,New
+ORD00922,2026-01-29,Hyderabad,Healthy,Chicken Wrap,1,Swiggy,254.7,34.66,73.97,110.6,21.37,0.0,27.0,5.0,Delivered,Returning
+ORD00923,2026-01-10,Bengaluru,Chinese,Veg Hakka Noodles,1,Direct,186.56,25.17,17.3,83.07,22.65,0.0,27.0,4.0,Delivered,New
+ORD00924,2026-01-08,Chennai,Chinese,Chicken Fried Rice,1,Zomato,231.38,38.5,74.82,109.46,23.65,0.0,29.0,1.0,Delivered,Returning
+ORD00925,2026-01-25,Pune,Fast Food,Loaded Fries,1,Direct,219.91,23.12,19.45,98.78,22.34,0.0,39.0,4.0,Delivered,New
+ORD00926,2026-01-29,Chennai,Biryani,Mutton Biryani,1,Swiggy,448.1,66.82,149.54,254.21,19.5,0.0,39.0,5.0,Delivered,Returning
+ORD00927,2026-01-06,Chennai,Biryani,Chicken Dum Biryani,2,Swiggy,641.91,83.06,185.33,344.09,47.51,0.0,37.0,4.0,Delivered,New
+ORD00928,2026-01-07,Hyderabad,Beverages,Masala Chai,1,Direct,68.93,8.48,6.09,20.17,20.03,0.0,25.0,3.0,Delivered,New
+ORD00929,2026-01-14,Pune,Beverages,Cold Coffee,1,Swiggy,161.21,25.29,53.07,48.25,20.22,0.0,42.0,5.0,Delivered,Returning
+ORD00930,2026-01-13,Bengaluru,South Indian,Idli Vada,3,Swiggy,325.98,43.47,101.5,133.8,62.47,0.0,39.0,5.0,Delivered,New
+ORD00931,2026-01-09,Pune,Chinese,Chicken Hakka Noodles,1,Dine-in,255.72,30.26,0.0,125.18,8.92,0.0,,5.0,Delivered,Returning
+ORD00932,2026-01-07,Pune,Biryani,Family Chicken Biryani,1,Zomato,776.72,132.98,242.29,381.38,20.96,0.0,43.0,4.0,Delivered,New
+ORD00933,2026-01-16,Bengaluru,North Indian,Dal Tadka,1,Zomato,188.75,20.71,60.74,84.19,22.68,0.0,50.0,5.0,Delivered,Returning
+ORD00934,2026-01-08,Bengaluru,North Indian,Butter Naan,4,Zomato,285.34,35.21,94.95,104.12,94.33,0.0,33.0,5.0,Delivered,Returning
+ORD00935,2026-01-25,Pune,Chinese,Chicken Hakka Noodles,1,Dine-in,243.78,29.97,0.0,120.33,10.04,0.0,,5.0,Delivered,Returning
+ORD00936,2026-01-07,Bengaluru,Fast Food,Chicken Burger,1,Direct,233.71,33.13,19.89,112.22,24.2,0.0,22.0,5.0,Delivered,New
+ORD00937,2026-01-10,Hyderabad,North Indian,Dal Tadka,3,Dine-in,545.92,79.28,0.0,265.57,26.33,161.18,,4.0,Cancelled,New
+ORD00938,2026-01-17,Bengaluru,Chinese,Chilli Paneer,3,Dine-in,660.22,62.86,0.0,323.43,29.52,0.0,,5.0,Delivered,Returning
+ORD00939,2026-01-03,Hyderabad,Chinese,Chilli Paneer,2,Zomato,460.9,72.45,141.59,197.55,43.55,0.0,45.0,4.0,Delivered,New
+ORD00940,2026-01-11,Chennai,Desserts,Gulab Jamun,2,Swiggy,213.15,35.91,61.18,71.92,43.79,0.0,22.0,4.0,Delivered,Loyal
+ORD00941,2026-01-03,Bengaluru,Healthy,Chicken Wrap,2,Swiggy,513.97,86.95,147.3,222.7,38.2,0.0,32.0,5.0,Delivered,New
+ORD00942,2026-01-23,Chennai,South Indian,Ghee Roast Dosa,1,Zomato,203.7,24.61,62.55,85.61,21.65,0.0,24.0,3.0,Delivered,New
+ORD00943,2026-01-31,Pune,Fast Food,Chicken Burger,2,Swiggy,496.21,70.74,166.32,220.17,48.59,0.0,32.0,3.0,Delivered,New
+ORD00944,2026-01-10,Bengaluru,Desserts,Brownie,1,Zomato,170.57,20.42,59.54,62.01,19.81,0.0,33.0,5.0,Delivered,Returning
+ORD00945,2026-01-20,Bengaluru,Fast Food,Chicken Burger,1,Swiggy,232.08,30.8,71.94,100.23,20.93,0.0,52.0,5.0,Delivered,Returning
+ORD00946,2026-01-16,Chennai,South Indian,Idli Vada,1,Swiggy,114.84,14.77,34.97,43.95,20.22,0.0,36.0,1.0,Delivered,Returning
+ORD00947,2026-01-10,Bengaluru,Biryani,Egg Biryani,2,Zomato,545.24,90.69,190.32,266.36,46.55,0.0,38.0,2.0,Delivered,New
+ORD00948,2026-01-19,Bengaluru,Chinese,Veg Fried Rice,1,Dine-in,177.67,14.4,0.0,77.22,9.61,0.0,,4.0,Delivered,Returning
+ORD00949,2026-01-17,Chennai,Beverages,Fresh Lime Soda,1,Zomato,100.06,11.28,33.67,27.68,21.34,0.0,28.0,5.0,Delivered,Loyal
+ORD00950,2026-01-02,Pune,Biryani,Chicken Dum Biryani,3,Zomato,980.53,120.39,307.44,522.88,60.54,0.0,26.0,4.0,Delivered,New
+ORD00951,2026-01-31,Bengaluru,South Indian,Masala Dosa,2,Swiggy,292.35,48.81,86.18,120.11,39.83,0.0,33.0,4.0,Delivered,Loyal
+ORD00952,2026-01-29,Bengaluru,Biryani,Family Chicken Biryani,4,Zomato,2990.0,364.18,1002.25,1501.24,82.06,0.0,30.0,4.0,Delivered,New
+ORD00953,2026-01-30,Chennai,North Indian,Butter Naan,1,Swiggy,67.01,10.67,22.39,26.23,19.51,0.0,31.0,5.0,Delivered,New
+ORD00954,2026-01-07,Hyderabad,Chinese,Veg Hakka Noodles,3,Dine-in,610.98,72.0,0.0,261.4,30.32,8.36,,4.0,Refunded,Loyal
+ORD00955,2026-01-18,Hyderabad,Beverages,Cold Coffee,2,Dine-in,287.02,40.69,0.0,97.29,17.53,0.0,,4.0,Delivered,Loyal
+ORD00956,2026-01-28,Pune,Fast Food,Chicken Burger,3,Dine-in,697.98,62.29,0.0,310.4,27.32,0.0,,4.0,Delivered,New
+ORD00957,2026-01-08,Bengaluru,Healthy,Chicken Salad Bowl,1,Swiggy,314.77,47.3,97.5,152.25,19.98,0.0,35.0,4.0,Delivered,Returning
+ORD00958,2026-01-24,Bengaluru,Biryani,Egg Biryani,1,Swiggy,251.63,43.36,80.43,123.45,22.36,62.77,38.0,4.0,Cancelled,Returning
+ORD00959,2026-01-25,Bengaluru,North Indian,Chicken Biryani,1,Zomato,309.45,42.57,103.24,173.9,19.82,0.0,38.0,3.0,Delivered,New
+ORD00960,2026-01-27,Pune,South Indian,Ghee Roast Dosa,1,Swiggy,188.15,24.05,56.5,90.81,22.88,0.0,36.0,5.0,Delivered,Returning
+ORD00961,2026-01-26,Chennai,Healthy,Veg Wrap,2,Swiggy,427.8,51.78,127.01,182.18,40.9,0.0,27.0,4.0,Delivered,Returning
+ORD00962,2026-01-31,Bengaluru,North Indian,Veg Biryani,1,Dine-in,238.08,23.19,0.0,128.72,10.17,0.0,,5.0,Delivered,Returning
+ORD00963,2026-01-03,Bengaluru,Fast Food,Chicken Burger,2,Direct,473.99,54.24,45.23,206.35,47.87,0.0,34.0,5.0,Delivered,New
+ORD00964,2026-01-19,Chennai,Fast Food,French Fries,1,Swiggy,136.12,21.2,44.31,53.27,21.41,0.0,37.0,3.0,Delivered,Loyal
+ORD00965,2026-01-16,Chennai,Beverages,Masala Chai,3,Dine-in,201.42,24.35,0.0,54.66,30.18,0.0,,4.0,Delivered,New
+ORD00966,2026-01-18,Bengaluru,Beverages,Iced Tea,1,Swiggy,117.62,15.96,34.04,29.99,23.8,88.62,27.0,5.0,Refunded,New
+ORD00967,2026-01-21,Hyderabad,Beverages,Cold Coffee,1,Direct,152.38,20.08,13.49,48.53,22.14,0.0,41.0,5.0,Delivered,New
+ORD00968,2026-01-05,Bengaluru,Biryani,Paneer Biryani,2,Direct,620.74,74.75,55.24,278.4,46.17,0.0,26.0,4.0,Delivered,Returning
+ORD00969,2026-01-21,Hyderabad,South Indian,Idli Vada,1,Dine-in,113.93,9.46,0.0,39.96,9.11,0.0,,4.0,Delivered,Loyal
+ORD00970,2026-01-04,Bengaluru,Healthy,Chicken Salad Bowl,1,Swiggy,315.19,38.16,99.37,151.14,19.15,68.52,37.0,5.0,Cancelled,Loyal
+ORD00971,2026-01-09,Chennai,South Indian,Masala Dosa,1,Zomato,145.57,17.39,47.63,58.07,21.91,0.0,37.0,4.0,Delivered,Loyal
+ORD00972,2026-01-14,Chennai,North Indian,Butter Naan,1,Zomato,68.24,9.22,21.42,26.62,23.62,0.0,35.0,4.0,Delivered,Returning
+ORD00973,2026-01-26,Bengaluru,Fast Food,French Fries,1,Dine-in,134.22,16.78,0.0,48.42,9.24,0.0,,4.0,Delivered,Loyal
+ORD00974,2026-01-22,Bengaluru,Desserts,Rasmalai,2,Dine-in,322.67,36.04,0.0,128.81,21.08,31.42,,5.0,Cancelled,Loyal
+ORD00975,2026-01-22,Bengaluru,Biryani,Family Chicken Biryani,1,Swiggy,743.19,86.08,234.09,389.78,22.03,0.0,33.0,5.0,Delivered,Loyal
+ORD00976,2026-01-15,Chennai,Healthy,Chicken Salad Bowl,1,Swiggy,304.83,51.82,95.23,158.61,21.27,63.52,40.0,5.0,Cancelled,Returning
+ORD00977,2026-02-01,Hyderabad,Biryani,Mutton Biryani,1,Dine-in,441.75,53.08,0.0,235.78,10.38,0.0,,5.0,Delivered,New
+ORD00978,2026-02-28,Hyderabad,Biryani,Chicken Dum Biryani,1,Swiggy,321.03,38.16,93.92,177.86,21.78,0.0,50.0,5.0,Delivered,New
+ORD00979,2026-02-07,Chennai,Fast Food,Veg Burger,1,Swiggy,177.68,28.4,52.94,69.89,21.0,0.0,31.0,5.0,Delivered,Returning
+ORD00980,2026-02-04,Chennai,Fast Food,Chicken Burger,1,Swiggy,220.3,31.03,73.54,111.62,19.1,0.0,32.0,3.0,Delivered,Returning
+ORD00981,2026-02-23,Chennai,Beverages,Cold Coffee,1,Direct,144.59,18.78,12.24,42.52,21.67,0.0,42.0,3.0,Delivered,Loyal
+ORD00982,2026-02-05,Hyderabad,North Indian,Chicken Biryani,3,Swiggy,1021.36,151.87,307.83,487.22,61.24,0.0,33.0,4.0,Delivered,Loyal
+ORD00983,2026-02-06,Chennai,Chinese,Chicken Hakka Noodles,3,Zomato,711.72,98.16,234.78,335.17,64.93,0.0,40.0,5.0,Delivered,Returning
+ORD00984,2026-02-13,Pune,South Indian,Masala Dosa,1,Zomato,137.67,18.85,42.85,59.0,19.25,1.91,31.0,5.0,Cancelled,New
+ORD00985,2026-02-19,Chennai,Chinese,Veg Fried Rice,2,Swiggy,367.78,60.7,112.52,166.14,44.93,0.0,49.0,5.0,Delivered,Returning
+ORD00986,2026-02-22,Chennai,North Indian,Butter Naan,1,Zomato,73.44,8.83,24.06,27.56,23.72,0.0,43.0,3.0,Delivered,New
+ORD00987,2026-02-12,Bengaluru,Desserts,Ice Cream Sundae,2,Swiggy,350.21,48.43,108.92,146.42,42.65,0.0,36.0,4.0,Delivered,Returning
+ORD00988,2026-02-06,Bengaluru,Healthy,Chicken Salad Bowl,3,Dine-in,979.49,96.28,0.0,459.92,31.29,0.0,,4.0,Delivered,New
+ORD00989,2026-02-26,Bengaluru,Biryani,Family Chicken Biryani,1,Swiggy,701.51,113.93,217.34,404.0,23.78,0.0,37.0,5.0,Delivered,New
+ORD00990,2026-02-13,Bengaluru,Fast Food,Chicken Burger,2,Dine-in,451.66,38.18,0.0,201.44,17.24,0.0,,5.0,Delivered,Loyal
+ORD00991,2026-02-10,Hyderabad,Biryani,Egg Biryani,2,Zomato,499.69,70.72,153.31,256.36,39.65,0.0,31.0,3.0,Delivered,New
+ORD00992,2026-02-05,Hyderabad,Biryani,Mutton Biryani,1,Zomato,401.67,46.54,137.71,232.15,19.17,0.0,30.0,4.0,Delivered,Returning
+ORD00993,2026-02-19,Bengaluru,Desserts,Gulab Jamun,1,Zomato,106.47,12.57,32.39,34.45,20.68,18.48,20.0,3.0,Cancelled,New
+ORD00994,2026-02-16,Chennai,Beverages,Cold Coffee,1,Dine-in,158.98,21.25,0.0,47.31,8.68,0.0,,5.0,Delivered,Returning
+ORD00995,2026-02-03,Bengaluru,Healthy,Chicken Wrap,2,Zomato,535.08,91.97,173.65,222.81,40.84,0.0,32.0,5.0,Delivered,New
+ORD00996,2026-02-21,Hyderabad,Beverages,Iced Tea,3,Dine-in,348.89,44.42,0.0,86.99,25.65,0.0,,5.0,Delivered,Returning
+ORD00997,2026-02-07,Pune,South Indian,Idli Vada,2,Dine-in,219.47,18.49,0.0,87.65,17.35,0.0,,4.0,Delivered,Loyal
+ORD00998,2026-02-03,Bengaluru,North Indian,Veg Biryani,1,Direct,266.71,25.91,24.51,121.0,21.35,0.0,38.0,4.0,Delivered,Returning
+ORD00999,2026-02-12,Chennai,North Indian,Veg Biryani,2,Swiggy,515.36,63.63,171.96,267.28,43.8,0.0,32.0,3.0,Delivered,Returning
+ORD01000,2026-02-21,Bengaluru,South Indian,Ghee Roast Dosa,1,Dine-in,205.1,17.44,0.0,90.47,10.63,0.0,,5.0,Delivered,Returning
+ORD01001,2026-02-11,Pune,Fast Food,Veg Burger,2,Dine-in,363.47,53.63,0.0,155.09,21.62,0.0,,4.0,Delivered,New
+ORD01002,2026-02-17,Bengaluru,South Indian,Paneer Dosa,1,Direct,173.68,23.2,16.32,82.94,23.14,0.0,26.0,5.0,Delivered,New
+ORD01003,2026-02-11,Bengaluru,North Indian,Paneer Butter Masala,1,Dine-in,291.17,39.56,0.0,135.71,9.45,0.0,,4.0,Delivered,Returning
+ORD01004,2026-02-18,Pune,North Indian,Butter Naan,1,Direct,68.68,7.33,5.9,25.26,20.35,0.0,27.0,4.0,Delivered,Returning
+ORD01005,2026-02-25,Chennai,Beverages,Masala Chai,3,Swiggy,200.86,22.66,62.57,57.04,71.21,0.0,38.0,5.0,Delivered,Returning
+ORD01006,2026-02-11,Pune,South Indian,Idli Vada,1,Zomato,117.51,13.1,40.66,43.18,20.69,0.0,41.0,4.0,Delivered,New
+ORD01007,2026-02-13,Chennai,Chinese,Chilli Paneer,2,Zomato,463.33,70.52,141.23,218.52,44.86,0.0,41.0,4.0,Delivered,Returning
+ORD01008,2026-02-13,Chennai,Chinese,Chicken Hakka Noodles,1,Swiggy,248.41,29.54,74.72,123.95,23.55,0.0,26.0,4.0,Delivered,Returning
+ORD01009,2026-02-22,Pune,Biryani,Chicken Dum Biryani,1,Zomato,328.4,43.75,100.86,183.8,20.44,0.0,47.0,,Delivered,Returning
+ORD01010,2026-02-06,Bengaluru,Chinese,Veg Hakka Noodles,1,Swiggy,191.92,30.94,58.79,81.8,24.25,0.0,31.0,4.0,Delivered,Returning
+ORD01011,2026-02-18,Hyderabad,Desserts,Gajar Halwa,1,Direct,148.2,21.9,14.36,56.45,24.29,0.0,33.0,4.0,Delivered,Returning
+ORD01012,2026-02-27,Hyderabad,Biryani,Mutton Biryani,1,Direct,447.33,48.49,38.88,254.7,21.66,0.0,34.0,4.0,Delivered,Returning
+ORD01013,2026-02-13,Bengaluru,Desserts,Rasmalai,1,Swiggy,155.24,19.12,46.75,63.59,22.1,0.0,23.0,5.0,Delivered,Loyal
+ORD01014,2026-02-14,Hyderabad,Fast Food,Veg Burger,1,Zomato,189.42,31.78,59.62,75.26,23.41,0.0,37.0,3.0,Delivered,Returning
+ORD01015,2026-02-15,Pune,North Indian,Chicken Biryani,2,Zomato,626.07,103.45,218.09,360.88,41.6,0.0,37.0,3.0,Delivered,Returning
+ORD01016,2026-02-16,Chennai,Healthy,Veg Wrap,1,Zomato,221.11,25.0,67.72,82.01,23.09,0.0,27.0,5.0,Delivered,Loyal
+ORD01017,2026-02-26,Bengaluru,North Indian,Dal Tadka,1,Dine-in,189.03,27.51,0.0,87.86,10.42,0.0,,5.0,Delivered,Returning
+ORD01018,2026-02-03,Bengaluru,Beverages,Iced Tea,1,Swiggy,113.71,12.68,38.09,30.03,22.09,0.0,61.0,4.0,Delivered,Returning
+ORD01019,2026-02-26,Chennai,Beverages,Mango Shake,1,Swiggy,164.47,27.75,54.57,54.71,20.88,0.0,39.0,3.0,Delivered,New
+ORD01020,2026-02-26,Pune,Chinese,Veg Hakka Noodles,1,Direct,203.49,29.82,19.69,78.99,19.9,0.0,33.0,2.0,Delivered,Returning
+ORD01021,2026-02-23,Chennai,South Indian,Idli Vada,1,Direct,106.12,12.03,9.5,42.1,19.61,25.91,36.0,3.0,Refunded,Loyal
+ORD01022,2026-02-17,Hyderabad,Desserts,Gajar Halwa,1,Zomato,146.17,21.59,43.68,60.54,19.14,0.0,34.0,4.0,Delivered,Returning
+ORD01023,2026-02-16,Pune,Beverages,Fresh Lime Soda,1,Swiggy,101.68,16.12,33.26,25.36,19.14,0.0,41.0,5.0,Delivered,Loyal
+ORD01024,2026-02-18,Chennai,Healthy,Quinoa Bowl,2,Direct,606.78,54.22,55.25,291.73,42.93,0.0,48.0,3.0,Delivered,Returning
+ORD01025,2026-02-04,Bengaluru,South Indian,Masala Dosa,3,Swiggy,443.19,53.1,147.24,161.13,66.01,0.0,45.0,5.0,Delivered,Returning
+ORD01026,2026-02-13,Bengaluru,Chinese,Chicken Fried Rice,4,Swiggy,920.29,119.38,304.17,470.5,80.84,0.0,40.0,5.0,Delivered,New
+ORD01027,2026-02-17,Chennai,Chinese,Chicken Fried Rice,1,Zomato,246.35,37.96,79.02,109.58,21.22,0.0,40.0,4.0,Delivered,Loyal
+ORD01028,2026-02-26,Bengaluru,Beverages,Fresh Lime Soda,1,Swiggy,102.53,16.58,33.34,25.74,24.28,0.0,45.0,5.0,Delivered,New
+ORD01029,2026-02-18,Chennai,Chinese,Veg Fried Rice,1,Direct,190.71,23.08,16.67,73.33,22.71,0.0,33.0,2.0,Delivered,Returning
+ORD01030,2026-02-18,Bengaluru,Beverages,Mango Shake,1,Dine-in,164.03,15.84,0.0,60.01,9.44,0.0,,5.0,Delivered,Returning
+ORD01031,2026-02-01,Bengaluru,Desserts,Gulab Jamun,1,Swiggy,105.72,13.62,34.75,34.27,20.53,0.0,36.0,5.0,Delivered,Loyal
+ORD01032,2026-02-16,Bengaluru,Chinese,Chicken Hakka Noodles,1,Swiggy,233.01,28.89,67.43,123.16,23.33,0.0,30.0,4.0,Delivered,Returning
+ORD01033,2026-02-21,Bengaluru,North Indian,Chicken Biryani,1,Direct,336.52,42.77,29.23,168.65,21.74,0.0,49.0,2.0,Delivered,Loyal
+ORD01034,2026-02-23,Bengaluru,Biryani,Family Chicken Biryani,1,Swiggy,734.13,124.51,230.84,393.3,23.96,0.0,51.0,5.0,Delivered,New
+ORD01035,2026-02-04,Bengaluru,Desserts,Gajar Halwa,3,Swiggy,451.34,75.82,145.12,182.47,65.28,0.0,22.0,2.0,Delivered,New
+ORD01036,2026-02-04,Bengaluru,Beverages,Iced Tea,2,Direct,228.27,27.04,19.81,58.83,48.04,0.0,22.0,3.0,Delivered,New
+ORD01037,2026-02-06,Pune,Biryani,Family Chicken Biryani,3,Dine-in,2264.18,240.35,0.0,1267.95,29.9,0.0,,4.0,Delivered,New
+ORD01038,2026-02-25,Chennai,Beverages,Iced Tea,2,Zomato,213.86,35.99,67.1,60.22,44.27,0.0,25.0,4.0,Delivered,Returning
+ORD01039,2026-02-21,Hyderabad,Fast Food,French Fries,1,Swiggy,138.08,23.52,40.78,49.72,22.98,0.0,38.0,4.0,Delivered,Returning
+ORD01040,2026-02-22,Chennai,Biryani,Family Chicken Biryani,1,Dine-in,689.84,89.51,0.0,419.29,9.96,0.0,,5.0,Delivered,Loyal
+ORD01041,2026-02-24,Bengaluru,Desserts,Gulab Jamun,1,Direct,108.38,10.69,10.04,37.99,21.2,0.0,43.0,5.0,Delivered,Returning
+ORD01042,2026-02-06,Pune,Chinese,Veg Hakka Noodles,2,Direct,361.44,46.4,31.09,156.53,43.06,0.0,45.0,5.0,Delivered,New
+ORD01043,2026-02-06,Bengaluru,Desserts,Gajar Halwa,1,Zomato,133.58,22.28,42.85,54.39,19.12,0.0,45.0,3.0,Delivered,Returning
+ORD01044,2026-02-24,Chennai,Fast Food,Loaded Fries,1,Dine-in,223.39,28.58,0.0,99.28,8.99,0.0,,4.0,Delivered,New
+ORD01045,2026-02-18,Chennai,North Indian,Veg Biryani,1,Direct,267.65,32.02,23.11,118.5,21.41,0.0,21.0,4.0,Delivered,Loyal
+ORD01046,2026-02-23,Chennai,Fast Food,Chicken Burger,1,Zomato,235.22,26.45,78.1,104.54,19.35,0.0,45.0,5.0,Delivered,Returning
+ORD01047,2026-02-02,Chennai,North Indian,Chicken Biryani,1,Zomato,323.51,55.13,100.6,171.04,23.62,0.0,37.0,4.0,Delivered,New
+ORD01048,2026-02-21,Chennai,Biryani,Egg Biryani,1,Zomato,268.64,44.68,86.41,122.47,20.46,244.77,29.0,5.0,Refunded,New
+ORD01049,2026-02-02,Bengaluru,North Indian,Paneer Butter Masala,1,Direct,267.28,28.84,22.48,134.42,22.2,0.0,29.0,4.0,Delivered,Returning
+ORD01050,2026-02-19,Chennai,Biryani,Chicken Dum Biryani,2,Zomato,654.05,86.4,219.37,338.56,43.13,0.0,44.0,4.0,Delivered,Loyal
+ORD01051,2026-02-19,Hyderabad,South Indian,Ghee Roast Dosa,3,Zomato,547.79,87.89,170.62,260.25,66.04,0.0,34.0,4.0,Delivered,Loyal
+ORD01052,2026-02-07,Bengaluru,Biryani,Chicken Dum Biryani,2,Swiggy,688.67,85.31,198.21,361.35,41.51,0.0,38.0,4.0,Delivered,New
+ORD01053,2026-02-13,Bengaluru,South Indian,Ghee Roast Dosa,1,Swiggy,195.7,23.92,65.55,86.54,19.69,0.0,38.0,4.0,Delivered,New
+ORD01054,2026-02-17,Bengaluru,North Indian,Veg Biryani,1,Dine-in,246.09,30.79,0.0,123.64,10.75,0.0,,5.0,Delivered,New
+ORD01055,2026-02-20,Chennai,South Indian,Mini Meals,1,Zomato,220.13,38.3,76.85,108.34,24.24,0.0,47.0,5.0,Delivered,Returning
+ORD01056,2026-02-15,Bengaluru,South Indian,Mini Meals,1,Dine-in,209.95,20.25,0.0,105.31,9.97,0.0,,5.0,Delivered,Returning
+ORD01057,2026-02-27,Hyderabad,Healthy,Chicken Salad Bowl,1,Zomato,323.39,42.04,106.84,153.7,22.31,0.0,33.0,2.0,Delivered,Loyal
+ORD01058,2026-02-10,Bengaluru,Chinese,Veg Fried Rice,1,Dine-in,186.22,27.22,0.0,82.57,10.47,0.0,,4.0,Delivered,Returning
+ORD01059,2026-02-26,Chennai,North Indian,Paneer Butter Masala,1,Zomato,289.6,48.84,92.01,150.54,20.33,0.0,44.0,4.0,Delivered,Loyal
+ORD01060,2026-02-04,Bengaluru,South Indian,Masala Dosa,1,Direct,140.9,14.86,12.42,57.67,20.06,0.0,32.0,4.0,Delivered,Returning
+ORD01061,2026-02-04,Bengaluru,Desserts,Gajar Halwa,1,Swiggy,145.18,18.08,44.13,60.54,24.24,0.0,20.0,4.0,Delivered,Returning
+ORD01062,2026-02-02,Hyderabad,Fast Food,Loaded Fries,2,Zomato,419.9,59.26,130.71,190.39,45.57,0.0,41.0,4.0,Delivered,Returning
+ORD01063,2026-02-27,Bengaluru,South Indian,Mini Meals,1,Dine-in,226.79,26.17,0.0,103.62,10.63,0.0,,5.0,Delivered,Returning
+ORD01064,2026-02-01,Chennai,South Indian,Idli Vada,2,Zomato,225.36,37.01,78.53,80.7,45.79,0.0,32.0,4.0,Delivered,Returning
+ORD01065,2026-02-08,Hyderabad,Fast Food,Loaded Fries,2,Swiggy,465.47,78.34,137.54,197.69,38.25,0.0,39.0,5.0,Delivered,Loyal
+ORD01066,2026-02-27,Chennai,Desserts,Rasmalai,1,Swiggy,158.61,25.87,47.58,65.9,21.31,0.0,37.0,5.0,Delivered,Loyal
+ORD01067,2026-02-23,Bengaluru,North Indian,Dal Tadka,1,Direct,198.63,20.71,17.36,87.06,23.02,0.0,47.0,5.0,Delivered,Loyal
+ORD01068,2026-02-08,Bengaluru,North Indian,Butter Naan,1,Swiggy,69.43,8.66,22.19,27.07,24.0,0.0,31.0,5.0,Delivered,Returning
+ORD01069,2026-02-16,Chennai,Biryani,Chicken Dum Biryani,1,Direct,316.09,27.17,29.98,184.34,19.17,0.0,37.0,3.0,Delivered,Returning
+ORD01070,2026-02-12,Bengaluru,Fast Food,Loaded Fries,1,Zomato,221.53,32.65,70.0,97.59,24.28,0.0,35.0,5.0,Delivered,Returning
+ORD01071,2026-02-25,Bengaluru,South Indian,Mini Meals,1,Zomato,217.4,33.06,73.97,107.4,22.38,0.0,25.0,5.0,Delivered,Loyal
+ORD01072,2026-02-20,Bengaluru,Biryani,Mutton Biryani,1,Zomato,439.18,75.75,143.04,233.41,22.27,0.0,48.0,5.0,Delivered,Returning
+ORD01073,2026-02-10,Bengaluru,South Indian,Ghee Roast Dosa,1,Swiggy,185.21,25.39,57.97,84.57,23.33,0.0,42.0,1.0,Delivered,Returning
+ORD01074,2026-02-21,Bengaluru,Biryani,Chicken Dum Biryani,3,Swiggy,987.44,124.11,313.72,541.87,69.64,0.0,34.0,4.0,Delivered,Returning
+ORD01075,2026-02-12,Bengaluru,Biryani,Paneer Biryani,1,Swiggy,285.25,38.31,95.48,156.84,21.88,0.0,30.0,5.0,Delivered,Returning
+ORD01076,2026-03-31,Bengaluru,South Indian,Ghee Roast Dosa,3,Zomato,548.41,94.25,170.58,249.75,67.54,0.0,24.0,4.0,Delivered,Returning
+ORD01077,2026-03-14,Pune,Biryani,Egg Biryani,2,Zomato,510.39,70.92,156.26,260.51,48.04,0.0,50.0,5.0,Delivered,Returning
+ORD01078,2026-03-11,Hyderabad,Healthy,Chicken Wrap,1,Dine-in,263.72,38.66,0.0,118.56,8.75,0.0,,5.0,Delivered,New
+ORD01079,2026-03-14,Hyderabad,Biryani,Family Chicken Biryani,1,Zomato,729.14,106.28,218.75,385.47,23.88,0.0,44.0,5.0,Delivered,Loyal
+ORD01080,2026-03-01,Bengaluru,South Indian,Ghee Roast Dosa,1,Swiggy,198.0,23.92,63.03,83.33,19.73,0.0,39.0,5.0,Delivered,Returning
+ORD01081,2026-03-02,Chennai,Biryani,Egg Biryani,1,Direct,254.1,33.24,24.05,128.69,21.97,0.0,29.0,4.0,Delivered,Loyal
+ORD01082,2026-03-06,Hyderabad,Healthy,Chicken Wrap,1,Zomato,261.47,43.3,89.17,120.96,21.49,0.0,44.0,4.0,Delivered,Loyal
+ORD01083,2026-03-13,Chennai,Fast Food,Loaded Fries,2,Zomato,441.29,66.21,131.86,190.97,46.94,0.0,18.0,5.0,Delivered,Loyal
+ORD01084,2026-03-18,Hyderabad,Chinese,Veg Hakka Noodles,1,Direct,184.04,18.73,15.4,86.93,20.32,0.0,26.0,4.0,Delivered,Loyal
+ORD01085,2026-03-05,Bengaluru,Healthy,Chicken Wrap,1,Swiggy,263.56,41.75,80.22,122.44,21.93,0.0,32.0,4.0,Delivered,New
+ORD01086,2026-03-27,Bengaluru,Chinese,Veg Hakka Noodles,1,Zomato,187.35,21.29,64.1,79.91,22.18,0.0,38.0,5.0,Delivered,Loyal
+ORD01087,2026-03-07,Bengaluru,Beverages,Mango Shake,1,Swiggy,178.83,27.85,53.46,55.56,22.15,0.0,37.0,1.0,Delivered,Returning
+ORD01088,2026-03-21,Pune,South Indian,Idli Vada,3,Swiggy,318.11,38.33,105.84,124.66,72.04,0.0,28.0,2.0,Delivered,Returning
+ORD01089,2026-03-28,Hyderabad,Desserts,Ice Cream Sundae,2,Swiggy,360.8,58.86,104.3,129.81,47.87,0.0,51.0,4.0,Delivered,New
+ORD01090,2026-03-08,Pune,Chinese,Chicken Hakka Noodles,1,Dine-in,239.33,32.32,0.0,116.58,9.48,0.0,,5.0,Delivered,New
+ORD01091,2026-03-04,Pune,Fast Food,Loaded Fries,1,Swiggy,211.47,32.44,64.76,103.94,24.15,0.0,35.0,5.0,Delivered,Returning
+ORD01092,2026-03-28,Hyderabad,South Indian,Paneer Dosa,3,Direct,559.8,80.88,52.29,231.06,67.58,0.0,30.0,5.0,Delivered,New
+ORD01093,2026-03-26,Bengaluru,South Indian,Masala Dosa,3,Swiggy,426.97,65.78,124.31,177.79,63.4,0.0,36.0,4.0,Delivered,Returning
+ORD01094,2026-03-27,Pune,Chinese,Chicken Hakka Noodles,1,Swiggy,257.17,32.84,82.26,121.4,23.67,0.0,42.0,4.0,Delivered,Returning
+ORD01095,2026-03-09,Bengaluru,Biryani,Egg Biryani,2,Zomato,553.89,66.88,171.47,234.34,44.53,0.0,26.0,4.0,Delivered,New
+ORD01096,2026-03-22,Bengaluru,Beverages,Cold Coffee,2,Swiggy,315.91,37.54,99.21,87.73,41.25,0.0,35.0,5.0,Delivered,New
+ORD01097,2026-03-10,Hyderabad,Biryani,Family Chicken Biryani,3,Swiggy,2191.13,375.11,728.08,1213.32,71.98,0.0,35.0,4.0,Delivered,Returning
+ORD01098,2026-03-23,Hyderabad,South Indian,Paneer Dosa,1,Dine-in,175.14,16.92,0.0,82.2,9.0,0.0,,5.0,Delivered,New
+ORD01099,2026-03-24,Bengaluru,Healthy,Veg Wrap,2,Direct,404.11,60.42,34.72,172.08,38.57,0.0,27.0,5.0,Delivered,Returning
+ORD01100,2026-03-12,Bengaluru,Healthy,Chicken Wrap,1,Swiggy,264.0,33.03,79.5,121.3,20.14,0.0,35.0,4.0,Delivered,New
+ORD01101,2026-03-14,Chennai,South Indian,Mini Meals,1,Swiggy,216.92,34.16,66.22,107.28,19.26,0.0,27.0,4.0,Delivered,Loyal
+ORD01102,2026-03-18,Pune,Biryani,Family Chicken Biryani,1,Swiggy,707.05,114.8,234.65,416.92,19.6,0.0,31.0,4.0,Delivered,New
+ORD01103,2026-03-13,Chennai,Biryani,Family Chicken Biryani,1,Zomato,722.72,95.82,235.53,387.54,24.25,0.0,36.0,3.0,Delivered,New
+ORD01104,2026-03-17,Bengaluru,Chinese,Veg Hakka Noodles,2,Direct,397.67,43.04,37.08,157.65,41.09,0.0,22.0,3.0,Delivered,Returning
+ORD01105,2026-03-06,Bengaluru,Fast Food,Chicken Wings,1,Direct,276.24,40.8,23.83,140.16,20.17,0.0,32.0,3.0,Delivered,New
+ORD01106,2026-03-29,Bengaluru,Fast Food,Loaded Fries,1,Dine-in,215.8,24.06,0.0,94.57,9.42,0.0,,4.0,Delivered,New
+ORD01107,2026-03-05,Pune,Desserts,Gulab Jamun,2,Zomato,224.03,39.64,70.48,69.75,45.99,0.0,50.0,4.0,Delivered,Loyal
+ORD01108,2026-03-15,Bengaluru,Biryani,Paneer Biryani,2,Direct,628.12,54.45,60.55,276.65,43.1,0.0,31.0,4.0,Delivered,Returning
+ORD01109,2026-03-20,Bengaluru,Desserts,Gajar Halwa,1,Swiggy,142.91,23.54,47.81,61.44,24.18,0.0,36.0,5.0,Delivered,Loyal
+ORD01110,2026-03-26,Hyderabad,Fast Food,Veg Burger,1,Zomato,176.98,31.08,54.91,69.34,21.32,0.0,42.0,5.0,Delivered,Returning
+ORD01111,2026-03-18,Bengaluru,Fast Food,Chicken Wings,1,Swiggy,292.8,38.12,84.14,153.51,20.41,0.0,41.0,5.0,Delivered,Returning
+ORD01112,2026-03-26,Pune,Biryani,Mutton Biryani,1,Dine-in,453.42,39.9,0.0,239.84,8.77,0.0,,4.0,Delivered,Returning
+ORD01113,2026-03-29,Bengaluru,Biryani,Mutton Biryani,1,Swiggy,413.62,72.76,129.84,258.2,23.69,0.0,34.0,5.0,Delivered,New
+ORD01114,2026-03-10,Bengaluru,Chinese,Chicken Fried Rice,2,Swiggy,487.05,82.72,152.9,231.68,48.13,0.0,35.0,4.0,Delivered,Loyal
+ORD01115,2026-03-24,Pune,Biryani,Mutton Biryani,1,Direct,424.77,54.46,40.61,228.46,21.92,0.0,31.0,4.0,Delivered,Returning
+ORD01116,2026-03-10,Bengaluru,North Indian,Butter Naan,4,Zomato,296.05,51.55,101.59,102.61,82.5,0.0,45.0,5.0,Delivered,New
+ORD01117,2026-03-17,Chennai,North Indian,Butter Naan,3,Zomato,209.89,29.81,72.28,81.64,71.93,0.0,15.0,4.0,Delivered,Returning
+ORD01118,2026-03-24,Bengaluru,Biryani,Egg Biryani,3,Zomato,789.54,129.71,239.08,386.94,62.79,0.0,29.0,5.0,Delivered,Loyal
+ORD01119,2026-03-19,Chennai,South Indian,Mini Meals,1,Swiggy,210.92,26.62,62.88,102.11,22.24,0.0,26.0,5.0,Delivered,Returning
+ORD01120,2026-03-02,Chennai,South Indian,Idli Vada,1,Dine-in,107.61,13.36,0.0,43.06,10.49,26.85,,4.0,Refunded,New
+ORD01121,2026-03-19,Pune,Healthy,Chicken Wrap,1,Dine-in,251.16,35.26,0.0,114.4,8.55,0.0,,5.0,Delivered,Returning
+ORD01122,2026-03-04,Bengaluru,Healthy,Paneer Salad Bowl,2,Dine-in,546.63,55.24,0.0,268.17,21.62,0.0,,5.0,Delivered,Returning
+ORD01123,2026-03-19,Chennai,South Indian,Masala Dosa,3,Zomato,405.0,61.74,121.29,162.46,65.17,84.88,22.0,4.0,Cancelled,New
+ORD01124,2026-03-17,Bengaluru,Chinese,Chilli Paneer,1,Direct,243.1,21.6,20.78,108.44,20.53,0.0,29.0,5.0,Delivered,Loyal
+ORD01125,2026-03-26,Chennai,Desserts,Gajar Halwa,1,Zomato,142.87,19.82,45.75,58.76,22.71,0.0,37.0,4.0,Delivered,New
+ORD01126,2026-03-22,Bengaluru,Chinese,Veg Hakka Noodles,2,Swiggy,365.32,58.45,104.69,165.66,46.42,0.0,27.0,5.0,Delivered,Loyal
+ORD01127,2026-03-30,Bengaluru,Biryani,Egg Biryani,2,Dine-in,556.72,76.59,0.0,238.68,17.93,0.0,,4.0,Delivered,Returning
+ORD01128,2026-03-13,Hyderabad,Fast Food,Chicken Wings,2,Dine-in,590.51,81.45,0.0,307.54,17.57,0.0,,5.0,Delivered,Returning
+ORD01129,2026-03-28,Bengaluru,South Indian,Masala Dosa,2,Swiggy,277.41,38.43,88.86,106.23,39.82,0.0,40.0,3.0,Delivered,Returning
+ORD01130,2026-03-26,Hyderabad,South Indian,Idli Vada,1,Zomato,107.98,15.76,33.2,41.36,22.9,0.0,44.0,5.0,Delivered,Loyal
+ORD01131,2026-03-04,Hyderabad,South Indian,Idli Vada,2,Zomato,229.13,30.36,68.42,84.28,47.91,0.0,38.0,4.0,Delivered,Returning
+ORD01132,2026-03-04,Bengaluru,Chinese,Chilli Paneer,2,Zomato,461.29,81.77,144.7,209.09,46.04,0.0,36.0,5.0,Delivered,New
+ORD01133,2026-03-29,Pune,Desserts,Ice Cream Sundae,1,Zomato,179.17,24.52,61.12,66.82,23.59,0.0,35.0,1.0,Delivered,New
+ORD01134,2026-03-02,Chennai,Chinese,Veg Fried Rice,1,Swiggy,188.7,26.54,57.75,72.92,20.13,0.0,59.0,5.0,Delivered,New
+ORD01135,2026-03-18,Chennai,North Indian,Chicken Biryani,1,Zomato,305.7,41.5,101.55,160.9,20.38,0.0,23.0,4.0,Delivered,Loyal
+ORD01136,2026-03-01,Chennai,South Indian,Ghee Roast Dosa,1,Zomato,203.99,33.65,66.82,85.09,21.45,0.0,34.0,3.0,Delivered,Loyal
+ORD01137,2026-03-24,Hyderabad,Fast Food,Veg Burger,2,Swiggy,368.39,64.86,112.54,150.46,45.82,0.0,39.0,5.0,Delivered,Returning
+ORD01138,2026-03-06,Chennai,Biryani,Paneer Biryani,1,Dine-in,308.35,38.57,0.0,144.67,10.15,0.0,,4.0,Delivered,Returning
+ORD01139,2026-03-24,Hyderabad,Biryani,Mutton Biryani,1,Dine-in,420.56,40.61,0.0,251.65,8.69,0.0,,5.0,Delivered,Returning
+ORD01140,2026-03-06,Pune,South Indian,Paneer Dosa,1,Zomato,189.37,33.61,57.06,79.59,23.04,0.0,34.0,5.0,Delivered,New
+ORD01141,2026-03-05,Bengaluru,Chinese,Chicken Fried Rice,1,Swiggy,240.31,32.58,71.46,114.54,20.55,0.0,37.0,5.0,Delivered,Returning
+ORD01142,2026-03-04,Chennai,Desserts,Gulab Jamun,1,Swiggy,115.8,16.37,33.28,35.2,22.48,17.73,24.0,3.0,Cancelled,Returning
+ORD01143,2026-03-29,Bengaluru,Fast Food,Loaded Fries,1,Swiggy,229.42,32.37,72.48,97.61,21.0,0.0,29.0,4.0,Delivered,Loyal
+ORD01144,2026-03-12,Chennai,North Indian,Chicken Biryani,1,Direct,340.3,40.0,31.04,183.87,22.86,0.0,40.0,5.0,Delivered,Returning
+ORD01145,2026-03-07,Chennai,Chinese,Veg Fried Rice,1,Zomato,193.49,29.85,65.06,75.51,19.9,0.0,32.0,5.0,Delivered,Returning
+ORD01146,2026-03-12,Hyderabad,Healthy,Chicken Salad Bowl,1,Zomato,335.56,52.22,109.29,161.57,24.29,0.0,29.0,3.0,Delivered,New
+ORD01147,2026-03-25,Pune,North Indian,Dal Tadka,2,Direct,387.37,49.22,36.83,166.0,46.18,0.0,36.0,4.0,Delivered,New
+ORD01148,2026-03-06,Chennai,South Indian,Idli Vada,1,Zomato,109.14,18.72,33.49,43.29,19.61,79.78,52.0,4.0,Refunded,Loyal
+ORD01149,2026-03-10,Pune,South Indian,Masala Dosa,1,Zomato,133.79,18.47,42.31,59.88,22.51,0.0,37.0,5.0,Delivered,New
+ORD01150,2026-03-04,Hyderabad,Chinese,Chilli Paneer,1,Zomato,240.1,42.22,79.91,100.69,21.96,0.0,19.0,4.0,Delivered,Returning
+ORD01151,2026-03-25,Bengaluru,Fast Food,French Fries,1,Zomato,124.33,18.78,43.09,52.45,21.29,0.0,39.0,4.0,Delivered,New
+ORD01152,2026-03-22,Bengaluru,South Indian,Masala Dosa,1,Direct,139.57,20.68,11.66,56.59,23.23,0.0,39.0,5.0,Delivered,Returning
+ORD01153,2026-03-23,Chennai,South Indian,Idli Vada,1,Zomato,107.01,18.32,33.23,44.49,22.06,0.0,39.0,4.0,Delivered,Loyal
+ORD01154,2026-03-08,Chennai,Biryani,Mutton Biryani,1,Dine-in,440.74,55.77,0.0,253.66,9.7,0.0,,4.0,Delivered,Returning
+ORD01155,2026-03-10,Bengaluru,Beverages,Masala Chai,2,Zomato,144.18,22.13,46.04,37.32,38.4,0.0,38.0,2.0,Delivered,Loyal
+ORD01156,2026-03-18,Bengaluru,North Indian,Veg Biryani,1,Swiggy,253.47,33.94,81.41,130.54,19.98,0.0,41.0,5.0,Delivered,Returning
+ORD01157,2026-03-25,Bengaluru,North Indian,Paneer Butter Masala,1,Swiggy,273.58,43.84,86.39,140.63,22.14,0.0,41.0,5.0,Delivered,Returning
+ORD01158,2026-03-02,Chennai,Healthy,Veg Wrap,1,Direct,218.39,23.91,20.86,82.6,22.37,0.0,30.0,3.0,Delivered,New
+ORD01159,2026-03-22,Chennai,North Indian,Paneer Butter Masala,2,Dine-in,597.57,69.47,0.0,275.2,17.8,0.0,,4.0,Delivered,New
+ORD01160,2026-03-15,Bengaluru,Biryani,Mutton Biryani,1,Direct,444.61,38.5,39.85,258.18,23.7,0.0,31.0,5.0,Delivered,New
+ORD01161,2026-03-23,Bengaluru,Fast Food,Loaded Fries,1,Direct,230.41,26.46,21.39,99.31,23.04,0.0,26.0,5.0,Delivered,Returning
+ORD01162,2026-03-10,Bengaluru,Beverages,Fresh Lime Soda,1,Zomato,107.62,13.11,37.47,24.74,21.24,12.92,48.0,3.0,Cancelled,Returning
+ORD01163,2026-03-18,Pune,Biryani,Family Chicken Biryani,1,Zomato,687.99,109.49,239.12,390.36,19.82,0.0,29.0,3.0,Delivered,Loyal
+ORD01164,2026-03-28,Bengaluru,Chinese,Chicken Hakka Noodles,1,Zomato,244.75,33.18,83.35,113.69,21.96,38.02,40.0,4.0,Cancelled,Returning
+ORD01165,2026-03-09,Chennai,North Indian,Paneer Butter Masala,1,Zomato,269.63,42.54,91.2,152.7,21.32,0.0,42.0,3.0,Delivered,Returning
+ORD01166,2026-03-10,Bengaluru,North Indian,Chicken Biryani,2,Direct,680.48,85.06,58.78,325.64,40.24,0.0,31.0,5.0,Delivered,Loyal
+ORD01167,2026-03-30,Pune,Fast Food,Veg Burger,2,Zomato,386.68,68.75,129.14,152.11,38.47,0.0,35.0,4.0,Delivered,New
+ORD01168,2026-03-07,Chennai,Chinese,Chilli Paneer,2,Swiggy,485.63,61.8,145.84,215.26,45.19,0.0,55.0,3.0,Delivered,New
+ORD01169,2026-03-26,Chennai,Chinese,Veg Hakka Noodles,2,Swiggy,390.2,55.05,121.87,178.72,44.03,0.0,40.0,4.0,Delivered,Loyal
+ORD01170,2026-03-05,Bengaluru,Beverages,Fresh Lime Soda,1,Zomato,102.88,17.31,33.89,25.0,20.99,0.0,35.0,5.0,Delivered,Returning
+ORD01171,2026-03-29,Hyderabad,Desserts,Rasmalai,1,Direct,143.29,16.57,12.94,60.56,24.12,0.0,23.0,5.0,Delivered,Loyal
+ORD01172,2026-03-10,Chennai,Desserts,Brownie,1,Dine-in,157.56,21.73,0.0,66.84,9.21,0.0,,3.0,Delivered,Loyal
+ORD01173,2026-03-02,Bengaluru,Chinese,Veg Hakka Noodles,1,Swiggy,198.51,27.21,57.04,83.32,20.04,0.0,35.0,5.0,Delivered,Loyal
+ORD01174,2026-03-07,Pune,Desserts,Brownie,1,Direct,156.2,22.72,15.03,66.71,23.11,0.0,31.0,5.0,Delivered,Returning
+ORD01175,2026-03-23,Bengaluru,Chinese,Chicken Fried Rice,1,Zomato,227.31,36.04,77.03,120.68,19.92,0.0,39.0,3.0,Delivered,Returning
+ORD01176,2026-03-14,Pune,Desserts,Ice Cream Sundae,1,Swiggy,171.18,22.53,51.41,73.19,24.17,0.0,35.0,4.0,Delivered,Loyal
+ORD01177,2026-03-18,Bengaluru,North Indian,Paneer Butter Masala,2,Zomato,583.21,96.85,177.6,294.03,47.51,0.0,20.0,5.0,Delivered,Returning
+ORD01178,2026-03-20,Pune,Desserts,Gajar Halwa,2,Swiggy,290.42,47.0,88.16,120.83,42.19,0.0,28.0,5.0,Delivered,Returning
+ORD01179,2026-04-20,Pune,Chinese,Veg Hakka Noodles,2,Swiggy,377.05,54.65,117.33,163.21,47.07,0.0,39.0,4.0,Delivered,Loyal
+ORD01180,2026-04-27,Bengaluru,Beverages,Masala Chai,1,Dine-in,69.09,6.88,0.0,20.31,9.78,0.0,,4.0,Delivered,New
+ORD01181,2026-04-29,Chennai,Biryani,Chicken Dum Biryani,1,Direct,332.25,49.51,27.79,166.26,22.11,23.68,58.0,4.0,Cancelled,New
+ORD01182,2026-04-13,Pune,Chinese,Chicken Fried Rice,2,Swiggy,458.09,69.21,149.49,220.35,42.74,0.0,38.0,5.0,Delivered,Loyal
+ORD01183,2026-04-20,Chennai,Beverages,Cold Coffee,1,Swiggy,161.15,21.74,49.41,45.58,23.3,0.0,41.0,4.0,Delivered,Loyal
+ORD01184,2026-04-19,Bengaluru,Chinese,Chicken Hakka Noodles,1,Swiggy,235.9,34.35,74.57,111.33,19.24,0.0,19.0,4.0,Delivered,New
+ORD01185,2026-04-19,Bengaluru,Chinese,Chicken Hakka Noodles,1,Swiggy,251.43,45.39,74.58,113.59,23.23,0.0,36.0,4.0,Delivered,New
+ORD01186,2026-04-11,Chennai,Chinese,Chilli Paneer,4,Swiggy,987.87,159.43,309.71,438.8,91.47,0.0,38.0,4.0,Delivered,New
+ORD01187,2026-04-16,Bengaluru,South Indian,Paneer Dosa,1,Dine-in,182.83,28.1,0.0,78.87,10.32,0.0,,5.0,Delivered,New
+ORD01188,2026-04-15,Hyderabad,Beverages,Cold Coffee,3,Zomato,480.05,76.5,166.9,145.51,70.37,0.0,41.0,4.0,Delivered,Returning
+ORD01189,2026-04-01,Hyderabad,Healthy,Quinoa Bowl,2,Dine-in,579.12,58.99,0.0,281.85,17.98,0.0,,5.0,Delivered,Returning
+ORD01190,2026-04-11,Bengaluru,Chinese,Chicken Hakka Noodles,2,Swiggy,478.0,60.1,147.34,235.47,39.2,0.0,38.0,4.0,Delivered,New
+ORD01191,2026-04-28,Bengaluru,South Indian,Mini Meals,1,Zomato,222.39,37.82,74.66,105.2,19.81,0.0,36.0,2.0,Delivered,Returning
+ORD01192,2026-04-19,Pune,South Indian,Idli Vada,1,Swiggy,104.94,18.46,32.77,42.38,24.19,0.0,48.0,4.0,Delivered,Returning
+ORD01193,2026-04-05,Hyderabad,Chinese,Chilli Paneer,2,Dine-in,449.91,62.72,0.0,224.07,17.32,0.0,,4.0,Delivered,Returning
+ORD01194,2026-04-30,Bengaluru,Chinese,Veg Fried Rice,2,Zomato,387.19,59.86,118.78,153.54,41.64,0.0,39.0,5.0,Delivered,Returning
+ORD01195,2026-04-03,Hyderabad,South Indian,Idli Vada,1,Dine-in,115.25,16.98,0.0,39.82,9.15,0.0,,4.0,Delivered,Returning
+ORD01196,2026-04-24,Chennai,South Indian,Paneer Dosa,1,Direct,179.46,27.16,15.42,80.05,23.02,0.0,34.0,4.0,Delivered,New
+ORD01197,2026-04-20,Chennai,Biryani,Egg Biryani,1,Zomato,267.8,39.19,82.97,119.86,22.01,0.0,33.0,2.0,Delivered,Loyal
+ORD01198,2026-04-10,Chennai,Fast Food,Loaded Fries,2,Zomato,452.14,54.01,141.39,210.91,41.83,0.0,49.0,5.0,Delivered,Returning
+ORD01199,2026-04-12,Chennai,Biryani,Paneer Biryani,1,Zomato,312.24,36.55,95.22,151.96,19.68,0.0,31.0,5.0,Delivered,Returning
+ORD01200,2026-04-23,Bengaluru,Biryani,Chicken Dum Biryani,1,Dine-in,320.79,32.76,0.0,191.92,8.48,0.0,,4.0,Delivered,Returning
+ORD01201,2026-04-14,Bengaluru,Beverages,Mango Shake,1,Dine-in,169.59,21.35,0.0,57.25,9.97,0.0,,4.0,Delivered,Returning
+ORD01202,2026-04-20,Pune,South Indian,Masala Dosa,2,Zomato,292.08,48.0,87.52,114.39,41.46,0.0,30.0,4.0,Delivered,Loyal
+ORD01203,2026-04-27,Bengaluru,North Indian,Dal Tadka,3,Dine-in,559.44,77.22,0.0,257.67,28.94,0.0,,5.0,Delivered,Returning
+ORD01204,2026-04-20,Hyderabad,Beverages,Cold Coffee,3,Swiggy,473.34,85.07,144.75,133.71,67.29,0.0,43.0,5.0,Delivered,Loyal
+ORD01205,2026-04-25,Hyderabad,Healthy,Chicken Salad Bowl,2,Swiggy,632.29,77.93,195.92,321.01,40.68,0.0,33.0,2.0,Delivered,Returning
+ORD01206,2026-04-06,Chennai,Chinese,Chilli Paneer,3,Zomato,671.53,120.43,210.0,309.25,57.5,0.0,32.0,1.0,Delivered,Returning
+ORD01207,2026-04-12,Pune,North Indian,Butter Naan,1,Direct,67.24,7.77,6.06,26.68,21.37,0.0,52.0,5.0,Delivered,Returning
+ORD01208,2026-04-09,Hyderabad,Biryani,Mutton Biryani,1,Dine-in,402.96,49.71,0.0,241.8,10.34,0.0,,5.0,Delivered,Returning
+ORD01209,2026-04-25,Hyderabad,Chinese,Chilli Paneer,1,Swiggy,222.67,36.12,65.07,103.17,24.15,0.0,39.0,5.0,Delivered,Returning
+ORD01210,2026-04-06,Pune,Beverages,Fresh Lime Soda,1,Swiggy,97.63,15.07,29.38,25.63,23.0,0.0,37.0,4.0,Delivered,Returning
+ORD01211,2026-04-09,Hyderabad,Chinese,Chicken Fried Rice,1,Zomato,221.06,25.74,67.34,105.29,21.07,0.0,45.0,4.0,Delivered,New
+ORD01212,2026-04-23,Bengaluru,Biryani,Family Chicken Biryani,1,Swiggy,741.05,110.31,236.68,411.34,19.97,0.0,34.0,2.0,Delivered,Loyal
+ORD01213,2026-04-05,Hyderabad,South Indian,Mini Meals,3,Direct,668.05,85.33,61.06,300.44,70.47,0.0,28.0,4.0,Delivered,Returning
+ORD01214,2026-04-17,Chennai,Beverages,Mango Shake,1,Direct,171.85,25.67,16.57,60.63,19.78,0.0,36.0,4.0,Delivered,Returning
+ORD01215,2026-04-13,Chennai,North Indian,Butter Naan,1,Swiggy,68.38,9.57,20.67,26.95,21.85,0.0,41.0,4.0,Delivered,Returning
+ORD01216,2026-04-21,Pune,South Indian,Idli Vada,1,Swiggy,114.58,20.3,37.6,42.04,19.85,0.0,42.0,5.0,Delivered,Returning
+ORD01217,2026-04-09,Bengaluru,Fast Food,Chicken Wings,1,Swiggy,292.5,44.76,97.6,143.46,23.51,0.0,39.0,5.0,Delivered,Returning
+ORD01218,2026-04-05,Pune,South Indian,Ghee Roast Dosa,3,Swiggy,560.07,83.08,183.79,261.48,70.5,0.0,46.0,5.0,Delivered,Loyal
+ORD01219,2026-04-26,Bengaluru,Chinese,Veg Hakka Noodles,1,Dine-in,198.72,30.4,0.0,84.55,9.96,0.0,,5.0,Delivered,Returning
+ORD01220,2026-04-25,Pune,Chinese,Veg Hakka Noodles,1,Zomato,195.54,25.87,66.43,88.86,23.96,0.0,33.0,4.0,Delivered,New
+ORD01221,2026-04-25,Bengaluru,Fast Food,Chicken Wings,1,Zomato,278.05,34.62,90.05,148.2,19.53,0.0,34.0,4.0,Delivered,Returning
+ORD01222,2026-04-16,Pune,South Indian,Mini Meals,2,Direct,437.88,47.6,42.77,195.2,44.12,0.0,40.0,3.0,Delivered,New
+ORD01223,2026-04-26,Pune,Healthy,Chicken Wrap,1,Swiggy,279.9,44.29,93.7,110.62,21.73,0.0,59.0,1.0,Delivered,Returning
+ORD01224,2026-04-13,Chennai,Desserts,Rasmalai,2,Swiggy,288.33,38.72,91.3,124.3,46.29,0.0,41.0,3.0,Delivered,Returning
+ORD01225,2026-04-18,Pune,Healthy,Chicken Wrap,2,Swiggy,513.06,89.68,153.84,229.21,38.77,0.0,39.0,4.0,Delivered,Returning
+ORD01226,2026-04-08,Bengaluru,Beverages,Cold Coffee,1,Swiggy,145.48,22.57,45.75,43.33,20.08,35.39,34.0,5.0,Refunded,Loyal
+ORD01227,2026-04-26,Hyderabad,South Indian,Ghee Roast Dosa,1,Swiggy,182.85,30.62,53.45,85.15,19.75,0.0,46.0,4.0,Delivered,Loyal
+ORD01228,2026-04-11,Bengaluru,Fast Food,Veg Burger,1,Zomato,179.03,29.01,57.96,74.77,23.3,0.0,37.0,5.0,Delivered,Returning
+ORD01229,2026-04-18,Bengaluru,Fast Food,French Fries,1,Swiggy,125.64,20.6,38.19,48.63,22.1,0.0,34.0,5.0,Delivered,Loyal
+ORD01230,2026-04-22,Hyderabad,Fast Food,French Fries,1,Swiggy,133.56,18.2,39.27,46.63,23.12,0.0,31.0,5.0,Delivered,Loyal
+ORD01231,2026-04-21,Bengaluru,North Indian,Veg Biryani,2,Swiggy,529.21,73.6,151.46,259.64,38.93,0.0,34.0,4.0,Delivered,Loyal
+ORD01232,2026-04-22,Bengaluru,Beverages,Mango Shake,1,Swiggy,170.17,29.79,54.7,53.32,21.43,0.0,36.0,4.0,Delivered,Loyal
+ORD01233,2026-04-16,Bengaluru,Biryani,Egg Biryani,3,Direct,787.5,106.24,67.95,364.22,61.4,0.0,42.0,3.0,Delivered,New
+ORD01234,2026-04-17,Bengaluru,Biryani,Paneer Biryani,2,Dine-in,613.03,86.25,0.0,284.21,21.19,67.23,,4.0,Cancelled,Returning
+ORD01235,2026-04-23,Chennai,South Indian,Mini Meals,0,Zomato,221.28,35.94,74.83,106.85,19.1,22.66,25.0,5.0,Cancelled,New
+ORD01236,2026-04-08,Pune,North Indian,Chicken Biryani,1,Zomato,323.49,56.91,109.75,166.45,21.91,0.0,30.0,5.0,Delivered,Returning
+ORD01237,2026-04-23,Bengaluru,South Indian,Paneer Dosa,3,Direct,553.43,63.94,51.23,238.77,63.44,0.0,37.0,3.0,Delivered,Returning
+ORD01238,2026-04-12,Chennai,Beverages,Mango Shake,1,Swiggy,178.77,29.91,57.8,60.85,19.69,0.0,42.0,5.0,Delivered,New
+ORD01239,2026-04-23,Bengaluru,Beverages,Masala Chai,3,Zomato,215.13,30.46,74.27,58.43,71.34,0.0,35.0,4.0,Delivered,Returning
+ORD01240,2026-04-13,Bengaluru,Healthy,Veg Wrap,3,Swiggy,676.8,83.8,197.3,274.3,61.85,0.0,31.0,4.0,Delivered,Returning
+ORD01241,2026-04-11,Hyderabad,North Indian,Paneer Butter Masala,1,Direct,277.29,25.81,25.69,143.05,19.76,0.0,51.0,4.0,Delivered,New
+ORD01242,2026-04-02,Hyderabad,North Indian,Butter Naan,3,Dine-in,223.5,25.29,0.0,80.16,29.46,0.0,,4.0,Delivered,Returning
+ORD01243,2026-04-17,Bengaluru,Beverages,Iced Tea,1,Zomato,105.47,18.3,33.38,30.96,20.75,0.0,21.0,4.0,Delivered,Returning
+ORD01244,2026-04-22,Chennai,North Indian,Paneer Butter Masala,1,Zomato,289.34,47.35,87.02,144.09,20.09,0.0,29.0,3.0,Delivered,New
+ORD01245,2026-04-25,Hyderabad,South Indian,Idli Vada,2,Swiggy,222.71,38.15,68.6,86.13,38.46,0.0,50.0,4.0,Delivered,New
+ORD01246,2026-04-25,Pune,South Indian,Mini Meals,1,Dine-in,222.5,32.45,0.0,98.1,9.26,0.0,,5.0,Delivered,Returning
+ORD01247,2026-04-14,Pune,Biryani,Egg Biryani,1,Direct,276.61,40.59,25.14,122.24,19.38,0.0,39.0,4.0,Delivered,Returning
+ORD01248,2026-04-19,Pune,South Indian,Mini Meals,2,Dine-in,466.22,56.88,0.0,206.71,20.23,0.0,,5.0,Delivered,Returning
+ORD01249,2026-04-22,Chennai,Biryani,Paneer Biryani,2,Zomato,597.99,107.94,207.46,316.65,39.0,0.0,38.0,4.0,Delivered,New
+ORD01250,2026-04-16,Pune,Fast Food,Chicken Wings,1,Dine-in,282.12,41.44,0.0,157.3,10.82,0.0,,5.0,Delivered,Returning
+ORD01251,2026-04-14,Pune,Beverages,Mango Shake,1,Dine-in,177.33,17.28,0.0,55.34,10.63,25.76,,4.0,Cancelled,Returning
+ORD01252,2026-04-21,Pune,Biryani,Chicken Dum Biryani,1,Direct,323.79,31.18,28.71,191.43,22.09,0.0,43.0,4.0,Delivered,Returning
+ORD01253,2026-04-09,Bengaluru,Biryani,Family Chicken Biryani,1,Zomato,702.77,106.01,234.89,423.27,23.34,0.0,50.0,3.0,Delivered,New
+ORD01254,2026-04-17,Chennai,Biryani,Mutton Biryani,1,Swiggy,422.15,68.82,139.71,256.05,23.67,96.66,37.0,4.0,Cancelled,New
+ORD01255,2026-04-06,Pune,Chinese,Chicken Fried Rice,2,Dine-in,466.61,53.98,0.0,227.0,18.66,0.0,,5.0,Delivered,Returning
+ORD01256,2026-04-12,Bengaluru,Healthy,Veg Wrap,1,Swiggy,200.95,32.72,61.1,83.79,22.38,0.0,41.0,4.0,Delivered,Returning
+ORD01257,2026-04-24,Hyderabad,South Indian,Mini Meals,1,Zomato,231.3,37.82,76.82,106.11,23.2,0.0,39.0,4.0,Delivered,New
+ORD01258,2026-04-20,Bengaluru,Healthy,Quinoa Bowl,3,Swiggy,846.71,146.67,245.23,436.93,61.54,0.0,27.0,5.0,Delivered,Returning
+ORD01259,2026-04-22,Chennai,North Indian,Paneer Butter Masala,1,Direct,286.58,27.9,25.69,142.52,19.92,0.0,46.0,5.0,Delivered,Returning
+ORD01260,2026-04-11,Bengaluru,Biryani,Chicken Dum Biryani,1,Zomato,318.29,50.54,102.22,175.29,20.07,0.0,28.0,4.0,Delivered,Loyal
+ORD01261,2026-04-12,Hyderabad,South Indian,Idli Vada,1,Dine-in,104.78,9.49,0.0,40.84,8.8,0.0,,4.0,Delivered,New
+ORD01262,2026-04-12,Hyderabad,Desserts,Gajar Halwa,2,Zomato,274.31,42.34,84.31,118.65,41.47,0.0,33.0,5.0,Delivered,Returning
+ORD01263,2026-04-04,Pune,South Indian,Mini Meals,1,Swiggy,231.23,39.06,76.66,105.12,20.83,0.0,35.0,5.0,Delivered,Returning
+ORD01264,2026-04-07,Hyderabad,Fast Food,French Fries,1,Swiggy,130.77,19.93,42.02,53.77,21.3,0.0,26.0,4.0,Delivered,Loyal
+ORD01265,2026-04-13,Pune,Beverages,Masala Chai,1,Direct,71.16,7.35,6.72,17.88,21.93,0.0,43.0,5.0,Delivered,New
+ORD01266,2026-04-20,Bengaluru,South Indian,Mini Meals,1,Swiggy,232.48,30.35,73.04,94.65,21.97,0.0,30.0,4.0,Delivered,New
+ORD01267,2026-04-08,Pune,Desserts,Brownie,2,Swiggy,330.46,42.02,97.44,138.44,42.55,0.0,51.0,4.0,Delivered,New
+ORD01268,2026-04-23,Chennai,South Indian,Idli Vada,3,Direct,347.67,53.48,29.24,128.95,59.7,0.0,37.0,5.0,Delivered,New
+ORD01269,2026-04-12,Bengaluru,South Indian,Mini Meals,1,Swiggy,211.98,35.32,67.67,101.51,20.98,0.0,40.0,5.0,Delivered,Returning
+ORD01270,2026-04-07,Chennai,South Indian,Idli Vada,2,Zomato,230.95,39.6,74.74,86.65,46.35,18.46,36.0,4.0,Cancelled,Returning
+ORD01271,2026-04-26,Hyderabad,North Indian,Veg Biryani,3,Zomato,722.29,106.4,227.4,385.48,65.02,0.0,33.0,3.0,Delivered,Returning
+ORD01272,2026-04-11,Bengaluru,Chinese,Chicken Hakka Noodles,2,Swiggy,464.44,63.13,143.55,253.86,40.42,0.0,38.0,4.0,Delivered,Returning
+ORD01273,2026-04-07,Hyderabad,North Indian,Paneer Butter Masala,1,Swiggy,273.45,36.63,88.62,143.26,20.7,0.0,52.0,2.0,Delivered,Returning
+ORD01274,2026-04-22,Hyderabad,Fast Food,Veg Burger,1,Swiggy,186.31,22.4,54.72,77.86,22.04,0.0,40.0,4.0,Delivered,Returning
+ORD01275,2026-04-11,Bengaluru,Chinese,Chicken Fried Rice,1,Zomato,241.38,28.47,71.96,107.96,20.17,0.0,44.0,5.0,Delivered,Loyal
+ORD01276,2026-04-12,Bengaluru,South Indian,Paneer Dosa,1,Zomato,193.01,22.42,64.9,80.62,22.97,0.0,49.0,4.0,Delivered,New
+ORD01277,2026-04-29,Chennai,Biryani,Mutton Biryani,4,Dine-in,1648.86,162.21,0.0,954.52,38.04,0.0,,4.0,Delivered,New
+ORD01278,2026-04-06,Bengaluru,North Indian,Chicken Biryani,1,Dine-in,313.38,37.44,0.0,173.1,8.77,0.0,,5.0,Delivered,Loyal
+ORD01279,2026-04-08,Pune,South Indian,Paneer Dosa,1,Direct,188.76,24.17,18.26,79.14,23.08,0.0,36.0,4.0,Delivered,New
+ORD01280,2026-04-20,Pune,Fast Food,French Fries,2,Dine-in,247.93,26.91,0.0,94.82,17.46,0.0,,5.0,Delivered,Returning
+ORD01281,2026-04-18,Pune,Biryani,Mutton Biryani,1,Direct,406.12,46.0,37.83,253.11,21.19,0.0,39.0,5.0,Delivered,New
+ORD01282,2026-04-20,Bengaluru,Biryani,Family Chicken Biryani,2,Dine-in,1459.46,170.36,0.0,858.38,18.98,0.0,,4.0,Delivered,Returning
+ORD01283,2026-04-30,Pune,North Indian,Chicken Biryani,2,Zomato,675.81,78.67,221.14,323.0,48.47,0.0,42.0,3.0,Delivered,Loyal
+ORD01284,2026-04-22,Hyderabad,South Indian,Paneer Dosa,3,Swiggy,548.0,75.51,173.24,238.88,64.51,0.0,36.0,5.0,Delivered,Returning
+ORD01285,2026-04-15,Chennai,South Indian,Paneer Dosa,1,Direct,194.26,24.74,16.49,79.68,23.99,0.0,30.0,4.0,Delivered,Returning
+ORD01286,2026-05-09,Bengaluru,Desserts,Rasmalai,1,Zomato,159.41,25.07,52.58,57.83,20.52,0.0,40.0,4.0,Delivered,Loyal
+ORD01287,2026-05-13,Pune,North Indian,Paneer Butter Masala,2,Zomato,535.72,72.95,172.65,281.55,41.85,0.0,39.0,4.0,Delivered,New
+ORD01288,2026-05-13,Bengaluru,Beverages,Mango Shake,2,Swiggy,335.33,47.03,98.15,116.02,45.55,0.0,37.0,4.0,Delivered,New
+ORD01289,2026-05-24,Pune,Desserts,Gulab Jamun,1,Zomato,110.28,17.43,37.22,35.8,23.89,0.0,41.0,4.0,Delivered,New
+ORD01290,2026-05-30,Hyderabad,Biryani,Chicken Dum Biryani,1,Direct,355.35,53.69,33.34,173.95,22.98,0.0,26.0,4.0,Delivered,New
+ORD01291,2026-05-13,Pune,Beverages,Masala Chai,2,Zomato,147.62,21.19,47.64,40.06,43.29,0.0,28.0,5.0,Delivered,Loyal
+ORD01292,2026-05-22,Hyderabad,Beverages,Mango Shake,2,Dine-in,356.55,54.94,0.0,109.45,21.37,0.0,,4.0,Delivered,Returning
+ORD01293,2026-05-11,Pune,Fast Food,Veg Burger,3,Zomato,537.46,79.71,187.43,233.51,60.59,0.0,37.0,5.0,Delivered,Loyal
+ORD01294,2026-05-22,Bengaluru,Biryani,Family Chicken Biryani,1,Dine-in,774.51,120.82,0.0,373.86,9.12,0.0,,5.0,Delivered,Loyal
+ORD01295,2026-05-19,Pune,Fast Food,Chicken Wings,1,Swiggy,266.07,35.72,83.31,154.6,21.41,0.0,38.0,4.0,Delivered,Returning
+ORD01296,2026-05-11,Bengaluru,Chinese,Veg Hakka Noodles,1,Direct,181.89,27.97,16.1,89.49,20.13,0.0,46.0,4.0,Delivered,Loyal
+ORD01297,2026-05-21,Bengaluru,Healthy,Quinoa Bowl,1,Dine-in,279.05,34.72,0.0,144.28,10.49,0.0,,5.0,Delivered,New
+ORD01298,2026-05-30,Hyderabad,Chinese,Veg Fried Rice,1,Swiggy,188.67,31.51,62.55,75.44,22.03,0.0,52.0,4.0,Delivered,Returning
+ORD01299,2026-05-10,Chennai,North Indian,Paneer Butter Masala,2,Direct,570.05,57.01,53.85,303.61,44.35,0.0,33.0,2.0,Delivered,New
+ORD01300,2026-05-18,Bengaluru,Chinese,Veg Hakka Noodles,1,Direct,185.38,26.56,16.35,87.11,24.09,0.0,46.0,2.0,Delivered,Returning
+ORD01301,2026-05-18,Bengaluru,Biryani,Egg Biryani,1,Swiggy,274.66,36.82,88.97,118.98,21.11,0.0,36.0,3.0,Delivered,New
+ORD01302,2026-05-20,Bengaluru,Healthy,Chicken Salad Bowl,1,Zomato,314.62,50.53,98.08,150.67,19.48,0.0,40.0,5.0,Delivered,New
+ORD01303,2026-05-22,Chennai,North Indian,Veg Biryani,3,Swiggy,798.5,116.78,244.84,357.43,61.24,0.0,44.0,3.0,Delivered,Returning
+ORD01304,2026-05-01,Hyderabad,South Indian,Ghee Roast Dosa,2,Direct,401.94,53.63,38.59,181.73,43.77,0.0,38.0,5.0,Delivered,Returning
+ORD01305,2026-05-01,Pune,Beverages,Fresh Lime Soda,3,Swiggy,306.98,53.77,97.51,81.98,67.17,210.49,45.0,5.0,Refunded,Loyal
+ORD01306,2026-05-11,Bengaluru,Fast Food,Chicken Burger,1,Zomato,247.69,36.31,77.71,101.61,22.12,0.0,41.0,3.0,Delivered,Returning
+ORD01307,2026-05-31,Chennai,Fast Food,French Fries,1,Swiggy,135.31,23.87,39.25,53.16,19.6,40.26,32.0,2.0,Refunded,New
+ORD01308,2026-05-07,Pune,Chinese,Chilli Paneer,1,Swiggy,240.46,30.01,79.9,102.09,21.49,0.0,22.0,5.0,Delivered,Returning
+ORD01309,2026-05-28,Chennai,Biryani,Paneer Biryani,1,Swiggy,320.95,38.42,99.31,147.91,23.39,0.0,40.0,4.0,Delivered,New
+ORD01310,2026-05-13,Hyderabad,Biryani,Chicken Dum Biryani,1,Direct,328.71,40.72,31.24,192.06,21.47,0.0,35.0,4.0,Delivered,Returning
+ORD01311,2026-05-07,Bengaluru,Fast Food,Veg Burger,1,Zomato,192.57,31.72,62.26,70.99,23.07,0.0,38.0,5.0,Delivered,Returning
+ORD01312,2026-05-20,Bengaluru,Healthy,Veg Wrap,3,Dine-in,634.2,60.56,0.0,266.11,29.5,0.0,,5.0,Delivered,Returning
+ORD01313,2026-05-08,Bengaluru,South Indian,Mini Meals,1,Dine-in,232.29,34.13,0.0,103.51,8.79,0.0,,4.0,Delivered,Loyal
+ORD01314,2026-05-06,Bengaluru,South Indian,Mini Meals,1,Swiggy,223.34,36.45,66.53,104.52,20.94,0.0,48.0,4.0,Delivered,Returning
+ORD01315,2026-05-18,Bengaluru,South Indian,Paneer Dosa,2,Dine-in,372.52,37.58,0.0,153.62,17.39,0.0,,3.0,Delivered,New
+ORD01316,2026-05-15,Pune,Healthy,Quinoa Bowl,2,Dine-in,614.89,78.47,0.0,285.7,17.34,0.0,,4.0,Delivered,Loyal
+ORD01317,2026-05-08,Bengaluru,Beverages,Iced Tea,1,Swiggy,113.51,15.55,36.04,31.98,19.39,0.0,44.0,4.0,Delivered,Loyal
+ORD01318,2026-05-16,Bengaluru,North Indian,Veg Biryani,4,Direct,951.95,119.22,86.28,484.06,90.24,128.57,43.0,4.0,Cancelled,New
+ORD01319,2026-05-20,Bengaluru,Fast Food,Chicken Burger,2,Zomato,494.54,85.54,153.65,213.44,48.48,144.35,47.0,5.0,Cancelled,Loyal
+ORD01320,2026-05-30,Pune,South Indian,Mini Meals,4,Direct,913.07,90.78,76.96,430.65,89.54,0.0,36.0,2.0,Delivered,Returning
+ORD01321,2026-05-04,Bengaluru,Fast Food,Veg Burger,1,Swiggy,181.43,27.05,54.88,73.26,22.47,0.0,45.0,3.0,Delivered,New
+ORD01322,2026-05-13,Pune,Beverages,Mango Shake,1,Swiggy,181.82,29.91,56.69,60.21,20.29,0.0,32.0,4.0,Delivered,Returning
+ORD01323,2026-05-12,Bengaluru,Fast Food,Chicken Wings,2,Direct,563.47,70.1,54.49,291.83,48.38,0.0,29.0,4.0,Delivered,Returning
+ORD01324,2026-05-07,Bengaluru,Fast Food,French Fries,1,Dine-in,128.86,18.06,0.0,50.14,8.57,0.0,,5.0,Delivered,Loyal
+ORD01325,2026-05-14,Hyderabad,South Indian,Masala Dosa,1,Dine-in,140.06,15.56,0.0,59.19,10.61,0.0,,5.0,Delivered,Loyal
+ORD01326,2026-05-09,Bengaluru,Fast Food,French Fries,1,Zomato,139.42,19.57,46.1,46.56,24.25,0.0,38.0,4.0,Delivered,Returning
+ORD01327,2026-05-21,Bengaluru,Biryani,Mutton Biryani,1,Swiggy,415.19,52.8,122.62,235.2,22.44,0.0,43.0,4.0,Delivered,Loyal
+ORD01328,2026-05-30,Pune,Chinese,Veg Fried Rice,3,Swiggy,516.42,84.75,167.77,224.67,68.72,0.0,52.0,4.0,Delivered,Returning
+ORD01329,2026-05-30,Bengaluru,Biryani,Egg Biryani,1,Direct,272.45,25.36,25.6,128.8,21.44,0.0,34.0,4.0,Delivered,Returning
+ORD01330,2026-05-14,Chennai,Biryani,Family Chicken Biryani,1,Zomato,773.72,120.3,248.61,414.66,19.42,0.0,42.0,1.0,Delivered,New
+ORD01331,2026-05-12,Bengaluru,Healthy,Chicken Wrap,2,Direct,510.87,51.18,46.3,246.72,41.89,0.0,43.0,3.0,Delivered,Returning
+ORD01332,2026-05-11,Pune,North Indian,Veg Biryani,1,Dine-in,253.85,26.18,0.0,129.64,9.32,0.0,,4.0,Delivered,New
+ORD01333,2026-05-06,Pune,North Indian,Chicken Biryani,2,Swiggy,609.47,97.25,190.28,371.3,48.64,0.0,47.0,4.0,Delivered,Loyal
+ORD01334,2026-05-01,Bengaluru,South Indian,Mini Meals,1,Swiggy,213.32,30.91,62.23,108.86,19.97,0.0,41.0,5.0,Delivered,Loyal
+ORD01335,2026-05-20,Hyderabad,Chinese,Chicken Fried Rice,1,Dine-in,248.14,26.55,0.0,111.71,9.53,0.0,,4.0,Delivered,Returning
+ORD01336,2026-05-16,Pune,Chinese,Chicken Fried Rice,2,Zomato,479.65,76.72,161.77,218.12,47.35,0.0,41.0,5.0,Delivered,Returning
+ORD01337,2026-05-21,Bengaluru,North Indian,Paneer Butter Masala,2,Zomato,584.48,79.26,203.98,296.42,43.94,0.0,41.0,3.0,Delivered,Loyal
+ORD01338,2026-05-11,Hyderabad,South Indian,Mini Meals,2,Zomato,451.21,77.74,134.82,193.38,38.68,0.0,29.0,4.0,Delivered,Loyal
+ORD01339,2026-05-29,Pune,South Indian,Masala Dosa,1,Swiggy,134.16,21.82,40.14,59.29,20.33,0.0,39.0,5.0,Delivered,New
+ORD01340,2026-05-17,Chennai,Fast Food,Veg Burger,1,Zomato,185.21,26.9,64.21,70.38,21.87,0.0,41.0,5.0,Delivered,New
+ORD01341,2026-05-15,Bengaluru,North Indian,Veg Biryani,3,Dine-in,801.33,76.9,0.0,364.69,29.5,0.0,,3.0,Delivered,New
+ORD01342,2026-05-24,Hyderabad,Chinese,Veg Hakka Noodles,1,Swiggy,184.24,27.42,53.92,80.47,21.75,0.0,26.0,3.0,Delivered,Loyal
+ORD01343,2026-05-21,Bengaluru,South Indian,Ghee Roast Dosa,2,Dine-in,376.82,55.63,0.0,182.06,21.13,0.0,,5.0,Delivered,Loyal
+ORD01344,2026-05-17,Bengaluru,Fast Food,Chicken Wings,2,Dine-in,568.4,78.44,0.0,310.61,18.21,0.0,,4.0,Delivered,New
+ORD01345,2026-05-10,Bengaluru,Desserts,Ice Cream Sundae,1,Zomato,183.51,25.19,58.6,73.35,20.03,0.0,38.0,5.0,Delivered,Returning
+ORD01346,2026-05-21,Pune,Beverages,Fresh Lime Soda,1,Dine-in,100.97,15.48,0.0,26.66,8.79,0.0,,4.0,Delivered,New
+ORD01347,2026-05-01,Bengaluru,North Indian,Dal Tadka,1,Swiggy,196.48,25.74,59.88,85.92,23.3,0.0,43.0,4.0,Delivered,Loyal
+ORD01348,2026-05-02,Bengaluru,Chinese,Chicken Hakka Noodles,1,Zomato,230.46,31.14,68.83,112.25,20.83,0.0,43.0,5.0,Delivered,Returning
+ORD01349,2026-05-25,Bengaluru,Fast Food,Loaded Fries,1,Zomato,236.9,33.37,72.16,98.8,19.45,0.0,49.0,2.0,Delivered,Returning
+ORD01350,2026-05-26,Hyderabad,Desserts,Gulab Jamun,1,Swiggy,108.5,14.15,36.22,35.87,20.32,0.0,30.0,4.0,Delivered,Loyal
+ORD01351,2026-05-26,Hyderabad,Biryani,Mutton Biryani,1,Zomato,433.48,61.54,137.57,226.88,23.31,0.0,24.0,5.0,Delivered,New
+ORD01352,2026-05-09,Chennai,North Indian,Paneer Butter Masala,2,Direct,593.53,62.95,49.52,293.48,47.58,0.0,23.0,5.0,Delivered,Returning
+ORD01353,2026-05-08,Pune,Fast Food,Loaded Fries,2,Swiggy,430.26,75.5,130.21,189.6,43.52,0.0,28.0,5.0,Delivered,Returning
+ORD01354,2026-05-19,Chennai,Biryani,Mutton Biryani,1,Direct,453.54,59.57,39.05,241.9,23.74,0.0,36.0,5.0,Delivered,New
+ORD01355,2026-05-29,Hyderabad,Fast Food,Loaded Fries,3,Zomato,660.95,116.67,217.65,319.2,64.76,0.0,37.0,3.0,Delivered,Loyal
+ORD01356,2026-05-02,Pune,Beverages,Fresh Lime Soda,2,Direct,197.52,26.65,18.4,50.78,40.59,0.0,41.0,4.0,Delivered,New
+ORD01357,2026-05-31,Bengaluru,Desserts,Ice Cream Sundae,1,Swiggy,191.98,29.49,60.17,66.86,23.48,0.0,35.0,3.0,Delivered,Returning
+ORD01358,2026-05-07,Pune,Fast Food,French Fries,1,Dine-in,127.74,19.86,0.0,49.97,8.85,0.0,,4.0,Delivered,Returning
+ORD01359,2026-05-21,Pune,North Indian,Paneer Butter Masala,1,Zomato,271.94,46.42,87.32,138.89,21.77,0.0,26.0,5.0,Delivered,Returning
+ORD01360,2026-05-21,Chennai,Fast Food,Veg Burger,1,Direct,179.46,27.87,15.66,78.04,20.73,0.0,35.0,3.0,Delivered,Returning
+ORD01361,2026-05-02,Pune,Biryani,Egg Biryani,2,Zomato,523.09,76.76,174.56,246.78,48.6,0.0,26.0,2.0,Delivered,Returning
+ORD01362,2026-05-10,Bengaluru,Desserts,Ice Cream Sundae,1,Zomato,191.71,25.77,62.88,69.93,19.07,0.0,31.0,3.0,Delivered,Returning
+ORD01363,2026-05-04,Bengaluru,Fast Food,Veg Burger,1,Swiggy,173.74,30.05,50.94,76.0,21.62,0.0,37.0,5.0,Delivered,New
+ORD01364,2026-05-08,Bengaluru,Chinese,Chilli Paneer,3,Direct,689.01,64.85,67.2,322.62,61.38,0.0,36.0,4.0,Delivered,Loyal
+ORD01365,2026-05-22,Bengaluru,Chinese,Chicken Fried Rice,1,Zomato,243.29,38.52,79.92,113.61,21.11,0.0,26.0,4.0,Delivered,New
+ORD01366,2026-05-02,Bengaluru,South Indian,Idli Vada,2,Dine-in,218.41,22.5,0.0,80.42,19.11,0.0,,5.0,Delivered,Returning
+ORD01367,2026-05-25,Chennai,Biryani,Family Chicken Biryani,1,Swiggy,707.5,102.32,207.75,375.49,21.84,0.0,19.0,3.0,Delivered,Returning
+ORD01368,2026-05-02,Bengaluru,Desserts,Rasmalai,1,Direct,148.91,19.32,12.59,62.87,21.66,0.0,25.0,4.0,Delivered,Loyal
+ORD01369,2026-05-02,Bengaluru,Healthy,Quinoa Bowl,1,Swiggy,294.05,36.01,87.71,145.57,20.75,0.0,29.0,5.0,Delivered,Returning
+ORD01370,2026-05-25,Chennai,Beverages,Fresh Lime Soda,3,Swiggy,308.7,48.12,95.09,75.36,68.1,0.0,53.0,5.0,Delivered,Returning
+ORD01371,2026-05-27,Bengaluru,Fast Food,Chicken Wings,1,Swiggy,289.02,39.86,93.23,151.92,20.05,0.0,43.0,2.0,Delivered,Returning
+ORD01372,2026-05-01,Chennai,Biryani,Egg Biryani,2,Swiggy,529.7,96.75,152.02,235.1,45.46,0.0,44.0,3.0,Delivered,New
+ORD01373,2026-05-31,Bengaluru,Healthy,Quinoa Bowl,1,Zomato,293.12,39.79,97.38,133.77,23.98,0.0,28.0,5.0,Delivered,Loyal
+ORD01374,2026-05-09,Bengaluru,Beverages,Mango Shake,1,Swiggy,165.03,30.2,54.4,57.88,23.15,0.0,36.0,3.0,Delivered,Returning
+ORD01375,2026-05-14,Bengaluru,Healthy,Quinoa Bowl,1,Swiggy,295.48,50.34,88.38,127.42,23.51,63.48,37.0,5.0,Cancelled,New
+ORD01376,2026-05-10,Hyderabad,Chinese,Chilli Paneer,1,Direct,6200.0,1620.0,1913.94,2213.12,99.96,0.0,33.0,1.0,Delivered,Returning
+ORD01377,2026-05-04,Hyderabad,Chinese,Chicken Hakka Noodles,1,Direct,243.65,26.28,23.56,125.08,20.71,0.0,33.0,5.0,Delivered,New
+ORD01378,2026-05-03,Bengaluru,South Indian,Paneer Dosa,2,Dine-in,354.66,53.64,0.0,151.04,17.95,0.0,,4.0,Delivered,New
+ORD01379,2026-05-09,Bengaluru,Beverages,Fresh Lime Soda,1,Zomato,99.17,12.38,34.53,25.35,19.51,0.0,37.0,4.0,Delivered,New
+ORD01380,2026-05-02,Bengaluru,Healthy,Chicken Wrap,3,Zomato,782.06,137.78,256.52,345.99,70.18,0.0,30.0,3.0,Delivered,New
+ORD01381,2026-05-23,Hyderabad,South Indian,Idli Vada,2,Swiggy,212.0,33.05,66.04,80.91,48.6,0.0,35.0,4.0,Delivered,Loyal
+ORD01382,2026-05-13,Chennai,South Indian,Mini Meals,1,Zomato,226.33,41.5,68.81,105.53,23.7,0.0,35.0,4.0,Delivered,Loyal
+ORD01383,2026-05-13,Bengaluru,Fast Food,Chicken Wings,1,Swiggy,288.71,40.32,92.42,156.12,21.95,0.0,41.0,1.0,Delivered,Returning
+ORD01384,2026-05-13,Pune,North Indian,Chicken Biryani,2,Zomato,635.22,112.33,200.09,342.47,46.47,0.0,40.0,5.0,Delivered,Returning
+ORD01385,2026-05-17,Chennai,Beverages,Cold Coffee,3,Swiggy,430.24,63.47,129.33,129.58,68.73,0.0,48.0,4.0,Delivered,Loyal
+ORD01386,2026-05-27,Hyderabad,Beverages,Mango Shake,2,Zomato,340.33,44.88,102.46,119.55,47.58,0.0,27.0,3.0,Delivered,New
+ORD01387,2026-05-01,Bengaluru,South Indian,Mini Meals,1,Swiggy,220.02,26.45,64.45,97.31,19.61,0.0,40.0,4.0,Delivered,Returning
+ORD01388,2026-05-19,Bengaluru,Beverages,Masala Chai,1,Zomato,68.34,11.26,22.98,18.51,19.38,0.0,32.0,4.0,Delivered,Loyal
+ORD01389,2026-05-07,Bengaluru,Desserts,Gajar Halwa,1,Direct,140.74,21.73,13.24,55.04,19.81,0.0,32.0,4.0,Delivered,Returning
+ORD01390,2026-05-18,Chennai,Chinese,Chicken Fried Rice,2,Direct,461.86,54.97,42.44,215.32,43.06,0.0,52.0,5.0,Delivered,New
+ORD01391,2026-05-28,Bengaluru,North Indian,Chicken Biryani,1,Dine-in,314.03,30.54,0.0,173.76,8.96,0.0,,4.0,Delivered,Returning
+ORD01392,2026-05-15,Hyderabad,Biryani,Paneer Biryani,2,Dine-in,615.0,80.25,0.0,318.01,17.84,0.0,,3.0,Delivered,Returning
+ORD01393,2026-05-18,Bengaluru,Biryani,Chicken Dum Biryani,2,Zomato,682.95,122.42,219.33,375.51,43.38,0.0,53.0,4.0,Delivered,Loyal
+ORD01394,2026-05-03,Bengaluru,Beverages,Mango Shake,1,Zomato,181.2,28.09,57.57,57.55,22.31,51.7,49.0,5.0,Cancelled,Loyal
+ORD01395,2026-05-09,Pune,Desserts,Brownie,4,Zomato,689.86,121.18,226.54,281.85,94.18,0.0,27.0,3.0,Delivered,Returning
+ORD01396,2026-05-19,Bengaluru,Desserts,Gulab Jamun,2,Swiggy,209.45,29.88,70.0,73.68,45.64,0.0,42.0,5.0,Delivered,Loyal
+ORD01397,2026-05-31,Bengaluru,Fast Food,Loaded Fries,2,Zomato,444.1,81.22,151.54,190.25,38.58,0.0,29.0,5.0,Delivered,Returning
+ORD01398,2026-06-22,Chennai,South Indian,Paneer Dosa,3,Zomato,538.77,76.26,184.2,233.89,59.44,0.0,35.0,5.0,Delivered,Returning
+ORD01399,2026-06-07,Hyderabad,Fast Food,Loaded Fries,1,Zomato,231.8,29.06,80.37,99.87,21.63,0.0,34.0,5.0,Delivered,Returning
+ORD01400,2026-06-19,Bengaluru,Desserts,Gajar Halwa,1,Swiggy,139.29,20.23,45.53,59.44,21.38,0.0,43.0,5.0,Delivered,New
+ORD01401,2026-06-28,Hyderabad,North Indian,Butter Naan,1,Zomato,68.58,10.71,20.64,28.16,22.96,0.0,42.0,4.0,Delivered,Returning
+ORD01402,2026-06-26,Pune,Beverages,Masala Chai,1,Direct,73.72,10.69,7.14,19.4,20.33,0.0,42.0,4.0,Delivered,New
+ORD01403,2026-06-06,Bengaluru,North Indian,Paneer Butter Masala,1,Dine-in,282.02,27.94,0.0,152.67,9.82,0.0,,5.0,Delivered,Loyal
+ORD01404,2026-06-26,Bengaluru,Fast Food,French Fries,1,Direct,129.48,14.99,11.65,49.45,23.41,0.0,30.0,4.0,Delivered,New
+ORD01405,2026-06-24,Hyderabad,Fast Food,Loaded Fries,1,Direct,233.67,25.96,22.48,100.3,23.48,0.0,30.0,5.0,Delivered,New
+ORD01406,2026-06-24,Hyderabad,Chinese,Veg Hakka Noodles,2,Swiggy,365.01,51.29,119.52,170.93,38.53,0.0,31.0,3.0,Delivered,Returning
+ORD01407,2026-06-07,Bengaluru,Healthy,Chicken Wrap,3,Swiggy,777.43,133.83,222.13,361.26,59.2,472.73,49.0,4.0,Refunded,New
+ORD01408,2026-06-30,Bengaluru,Fast Food,Chicken Wings,2,Swiggy,575.36,78.05,181.69,305.09,46.2,0.0,33.0,5.0,Delivered,New
+ORD01409,2026-06-27,Pune,Chinese,Veg Hakka Noodles,1,Direct,182.06,23.91,17.47,82.16,19.66,28.96,46.0,4.0,Cancelled,New
+ORD01410,2026-06-20,Pune,North Indian,Paneer Butter Masala,1,Zomato,296.08,40.81,94.55,153.41,20.66,0.0,36.0,4.0,Delivered,Loyal
+ORD01411,2026-06-06,Chennai,Fast Food,Chicken Wings,1,Dine-in,287.17,32.88,0.0,156.27,9.8,0.0,,4.0,Delivered,Returning
+ORD01412,2026-06-20,Hyderabad,North Indian,Dal Tadka,1,Swiggy,194.77,28.7,62.68,83.87,20.26,0.0,37.0,5.0,Delivered,Loyal
+ORD01413,2026-06-15,Chennai,Chinese,Chicken Fried Rice,1,Dine-in,246.99,26.5,0.0,114.4,8.74,0.0,,5.0,Delivered,Returning
+ORD01414,2026-06-23,Hyderabad,South Indian,Ghee Roast Dosa,2,Swiggy,367.75,55.74,111.62,170.02,42.69,0.0,40.0,4.0,Delivered,New
+ORD01415,2026-06-01,Pune,North Indian,Dal Tadka,1,Swiggy,201.38,32.42,63.6,86.88,23.46,0.0,50.0,2.0,Delivered,Returning
+ORD01416,2026-06-13,Bengaluru,Chinese,Chicken Hakka Noodles,1,Dine-in,232.59,35.88,0.0,125.68,10.75,0.0,,5.0,Delivered,Returning
+ORD01417,2026-06-09,Bengaluru,Fast Food,Veg Burger,2,Zomato,355.83,63.56,114.36,156.78,45.08,0.0,38.0,5.0,Delivered,Loyal
+ORD01418,2026-06-04,Bengaluru,Chinese,Veg Hakka Noodles,2,Swiggy,389.95,52.44,123.09,163.33,47.05,0.0,34.0,5.0,Delivered,Returning
+ORD01419,2026-06-16,Bengaluru,Desserts,Ice Cream Sundae,3,Swiggy,578.08,101.34,189.59,194.63,69.7,0.0,40.0,4.0,Delivered,Returning
+ORD01420,2026-06-06,Bengaluru,South Indian,Idli Vada,4,Direct,422.59,57.74,37.55,176.44,81.59,0.0,31.0,4.0,Delivered,New
+ORD01421,2026-06-13,Hyderabad,Healthy,Chicken Salad Bowl,1,Direct,332.8,44.65,32.42,153.43,24.32,0.0,36.0,5.0,Delivered,Loyal
+ORD01422,2026-06-23,Bengaluru,Healthy,Chicken Wrap,1,Zomato,253.96,41.79,81.09,109.66,20.81,0.0,39.0,5.0,Delivered,Returning
+ORD01423,2026-06-11,Bengaluru,South Indian,Paneer Dosa,2,Direct,378.87,58.06,31.73,164.72,44.04,0.0,38.0,4.0,Delivered,Returning
+ORD01424,2026-06-07,Bengaluru,South Indian,Ghee Roast Dosa,1,Dine-in,181.62,26.5,0.0,87.35,9.82,0.0,,4.0,Delivered,New
+ORD01425,2026-06-27,Bengaluru,North Indian,Chicken Biryani,1,Dine-in,343.2,49.84,0.0,177.5,9.63,0.0,,5.0,Delivered,New
+ORD01426,2026-06-29,Chennai,Fast Food,Veg Burger,1,Swiggy,179.76,27.84,59.01,74.41,23.6,0.0,33.0,5.0,Delivered,Loyal
+ORD01427,2026-06-05,Bengaluru,Biryani,Egg Biryani,2,Direct,504.93,77.92,46.68,257.12,40.17,0.0,32.0,3.0,Delivered,New
+ORD01428,2026-06-05,Pune,Chinese,Chicken Hakka Noodles,1,Direct,245.9,27.33,21.62,121.26,23.37,0.0,26.0,4.0,Delivered,Loyal
+ORD01429,2026-06-28,Bengaluru,Fast Food,Chicken Burger,3,Direct,686.41,69.35,64.25,312.64,65.14,0.0,29.0,4.0,Delivered,New
+ORD01430,2026-06-28,Bengaluru,Desserts,Ice Cream Sundae,1,Dine-in,180.72,18.04,0.0,64.59,9.24,0.0,,4.0,Delivered,Loyal
+ORD01431,2026-06-16,Hyderabad,Fast Food,Loaded Fries,1,Dine-in,213.92,30.66,0.0,108.51,8.92,0.0,,4.0,Delivered,Returning
+ORD01432,2026-06-25,Chennai,Healthy,Quinoa Bowl,2,Direct,556.57,75.92,52.94,261.4,44.78,0.0,30.0,2.0,Delivered,Returning
+ORD01433,2026-06-01,Bengaluru,North Indian,Dal Tadka,1,Swiggy,196.98,32.37,65.6,90.62,23.53,0.0,33.0,5.0,Delivered,Returning
+ORD01434,2026-06-20,Pune,Desserts,Ice Cream Sundae,1,Zomato,192.52,25.33,60.12,67.74,23.25,0.0,30.0,4.0,Delivered,New
+ORD01435,2026-06-14,Chennai,Healthy,Veg Wrap,1,Swiggy,214.29,30.37,71.33,83.56,21.6,0.0,29.0,4.0,Delivered,Returning
+ORD01436,2026-06-29,Chennai,Healthy,Chicken Wrap,3,Dine-in,742.3,88.48,0.0,352.16,27.46,0.0,,3.0,Delivered,New
+ORD01437,2026-06-05,Pune,Fast Food,French Fries,1,Zomato,130.32,23.39,41.94,50.59,20.6,0.0,55.0,4.0,Delivered,New
+ORD01438,2026-06-04,Bengaluru,Chinese,Veg Hakka Noodles,2,Swiggy,378.39,55.31,116.45,157.86,48.59,0.0,25.0,4.0,Delivered,New
+ORD01439,2026-06-29,Pune,North Indian,Chicken Biryani,1,Swiggy,322.87,58.84,103.6,183.11,19.35,0.0,59.0,5.0,Delivered,Loyal
+ORD01440,2026-06-09,Hyderabad,Beverages,Cold Coffee,3,Zomato,430.6,69.5,145.5,132.43,68.6,0.0,36.0,5.0,Delivered,New
+ORD01441,2026-06-27,Hyderabad,Biryani,Egg Biryani,1,Dine-in,263.39,38.36,0.0,118.01,8.95,0.0,,4.0,Delivered,New
+ORD01442,2026-06-08,Bengaluru,North Indian,Veg Biryani,2,Dine-in,493.31,50.3,0.0,241.54,20.78,0.0,,5.0,Delivered,Returning
+ORD01443,2026-06-16,Bengaluru,South Indian,Masala Dosa,1,Direct,139.22,19.35,12.26,60.24,20.75,0.0,42.0,4.0,Delivered,New
+ORD01444,2026-06-02,Pune,North Indian,Veg Biryani,3,Swiggy,791.58,123.5,234.7,360.91,61.29,0.0,36.0,4.0,Delivered,Loyal
+ORD01445,2026-06-25,Bengaluru,Biryani,Paneer Biryani,1,Dine-in,322.41,32.34,0.0,157.55,10.57,0.0,,4.0,Delivered,Returning
+ORD01446,2026-06-15,Chennai,South Indian,Idli Vada,1,Swiggy,117.83,21.49,35.42,40.25,20.72,0.0,43.0,5.0,Delivered,New
+ORD01447,2026-06-30,Bengaluru,North Indian,Dal Tadka,1,Direct,185.18,18.35,15.47,85.24,19.19,0.0,38.0,5.0,Delivered,Loyal
+ORD01448,2026-06-29,Hyderabad,Biryani,Family Chicken Biryani,3,Zomato,2272.33,339.94,752.61,1131.78,68.42,1674.16,36.0,1.0,Refunded,Loyal
+ORD01449,2026-06-07,Chennai,Beverages,Cold Coffee,3,Dine-in,468.25,54.03,0.0,144.5,31.66,0.0,,3.0,Delivered,New
+ORD01450,2026-06-22,Hyderabad,South Indian,Mini Meals,2,Direct,465.82,48.78,44.4,188.88,48.51,78.87,18.0,4.0,Cancelled,Returning
+ORD01451,2026-06-30,Pune,South Indian,Mini Meals,1,Zomato,-250.0,-112.5,70.11,103.82,19.81,0.0,40.0,3.0,Delivered,Loyal
+ORD01452,2026-06-07,Bengaluru,Desserts,Ice Cream Sundae,4,Direct,769.14,111.5,69.13,262.95,78.22,0.0,31.0,3.0,Delivered,Loyal
+ORD01453,2026-06-08,Bengaluru,Desserts,Brownie,1,Dine-in,158.55,15.08,0.0,64.04,10.18,0.0,,4.0,Delivered,New
+ORD01454,2026-06-10,Chennai,Fast Food,Veg Burger,1,Zomato,180.02,28.78,56.75,77.87,21.03,0.0,52.0,5.0,Delivered,New
+ORD01455,2026-06-20,Pune,North Indian,Veg Biryani,1,Swiggy,257.17,35.51,85.0,130.2,22.81,0.0,19.0,4.0,Delivered,New
+ORD01456,2026-06-28,Pune,North Indian,Paneer Butter Masala,1,Dine-in,298.54,30.28,0.0,140.28,10.43,0.0,,4.0,Delivered,New
+ORD01457,2026-06-21,Hyderabad,Desserts,Rasmalai,2,Dine-in,289.41,36.36,0.0,126.69,21.04,0.0,,5.0,Delivered,New
+ORD01458,2026-06-19,Pune,Desserts,Brownie,1,Swiggy,153.16,19.83,50.72,66.82,22.33,0.0,17.0,4.0,Delivered,Loyal
+ORD01459,2026-06-11,Bengaluru,Biryani,Egg Biryani,4,Swiggy,1083.5,181.09,310.03,494.41,96.69,0.0,44.0,1.0,Delivered,New
+ORD01460,2026-06-24,Hyderabad,North Indian,Chicken Biryani,4,Dine-in,1255.41,183.49,0.0,736.98,39.55,0.0,,5.0,Delivered,New
+ORD01461,2026-06-29,Hyderabad,Healthy,Chicken Wrap,1,Zomato,253.76,45.82,81.64,108.62,23.2,0.0,49.0,4.0,Delivered,Returning
+ORD01462,2026-06-04,Bengaluru,Chinese,Chilli Paneer,1,Swiggy,222.54,34.56,70.88,99.87,21.88,0.0,35.0,5.0,Delivered,Returning
+ORD01463,2026-06-28,Hyderabad,North Indian,Paneer Butter Masala,2,Zomato,556.65,75.29,188.42,296.53,48.15,0.0,28.0,4.0,Delivered,Loyal
+ORD01464,2026-06-03,Bengaluru,Chinese,Chilli Paneer,1,Direct,245.26,23.8,21.08,99.81,20.06,0.0,52.0,2.0,Delivered,Loyal
+ORD01465,2026-06-27,Bengaluru,South Indian,Mini Meals,2,Swiggy,456.39,60.73,130.69,194.85,42.58,0.0,34.0,3.0,Delivered,Returning
+ORD01466,2026-06-21,Chennai,North Indian,Veg Biryani,2,Swiggy,513.1,81.44,170.57,236.92,39.92,372.29,38.0,4.0,Refunded,New
+ORD01467,2026-06-30,Bengaluru,Fast Food,Chicken Wings,1,Dine-in,271.86,25.9,0.0,144.89,10.66,0.0,,4.0,Delivered,New
+ORD01468,2026-06-09,Bengaluru,Beverages,Iced Tea,2,Dine-in,229.67,22.02,0.0,60.52,20.99,0.0,,4.0,Delivered,Loyal
+ORD01469,2026-06-09,Bengaluru,North Indian,Paneer Butter Masala,1,Dine-in,287.21,42.22,0.0,145.59,8.72,0.0,,5.0,Delivered,New
+ORD01470,2026-06-27,Hyderabad,Biryani,Mutton Biryani,2,Swiggy,825.36,124.39,274.77,462.99,39.27,0.0,36.0,4.0,Delivered,Loyal
+ORD01471,2026-06-19,Bengaluru,North Indian,Chicken Biryani,1,Dine-in,316.69,47.07,0.0,170.34,8.49,0.0,,4.0,Delivered,Returning
+ORD01472,2026-06-23,Bengaluru,Chinese,Chicken Hakka Noodles,1,Zomato,245.98,38.09,80.74,113.39,24.29,0.0,44.0,3.0,Delivered,Loyal
+ORD01473,2026-06-28,Hyderabad,Chinese,Chicken Hakka Noodles,1,Zomato,251.45,32.49,82.36,122.89,22.77,0.0,43.0,3.0,Delivered,Returning
+ORD01474,2026-06-21,Pune,Fast Food,Veg Burger,1,Zomato,189.72,23.18,56.52,75.22,23.23,0.0,33.0,5.0,Delivered,New
+ORD01475,2026-06-15,Bengaluru,South Indian,Paneer Dosa,2,Swiggy,354.9,52.65,107.15,153.71,42.45,0.0,47.0,5.0,Delivered,New
+ORD01476,2026-06-24,Bengaluru,Beverages,Mango Shake,1,Swiggy,176.19,30.38,50.69,60.77,21.63,0.0,45.0,5.0,Delivered,Loyal
+ORD01477,2026-06-18,Bengaluru,Beverages,Cold Coffee,1,Direct,151.5,22.32,14.05,44.67,19.23,0.0,43.0,5.0,Delivered,Loyal
+ORD01478,2026-06-08,Chennai,South Indian,Idli Vada,2,Dine-in,209.64,27.04,0.0,79.8,19.91,0.0,,5.0,Delivered,Returning
+ORD01479,2026-06-21,Pune,Healthy,Chicken Wrap,1,Zomato,272.29,43.05,89.46,110.99,19.98,0.0,38.0,4.0,Delivered,New
+ORD01480,2026-06-30,Pune,Biryani,Chicken Dum Biryani,1,Dine-in,319.48,38.82,0.0,188.6,9.14,0.0,,4.0,Delivered,New
+ORD01481,2026-06-01,Bengaluru,Beverages,Masala Chai,1,Direct,74.34,8.38,6.95,19.31,19.12,0.0,36.0,2.0,Delivered,Returning
+ORD01482,2026-06-05,Chennai,North Indian,Veg Biryani,1,Direct,258.22,31.63,22.66,132.2,24.24,0.0,38.0,5.0,Delivered,Loyal
+ORD01483,2026-06-01,Bengaluru,Desserts,Ice Cream Sundae,1,Direct,184.39,26.5,17.49,71.55,21.03,0.0,40.0,3.0,Delivered,New
+ORD01484,2026-06-29,Chennai,Biryani,Family Chicken Biryani,2,Zomato,1424.04,224.54,439.1,789.43,47.84,0.0,20.0,4.0,Delivered,New
+ORD01485,2026-06-16,Bengaluru,Fast Food,French Fries,1,Dine-in,124.67,15.97,0.0,50.12,9.17,0.0,,3.0,Delivered,New
+ORD01486,2026-06-15,Bengaluru,South Indian,Mini Meals,1,Zomato,229.4,31.15,72.52,101.6,19.42,0.0,35.0,4.0,Delivered,New
+ORD01487,2026-06-05,Bengaluru,Beverages,Cold Coffee,2,Direct,293.3,34.27,27.6,94.04,47.71,105.53,38.0,5.0,Refunded,New
+ORD01488,2026-06-26,Pune,North Indian,Paneer Butter Masala,1,Swiggy,290.21,51.19,96.37,137.94,22.09,64.05,37.0,5.0,Cancelled,New
+ORD01489,2026-06-03,Bengaluru,Beverages,Masala Chai,3,Dine-in,200.02,22.36,0.0,54.78,31.32,0.0,,3.0,Delivered,Returning
+ORD01490,2026-06-24,Hyderabad,South Indian,Ghee Roast Dosa,1,Dine-in,201.0,23.85,0.0,87.23,9.6,0.0,,4.0,Delivered,New
+ORD01491,2026-06-12,Pune,Fast Food,Loaded Fries,1,Swiggy,225.5,36.2,65.28,106.69,19.31,0.0,29.0,3.0,Delivered,New
+ORD01492,2026-06-27,Chennai,Fast Food,Loaded Fries,1,Direct,232.38,29.32,21.8,106.84,19.69,0.0,35.0,5.0,Delivered,New
+ORD00121,2025-03-28,Pune,Desserts,Brownie,1,Swiggy,159.65,19.9,37.79,58.3,19.66,0.0,28.0,1.0,Delivered,Returning
+ORD00246,2025-05-13,Pune,North Indian,Veg Biryani,1,Swiggy,269.57,23.16,62.33,112.81,19.38,0.0,42.0,3.0,Delivered,Returning
+ORD00390,2025-07-08,Hyderabad,Biryani,Family Chicken Biryani,2,Swiggy,1464.23,179.97,357.36,689.47,37.64,0.0,40.0,5.0,Delivered,New
+ORD00512,2025-08-02,Bengaluru,Biryani,Egg Biryani,1,Zomato,259.26,33.32,62.23,110.52,18.46,0.0,37.0,5.0,Delivered,New
+ORD00689,2025-10-17,Chennai,Chinese,Chicken Hakka Noodles,1,Swiggy,247.87,31.54,56.96,104.71,19.29,0.0,40.0,5.0,Delivered,New
+ORD00843,2025-12-22,Hyderabad,Chinese,Veg Fried Rice,1,Swiggy,171.03,19.52,40.7,62.77,16.54,0.0,44.0,3.0,Delivered,Returning
+ORD01100,2026-03-12,Bengaluru,Healthy,Chicken Wrap,1,Swiggy,264.0,33.03,79.5,121.3,20.14,0.0,35.0,4.0,Delivered,New
+ORD01278,2026-04-06,Bengaluru,North Indian,Chicken Biryani,1,Dine-in,313.38,37.44,0.0,173.1,8.77,0.0,,5.0,Delivered,Loyal
