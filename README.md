@@ -110,6 +110,9 @@ Data cleaning and transformation were performed using Power Query.
 
 ### Executive Overview
 
+<img width="1320" height="735" alt="Executive Overview Dashboard" src="https://github.com/user-attachments/assets/02abc68d-28a6-4faf-830c-cfed86393737" />
+
+
 Provides a high-level view of restaurant performance.
 
 Key KPIs:
@@ -130,6 +133,9 @@ Key Visuals:
 
 ### Profitability Investigation
 
+<img width="1317" height="733" alt="Profitability Investigation" src="https://github.com/user-attachments/assets/0171fd03-b329-486e-a9f3-879a95314c8c" />
+
+
 Focused on identifying drivers of profit and margin.
 
 Key Visuals:
@@ -142,6 +148,9 @@ Key Visuals:
 ---
 
 ### Menu & Operations Analysis
+
+<img width="1316" height="717" alt="Menu   Operation" src="https://github.com/user-attachments/assets/8f741a1f-d9b2-4d02-a6a4-7d82cb75b701" />
+
 
 Focused on product performance and customer experience.
 
